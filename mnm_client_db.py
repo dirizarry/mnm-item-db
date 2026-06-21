@@ -169,6 +169,26 @@ def main() -> int:
         action="store_true",
         help="Discover ChatMessageEntry queue from live memory",
     )
+    ap.add_argument(
+        "--combat-memory-status",
+        action="store_true",
+        help="Check combat memory harvest readiness",
+    )
+    ap.add_argument(
+        "--extract-offsets",
+        action="store_true",
+        help="Extract IL2CPP field offsets via Il2CppDumper output",
+    )
+    ap.add_argument(
+        "--controlled-discovery-prepare",
+        action="store_true",
+        help="Prepare controlled experiment strings for offset discovery",
+    )
+    ap.add_argument(
+        "--controlled-discovery-scan",
+        action="store_true",
+        help="Scan memory for controlled experiment signatures",
+    )
     ap.add_argument("--all", action="store_true")
     args = ap.parse_args()
 
@@ -193,6 +213,9 @@ def main() -> int:
             args.mnmlib_types,
             args.combat_memory_status,
             args.discover_combat_struct,
+            args.extract_offsets,
+            args.controlled_discovery_prepare,
+            args.controlled_discovery_scan,
         )
     ):
         ap.print_help()
@@ -393,6 +416,71 @@ def main() -> int:
             f"running={doc.get('process_running')}, ready={doc.get('signatures_ready')}"
         )
         print(json.dumps(doc, indent=2))
+        print(f"Wrote {path}")
+
+    if args.extract_offsets:
+        from client_re.extract_offsets import (
+            generate_combat_struct_update,
+            parse_dumper_dump_cs,
+            parse_dumper_script_json,
+        )
+
+        print("=== Extracting IL2CPP Field Offsets ===")
+        script_result = parse_dumper_script_json()
+        dump_result = parse_dumper_dump_cs()
+        doc = {
+            "script_json": script_result,
+            "dump_cs": dump_result,
+        }
+        if dump_result.get("types"):
+            update = generate_combat_struct_update(dump_result)
+            doc["combat_struct_update"] = update
+            print(f"\nDiscovered entry offsets:")
+            for key, val in (update.get("entry") or {}).items():
+                if key != "all_fields":
+                    print(f"  {key}: {val}")
+        path = ensure_out() / "extract-offsets-result.json"
+        path.write_text(json.dumps(doc, indent=2), encoding="utf-8")
+        outputs["extract_offsets"] = str(path.relative_to(ROOT))
+        lines.append(
+            f"Extract offsets: {len(dump_result.get('types', {}))} target types found"
+        )
+        print(f"Wrote {path}")
+
+    if args.controlled_discovery_prepare:
+        from client_re.controlled_discovery import prepare_experiment
+
+        print("=== Preparing Controlled Discovery ===")
+        experiment = prepare_experiment(count=5)
+        print(f"\nSession ID: {experiment['session_id']}")
+        print(f"\nSend these messages in-game:\n")
+        for msg in experiment["messages"]:
+            print(f"  {msg}")
+        print(f"\nThen run: python mnm_client_db.py --controlled-discovery-scan")
+        outputs["controlled_discovery_prepare"] = (
+            f"data/client/discovery_experiment_{experiment['session_id']}.json"
+        )
+        lines.append(f"Controlled discovery: prepared {len(experiment['messages'])} test messages")
+
+    if args.controlled_discovery_scan:
+        from client_re.controlled_discovery import run_discovery_scan
+
+        print("=== Running Controlled Discovery Scan ===")
+        result = run_discovery_scan()
+        path = ensure_out() / f"discovery_result_{result.get('session_id', 'unknown')}.json"
+        path.write_text(json.dumps(result, indent=2), encoding="utf-8")
+        outputs["controlled_discovery_scan"] = str(path.relative_to(ROOT))
+        if result.get("found"):
+            offsets = result.get("inferred_offsets", {})
+            lines.append(
+                f"Controlled discovery: found {result['hit_count']} hits, "
+                f"text_offset={offsets.get('best_text_offset')}"
+            )
+            print(f"\nBest text_offset: {offsets.get('best_text_offset')}")
+            print(f"Confidence: {offsets.get('confidence')}")
+        else:
+            lines.append(f"Controlled discovery: {result.get('error', 'no hits')}")
+            print(f"\n{result.get('error', 'Discovery failed')}")
         print(f"Wrote {path}")
 
     summary = {
