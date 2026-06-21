@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Dashboard · M&amp;M Item DB</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="live.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Live Dashboard</h1>
+    <span class="tag">chat · market · guild · <a href="../index.html">← Item DB</a> · <a href="../stats/index.html">Play Stats</a></span>
+  </div>
+  <nav class="dash-tabs">
+    <button class="dash-tab active" data-panel="chat">Chat Feed</button>
+    <button class="dash-tab" data-panel="market">Market</button>
+    <button class="dash-tab" data-panel="guild">Guild</button>
+    <button class="dash-tab" data-panel="combat">Combat</button>
+  </nav>
+</header>
+
+<main class="dash-main">
+  <!-- STATUS BAR -->
+  <section class="status-bar">
+    <div class="status-item">
+      <span class="status-label">Data Source</span>
+      <span id="data-source" class="status-value">Loading...</span>
+    </div>
+    <div class="status-item">
+      <span class="status-label">Messages</span>
+      <span id="msg-count" class="status-value">0</span>
+    </div>
+    <div class="status-item">
+      <span class="status-label">Last Update</span>
+      <span id="last-update" class="status-value">—</span>
+    </div>
+    <button id="refresh-data" class="btn-refresh">Refresh Data</button>
+  </section>
+
+  <!-- CHAT FEED PANEL -->
+  <section id="panel-chat" class="dash-panel active">
+    <div class="panel-header">
+      <h2>Chat Feed</h2>
+      <div class="chat-controls">
+        <input type="search" id="chat-search" placeholder="Search messages...">
+        <select id="chat-channel-filter">
+          <option value="">All Channels</option>
+          <option value="guild">Guild</option>
+          <option value="auction">Auction</option>
+          <option value="combat">Combat</option>
+          <option value="system">System</option>
+          <option value="tell">Tells</option>
+          <option value="shout">Shout</option>
+          <option value="say">Say</option>
+          <option value="group">Group</option>
+          <option value="raid">Raid</option>
+        </select>
+        <button id="export-chat" class="btn-export">Export</button>
+      </div>
+    </div>
+
+    <div class="channel-stats" id="channel-stats"></div>
+
+    <div class="chat-feed" id="chat-feed">
+      <div class="chat-empty">No chat data loaded. Click "Refresh Data" to capture messages from game.</div>
+    </div>
+  </section>
+
+  <!-- MARKET PANEL -->
+  <section id="panel-market" class="dash-panel">
+    <div class="panel-header">
+      <h2>Auction Market</h2>
+      <div class="market-controls">
+        <input type="search" id="market-search" placeholder="Search items...">
+        <select id="market-type">
+          <option value="">All</option>
+          <option value="wts">WTS (Selling)</option>
+          <option value="wtb">WTB (Buying)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="market-summary" id="market-summary">
+      <div class="summary-card">
+        <span class="card-value" id="wts-count">0</span>
+        <span class="card-label">WTS Listings</span>
+      </div>
+      <div class="summary-card">
+        <span class="card-value" id="wtb-count">0</span>
+        <span class="card-label">WTB Requests</span>
+      </div>
+      <div class="summary-card">
+        <span class="card-value" id="unique-items">0</span>
+        <span class="card-label">Unique Items</span>
+      </div>
+      <div class="summary-card">
+        <span class="card-value" id="active-sellers">0</span>
+        <span class="card-label">Active Sellers</span>
+      </div>
+    </div>
+
+    <div class="market-grid">
+      <div class="market-listings">
+        <h3>Recent Listings</h3>
+        <div class="listings-table" id="listings-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Player</th>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="listings-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="market-items">
+        <h3>Popular Items</h3>
+        <div id="popular-items" class="popular-items"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUILD PANEL -->
+  <section id="panel-guild" class="dash-panel">
+    <div class="panel-header">
+      <h2>Guild Activity</h2>
+      <div class="guild-controls">
+        <select id="guild-event-filter">
+          <option value="">All Events</option>
+          <option value="levelup">Level Ups</option>
+          <option value="promotion">Promotions</option>
+          <option value="join">Joins</option>
+          <option value="leave">Leaves</option>
+          <option value="kick">Kicks</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="guild-summary" id="guild-summary">
+      <div class="summary-card highlight">
+        <span class="card-value" id="total-levelups">0</span>
+        <span class="card-label">Level Ups</span>
+      </div>
+      <div class="summary-card">
+        <span class="card-value" id="total-promotions">0</span>
+        <span class="card-label">Promotions</span>
+      </div>
+      <div class="summary-card">
+        <span class="card-value" id="total-joins">0</span>
+        <span class="card-label">Joins</span>
+      </div>
+      <div class="summary-card warn">
+        <span class="card-value" id="total-leaves">0</span>
+        <span class="card-label">Leaves/Kicks</span>
+      </div>
+    </div>
+
+    <div class="guild-grid">
+      <div class="guild-timeline">
+        <h3>Activity Timeline</h3>
+        <div id="guild-timeline" class="timeline"></div>
+      </div>
+      <div class="guild-leaderboard">
+        <h3>Level Up Leaders</h3>
+        <div id="levelup-leaders" class="leaderboard"></div>
+      </div>
+    </div>
+
+    <div class="guild-members">
+      <h3>Member Activity</h3>
+      <table class="members-table">
+        <thead>
+          <tr>
+            <th>Player</th>
+            <th>Event</th>
+            <th>Details</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody id="guild-events-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- COMBAT PANEL -->
+  <section id="panel-combat" class="dash-panel">
+    <div class="panel-header">
+      <h2>Combat Analytics</h2>
+      <div class="combat-controls">
+        <select id="combat-type-filter">
+          <option value="">All Types</option>
+          <option value="damage">Damage</option>
+          <option value="heal">Healing</option>
+          <option value="death">Deaths</option>
+          <option value="spell">Spells</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="combat-summary" id="combat-summary">
+      <div class="summary-card damage">
+        <span class="card-value" id="total-damage">0</span>
+        <span class="card-label">Total Damage</span>
+      </div>
+      <div class="summary-card heal">
+        <span class="card-value" id="total-healing">0</span>
+        <span class="card-label">Total Healing</span>
+      </div>
+      <div class="summary-card">
+        <span class="card-value" id="combat-events">0</span>
+        <span class="card-label">Combat Events</span>
+      </div>
+      <div class="summary-card death">
+        <span class="card-value" id="total-deaths">0</span>
+        <span class="card-label">Deaths</span>
+      </div>
+    </div>
+
+    <div class="combat-grid">
+      <div class="combat-feed">
+        <h3>Combat Log</h3>
+        <div id="combat-log" class="combat-log"></div>
+      </div>
+      <div class="combat-breakdown">
+        <h3>Damage Breakdown</h3>
+        <div id="damage-breakdown" class="breakdown-chart"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span id="dash-meta">M&amp;M Live Dashboard · Data captured from game memory</span>
+</footer>
+
+<script src="live-data.js"></script>
+<script src="live.js"></script>
+</body>
+</html>
