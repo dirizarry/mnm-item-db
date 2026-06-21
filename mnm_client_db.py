@@ -189,6 +189,27 @@ def main() -> int:
         action="store_true",
         help="Scan memory for controlled experiment signatures",
     )
+    ap.add_argument(
+        "--chat-capture",
+        action="store_true",
+        help="Capture all chat channels from game memory",
+    )
+    ap.add_argument(
+        "--chat-channels",
+        nargs="+",
+        help="Filter chat capture to specific channels (guild, auction, combat, system, tell, group, shout)",
+    )
+    ap.add_argument(
+        "--chat-output",
+        type=str,
+        help="Output file for chat capture (default: data/client/chat_capture.json)",
+    )
+    ap.add_argument(
+        "--chat-format",
+        choices=["json", "txt", "csv"],
+        default="json",
+        help="Output format for chat capture",
+    )
     ap.add_argument("--all", action="store_true")
     args = ap.parse_args()
 
@@ -216,6 +237,7 @@ def main() -> int:
             args.extract_offsets,
             args.controlled_discovery_prepare,
             args.controlled_discovery_scan,
+            args.chat_capture,
         )
     ):
         ap.print_help()
@@ -482,6 +504,36 @@ def main() -> int:
             lines.append(f"Controlled discovery: {result.get('error', 'no hits')}")
             print(f"\n{result.get('error', 'Discovery failed')}")
         print(f"Wrote {path}")
+
+    if args.chat_capture:
+        from client_re.chat_capture import capture_chat, save_chat_log
+
+        print("\n=== Chat Capture ===")
+        try:
+            messages = capture_chat(
+                channels=args.chat_channels,
+                max_messages=5000,
+            )
+            print(f"Captured {len(messages)} messages")
+
+            # Group by channel
+            by_channel: dict[str, int] = {}
+            for m in messages:
+                by_channel[m.channel] = by_channel.get(m.channel, 0) + 1
+
+            for channel, count in sorted(by_channel.items(), key=lambda x: -x[1]):
+                print(f"  {channel}: {count}")
+
+            # Save
+            output_path = args.chat_output or "data/client/chat_capture.json"
+            path = save_chat_log(messages, output_path, format=args.chat_format)
+            outputs["chat_capture"] = str(path)
+            lines.append(f"Chat capture: {len(messages)} messages")
+            print(f"\nSaved to {path}")
+
+        except RuntimeError as e:
+            print(f"ERROR: {e}")
+            lines.append(f"Chat capture failed: {e}")
 
     summary = {
         "generated": datetime.now(timezone.utc).isoformat(),
