@@ -51,48 +51,85 @@ class ChatMessage:
         }
 
 
-# Channel detection patterns
-CHANNEL_PATTERNS = {
-    "guild": [
-        re.compile(r"(?:leveled to \d+|has joined the guild|has left the guild|has been promoted|has been kicked)", re.I),
-        re.compile(r"\[Guild\]", re.I),
-    ],
-    "auction": [
-        re.compile(r"(?:auctions?,?|WTS|WTB)", re.I),
-        re.compile(r"\[Auction\]", re.I),
-    ],
-    "combat": [
-        re.compile(r"(?:points? of (?:\w+ )?damage|have slain|has been slain|begin casting|heals? .* for \d+)", re.I),
-        re.compile(r"\[Combat\]", re.I),
-    ],
-    "system": [
-        re.compile(r"(?:You have entered|Your .* is increased|You receive|You gain|Experience!)", re.I),
-        re.compile(r"\[System\]", re.I),
-    ],
-    "tell": [
+# Channel detection patterns - ORDER MATTERS (first match wins)
+# More specific patterns must come before general ones
+CHANNEL_PATTERNS = [
+    # OOC must come before auction (OOC often contains WTS/WTB)
+    ("ooc", [
+        re.compile(r"says? out of character,", re.I),
+        re.compile(r"\[OOC\]", re.I),
+    ]),
+    # Tell - both inbound and outbound
+    ("tell", [
         re.compile(r"tells? you,", re.I),
+        re.compile(r"You (?:tell|told) \w+,", re.I),  # outbound tells
         re.compile(r"\[Tell\]", re.I),
-    ],
-    "group": [
-        re.compile(r"(?:group says,|party says,)", re.I),
-        re.compile(r"\[Group\]", re.I),
-    ],
-    "raid": [
-        re.compile(r"raid says,", re.I),
-        re.compile(r"\[Raid\]", re.I),
-    ],
-    "say": [
-        re.compile(r"\bsays?,", re.I),
-        re.compile(r"\[Say\]", re.I),
-    ],
-    "shout": [
+    ]),
+    # Shout before say (shout is more specific)
+    ("shout", [
         re.compile(r"shouts?,", re.I),
         re.compile(r"\[Shout\]", re.I),
-    ],
-    "ooc": [
-        re.compile(r"\[OOC\]", re.I),
-    ],
-}
+    ]),
+    # Group/Raid before general say
+    ("group", [
+        re.compile(r"(?:group says,|party says,)", re.I),
+        re.compile(r"\[Group\]", re.I),
+    ]),
+    ("raid", [
+        re.compile(r"raid says,", re.I),
+        re.compile(r"\[Raid\]", re.I),
+    ]),
+    # Combat - expanded patterns
+    ("combat", [
+        re.compile(r"(?:points? of (?:\w+ )?damage)", re.I),
+        re.compile(r"(?:have slain|has been slain|you have slain)", re.I),
+        re.compile(r"(?:begin casting|casting is interrupted|spell fizzles)", re.I),
+        re.compile(r"(?:heals? (?:you|your|\w+) for \d+)", re.I),
+        re.compile(r"(?:hits? (?:you|your|\w+) for \d+)", re.I),
+        re.compile(r"(?:misses?|parr(?:y|ies)|dodge(?:s)?|block(?:s)?)", re.I),
+        re.compile(r"(?:You slash|You crush|You pierce|You bash)", re.I),
+        re.compile(r"\[Combat\]", re.I),
+    ]),
+    # System messages
+    ("system", [
+        re.compile(r"(?:You have entered|Your .* is increased|You receive|You gain)", re.I),
+        re.compile(r"Experience!", re.I),
+        re.compile(r"\[System\]", re.I),
+    ]),
+    # Auction
+    ("auction", [
+        re.compile(r"\w+ auctions?,", re.I),
+        re.compile(r"(?:^|\s)(?:WTS|WTB)\b", re.I),
+        re.compile(r"\[Auction\]", re.I),
+    ]),
+    # Guild - be careful, sample data matches these patterns
+    ("guild", [
+        re.compile(r"leveled to \d+", re.I),
+        re.compile(r"has joined the guild", re.I),
+        re.compile(r"has left the guild", re.I),
+        re.compile(r"has been promoted", re.I),
+        re.compile(r"has been kicked", re.I),
+        re.compile(r"\[Guild\]", re.I),
+    ]),
+    # Say (general - last resort before unknown)
+    ("say", [
+        re.compile(r"\w+ says?,", re.I),
+        re.compile(r"\[Say\]", re.I),
+    ]),
+]
+
+# Names that look like sample/tutorial data (fantasy-perfect naming)
+SAMPLE_DATA_NAMES = re.compile(
+    r"^(?:AerithWind|GrimReaver|EmberWisp|VexIron|StarViper|MistWalker|"
+    r"NightShade|BloodRaven|MoonDrift|DuskWarden|ShadowViper|ArcaneRift|"
+    r"FrostReaver|RuneViper|MistRanger|ShadowBane|NovaSpark|StormChaser|"
+    r"ThornWeaver|DawnStrider|FrostWarden|SoulBinder|TideCaller|VoidStalker|"
+    r"SolarFlare|BladeWarden|LunaStarlight|DuskRanger|BlazeFury|SkyLancer|"
+    r"StarCrusader|StormWisp|NightStrider|KaelDraconis|TalonFrost|SylphArrow|"
+    r"IronClaw|VortexTide|CinderWolf|IronSpecter|LightWraith|DawnChaser|"
+    r"ThunderWisp|ZephyrBlade|RuneCrafter|FangSaber|GaleStriker|FlameSorcerer|"
+    r"EmberTalon|StarReaver)\b", re.I
+)
 
 # Text indicators for chat content (UTF-16-LE encoded)
 CHAT_INDICATORS = [
@@ -116,11 +153,22 @@ CHAT_INDICATORS = [
     b"Y\x00o\x00u\x00 \x00r\x00e\x00c\x00e\x00i\x00v\x00e\x00",  # "You receive"
     b"Y\x00o\x00u\x00 \x00g\x00a\x00i\x00n\x00",  # "You gain"
     b"E\x00x\x00p\x00e\x00r\x00i\x00e\x00n\x00c\x00e\x00",  # "Experience"
-    # Tell
+    # Tell - inbound and outbound
     b"t\x00e\x00l\x00l\x00s\x00 \x00y\x00o\x00u\x00,\x00",  # "tells you,"
+    b"Y\x00o\x00u\x00 \x00t\x00o\x00l\x00d\x00",  # "You told"
+    b"Y\x00o\x00u\x00 \x00t\x00e\x00l\x00l\x00",  # "You tell"
     # Say/Shout
     b"s\x00a\x00y\x00s\x00,\x00",  # "says,"
     b"s\x00h\x00o\x00u\x00t\x00s\x00,\x00",  # "shouts,"
+    # OOC - out of character
+    b"o\x00u\x00t\x00 \x00o\x00f\x00 \x00c\x00h\x00a\x00r\x00a\x00c\x00t\x00e\x00r\x00",  # "out of character"
+    # More combat patterns
+    b"Y\x00o\x00u\x00 \x00s\x00l\x00a\x00s\x00h\x00",  # "You slash"
+    b"Y\x00o\x00u\x00 \x00c\x00r\x00u\x00s\x00h\x00",  # "You crush"
+    b"Y\x00o\x00u\x00 \x00p\x00i\x00e\x00r\x00c\x00e\x00",  # "You pierce"
+    b"Y\x00o\x00u\x00 \x00b\x00a\x00s\x00h\x00",  # "You bash"
+    b"h\x00i\x00t\x00s\x00 \x00y\x00o\x00u\x00",  # "hits you"
+    b"m\x00i\x00s\x00s\x00e\x00s\x00",  # "misses"
 ]
 
 
@@ -172,12 +220,31 @@ def _clean_message(text: str) -> str:
 
 
 def _classify_channel(text: str) -> str:
-    """Classify message channel based on content."""
-    for channel, patterns in CHANNEL_PATTERNS.items():
+    """Classify message channel based on content. Order matters - first match wins."""
+    for channel, patterns in CHANNEL_PATTERNS:
         for pattern in patterns:
             if pattern.search(text):
                 return channel
     return "unknown"
+
+
+def _is_sample_data(text: str) -> bool:
+    """Check if message looks like sample/tutorial data."""
+    # Check for known sample data names
+    if SAMPLE_DATA_NAMES.search(text):
+        return True
+    # Filter class/ability help text
+    if text.startswith("Experienced "):
+        return True
+    # Filter garbage - too many non-printable or unusual chars
+    non_printable = sum(1 for c in text if ord(c) < 32 or ord(c) > 126)
+    if non_printable > len(text) * 0.3:
+        return True
+    # Filter high noise ratio (lots of special chars, minimal words)
+    alpha_ratio = sum(1 for c in text if c.isalpha()) / max(len(text), 1)
+    if alpha_ratio < 0.4:
+        return True
+    return False
 
 
 def scan_chat_regions(
@@ -229,6 +296,10 @@ def scan_chat_regions(
 
                 text = _clean_message(raw)
                 if len(text) < 15:
+                    continue
+
+                # Filter out sample/tutorial data
+                if _is_sample_data(text):
                     continue
 
                 channel = _classify_channel(text)

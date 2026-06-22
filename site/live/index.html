@@ -37,6 +37,10 @@
       <span id="last-update" class="status-value">—</span>
     </div>
     <button id="refresh-data" class="btn-refresh">Refresh Data</button>
+    <label class="auto-refresh-toggle">
+      <input type="checkbox" id="auto-refresh">
+      <span>Auto-refresh</span>
+    </label>
   </section>
 
   <!-- CHAT FEED PANEL -->
@@ -47,16 +51,18 @@
         <input type="search" id="chat-search" placeholder="Search messages...">
         <select id="chat-channel-filter">
           <option value="">All Channels</option>
-          <option value="guild">Guild</option>
+          <option value="ooc">OOC</option>
           <option value="auction">Auction</option>
           <option value="combat">Combat</option>
-          <option value="system">System</option>
           <option value="tell">Tells</option>
           <option value="shout">Shout</option>
           <option value="say">Say</option>
+          <option value="guild">Guild</option>
           <option value="group">Group</option>
           <option value="raid">Raid</option>
+          <option value="system">System</option>
         </select>
+        <input type="text" id="chat-player-filter" placeholder="Filter by player...">
         <button id="export-chat" class="btn-export">Export</button>
       </div>
     </div>

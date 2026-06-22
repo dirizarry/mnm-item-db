@@ -20,6 +20,8 @@
   --say: #22c55e;
   --group: #06b6d4;
   --raid: #8b5cf6;
+  --ooc: #14b8a6;
+  --unknown: #6b7280;
 }
 
 * { box-sizing: border-box; }
@@ -135,6 +137,25 @@ header {
   background: var(--accent-dim);
 }
 
+.auto-refresh-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.auto-refresh-toggle input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+
+.auto-refresh-toggle:hover {
+  color: var(--text);
+}
+
 /* Main Content */
 .dash-main {
   padding: 0;
@@ -238,6 +259,7 @@ input[type="search"]:focus, select:focus {
 .channel-badge.say .dot { background: var(--say); }
 .channel-badge.group .dot { background: var(--group); }
 .channel-badge.raid .dot { background: var(--raid); }
+.channel-badge.ooc .dot { background: var(--ooc); }
 .channel-badge.unknown .dot { background: var(--text-dim); }
 
 /* Chat Feed */
@@ -286,6 +308,7 @@ input[type="search"]:focus, select:focus {
 .chat-channel.say { background: var(--say); color: white; }
 .chat-channel.group { background: var(--group); color: white; }
 .chat-channel.raid { background: var(--raid); color: white; }
+.chat-channel.ooc { background: var(--ooc); color: white; }
 .chat-channel.unknown { background: var(--text-dim); color: white; }
 
 .chat-text {

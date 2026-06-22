@@ -11,6 +11,8 @@
   let filteredChat = [];
   let currentChannel = '';
   let searchQuery = '';
+  let playerFilter = '';
+  let autoRefreshInterval = null;
 
   // DOM Elements
   const els = {
@@ -19,6 +21,7 @@
     msgCount: document.getElementById('msg-count'),
     lastUpdate: document.getElementById('last-update'),
     refreshBtn: document.getElementById('refresh-data'),
+    autoRefresh: document.getElementById('auto-refresh'),
 
     // Tabs
     tabs: document.querySelectorAll('.dash-tab'),
@@ -27,6 +30,7 @@
     // Chat
     chatSearch: document.getElementById('chat-search'),
     chatChannelFilter: document.getElementById('chat-channel-filter'),
+    chatPlayerFilter: document.getElementById('chat-player-filter'),
     chatFeed: document.getElementById('chat-feed'),
     channelStats: document.getElementById('channel-stats'),
     exportChat: document.getElementById('export-chat'),
@@ -84,8 +88,10 @@
   // Event listeners
   function setupEventListeners() {
     els.refreshBtn.addEventListener('click', loadData);
+    els.autoRefresh.addEventListener('change', toggleAutoRefresh);
     els.chatSearch.addEventListener('input', debounce(filterChat, 200));
     els.chatChannelFilter.addEventListener('change', filterChat);
+    els.chatPlayerFilter.addEventListener('input', debounce(filterChat, 200));
     els.exportChat.addEventListener('click', exportChatData);
     els.marketSearch.addEventListener('input', debounce(filterMarket, 200));
     els.marketType.addEventListener('change', filterMarket);
@@ -93,25 +99,36 @@
     els.combatTypeFilter.addEventListener('change', filterCombat);
   }
 
+  // Auto-refresh toggle
+  function toggleAutoRefresh() {
+    if (els.autoRefresh.checked) {
+      // Start polling every 30 seconds
+      autoRefreshInterval = setInterval(loadData, 30000);
+      els.dataSource.textContent += ' (auto)';
+    } else {
+      // Stop polling
+      clearInterval(autoRefreshInterval);
+      autoRefreshInterval = null;
+    }
+  }
+
   // Load data from file or API
   async function loadData() {
     els.dataSource.textContent = 'Loading...';
 
     try {
-      // Try to load from bundled data first
-      if (typeof LIVE_DATA !== 'undefined') {
+      // Always try fetching fresh data first (cache bust with timestamp)
+      const response = await fetch('../../data/client/chat_snapshot.json?t=' + Date.now());
+      if (response.ok) {
+        const data = await response.json();
+        chatData = data.messages || [];
+        els.dataSource.textContent = 'Live data';
+      } else if (typeof LIVE_DATA !== 'undefined') {
+        // Fall back to bundled data
         chatData = LIVE_DATA.messages || [];
         els.dataSource.textContent = 'Bundled data';
       } else {
-        // Try fetching from local file
-        const response = await fetch('../../data/client/chat_snapshot.json');
-        if (response.ok) {
-          const data = await response.json();
-          chatData = data.messages || [];
-          els.dataSource.textContent = 'Local file';
-        } else {
-          throw new Error('No data available');
-        }
+        throw new Error('No data available');
       }
 
       els.msgCount.textContent = chatData.length.toLocaleString();
@@ -144,11 +161,24 @@
   function filterChat() {
     currentChannel = els.chatChannelFilter.value;
     searchQuery = els.chatSearch.value.toLowerCase();
+    playerFilter = els.chatPlayerFilter.value.toLowerCase();
 
     filteredChat = chatData.filter(msg => {
       if (currentChannel && msg.channel !== currentChannel) return false;
       if (searchQuery && !msg.text.toLowerCase().includes(searchQuery)) return false;
+      // Player filter - matches at word boundary (start of message or after space)
+      if (playerFilter) {
+        const text = msg.text.toLowerCase();
+        const pattern = new RegExp('(?:^|\\s)' + playerFilter.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+        if (!pattern.test(text)) return false;
+      }
       return true;
+    });
+
+    // Sort newest first
+    filteredChat.sort((a, b) => {
+      if (!a.timestamp || !b.timestamp) return 0;
+      return new Date(b.timestamp) - new Date(a.timestamp);
     });
 
     renderChatFeed();

@@ -37,7 +37,7 @@ def load_existing_data() -> dict | None:
     snapshot_path = DATA_CLIENT / "chat_snapshot.json"
     if snapshot_path.exists():
         try:
-            return json.loads(snapshot_path.read_text())
+            return json.loads(snapshot_path.read_text(encoding="utf-8"))
         except Exception as e:
             print(f"Warning: Could not load existing snapshot: {e}")
     return None
@@ -66,7 +66,7 @@ def main():
         if data:
             # Save snapshot
             snapshot_path = DATA_CLIENT / "chat_snapshot.json"
-            snapshot_path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
+            snapshot_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
             print(f"Saved snapshot to {snapshot_path}")
 
     if not data:
