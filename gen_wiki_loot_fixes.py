@@ -18,7 +18,12 @@ import json
 import re
 from pathlib import Path
 
-from build_wiki_review import entry_from_files, make_review_header, write_review_bundle
+from build_wiki_review import (
+    collect_from_loot_dir,
+    entry_from_files,
+    make_review_header,
+    write_review_bundle,
+)
 from mnm_wiki import fetch_contents, parse_params, session, wiki_links
 from mnm_zones import normalize_zone_name
 from wiki_page_stubs import stub_item_page, stub_namedmob_page
@@ -449,16 +454,22 @@ def main() -> int:
         print(
             f"  Skipped {skipped_rejected} rejected page(s) — see data/wiki-fixes/loot/review-state.json"
         )
+    # Rebuild the review bundle from the ENTIRE loot dir (diffing each file
+    # against the live wiki), not just the files this run happened to write.
+    # A run that changes only 1 page must NOT clobber the accumulated queue.
+    all_entries, bundle_stats = collect_from_loot_dir()
     review_path = write_review_bundle(
-        review_entries,
+        all_entries,
         stats={
             "candidate_edges": len(candidates),
             "written": written,
-            "skipped_rejected": skipped_rejected,
+            "skipped_rejected": bundle_stats.get("skipped_rejected", skipped_rejected),
+            "skipped_unchanged": bundle_stats.get("skipped_unchanged", 0),
             "skipped_no_wiki": skipped_no_wiki,
             "stubbed_pages": stubbed_pages,
         },
     )
+    print(f"Review bundle: {len(all_entries)} fix(es) queued from full loot dir")
     print(f"Review UI: {review_path.relative_to(ROOT)}")
     print("  Open http://127.0.0.1:<port>/site/wiki-review/index.html (serve repo root over HTTP)")
     print("  Or: python -m http.server 8080  from site/ -> http://localhost:8080/wiki-review/")

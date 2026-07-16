@@ -1,0 +1,693 @@
+{
+  "zone": "Fallen Pass",
+  "point_count": 465,
+  "landmark_count": 68,
+  "bbox": {
+    "min_x": -283.693,
+    "min_z": -384.46,
+    "max_x": 689.652,
+    "max_z": 2189.4
+  },
+  "landmarks": [
+    {
+      "name": "a restless skeleton",
+      "label": "a restless skeleton (x19)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 19,
+      "x": 24.41,
+      "z": 24.31,
+      "y": 140.59
+    },
+    {
+      "name": "a Mur'Hua escapee",
+      "label": "a Mur'Hua escapee (x17)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 17,
+      "x": -51.16,
+      "z": 285.09,
+      "y": 202.08
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x15)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 15,
+      "x": 162.67,
+      "z": 253.87,
+      "y": 146.36
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 33.11,
+      "z": -67.0,
+      "y": 99.23
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 216.28,
+      "z": -237.38,
+      "y": 56.75
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 214.01,
+      "z": -97.55,
+      "y": 55.2
+    },
+    {
+      "name": "a Mur'Hua escapee",
+      "label": "a Mur'Hua escapee (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 64.52,
+      "z": 273.47,
+      "y": 214.19
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -15.6,
+      "z": 146.16,
+      "y": 100.1
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -25.59,
+      "z": 221.68,
+      "y": 98.92
+    },
+    {
+      "name": "a Plagueborn myrmidon",
+      "label": "a Plagueborn myrmidon (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -51.95,
+      "z": -187.67,
+      "y": 99.03
+    },
+    {
+      "name": "a Pyrmos mercenary's pet",
+      "label": "a Pyrmos mercenary's pet (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 171.05,
+      "z": 252.16,
+      "y": 147.08
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 168.57,
+      "z": -5.56,
+      "y": 55.28
+    },
+    {
+      "name": "a Plagueborn myrmidon",
+      "label": "a Plagueborn myrmidon (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": -100.86,
+      "z": -104.28,
+      "y": 98.63
+    },
+    {
+      "name": "a Plagueborn patrolman",
+      "label": "a Plagueborn patrolman (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": -4.55,
+      "z": 223.19,
+      "y": 100.2
+    },
+    {
+      "name": "a Plagueborn scholar",
+      "label": "a Plagueborn scholar (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": -45.64,
+      "z": 177.51,
+      "y": 99.21
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -47.32,
+      "z": -79.56,
+      "y": 98.96
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -88.54,
+      "z": 60.88,
+      "y": 99.06
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 348.08,
+      "z": -253.88,
+      "y": 70.09
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 134.46,
+      "z": -106.07,
+      "y": 55.26
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 201.52,
+      "z": -169.74,
+      "y": 55.44
+    },
+    {
+      "name": "a plague rat",
+      "label": "a plague rat (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 38.69,
+      "z": -95.99,
+      "y": 99.02
+    },
+    {
+      "name": "a restless skeleton",
+      "label": "a restless skeleton (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -37.12,
+      "z": 56.99,
+      "y": 137.18
+    },
+    {
+      "name": "Iron Vein",
+      "label": "Iron Vein (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -33.23,
+      "z": 285.64,
+      "y": 200.38
+    },
+    {
+      "name": "Phoenix Flower",
+      "label": "Phoenix Flower (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 68.51,
+      "z": 254.71,
+      "y": 201.95
+    },
+    {
+      "name": "a Mur'Hua escapee",
+      "label": "a Mur'Hua escapee (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -104.28,
+      "z": 345.11,
+      "y": 202.56
+    },
+    {
+      "name": "a Plagueborn drake",
+      "label": "a Plagueborn drake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 113.47,
+      "z": 370.19,
+      "y": 158.45
+    },
+    {
+      "name": "a Plagueborn scholar",
+      "label": "a Plagueborn scholar (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 29.5,
+      "z": -108.7,
+      "y": 99.0
+    },
+    {
+      "name": "a Red Mantle escort",
+      "label": "a Red Mantle escort (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 102.64,
+      "z": 219.43,
+      "y": 139.04
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 195.48,
+      "z": -300.53,
+      "y": 55.46
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 183.95,
+      "z": -153.32,
+      "y": 55.3
+    },
+    {
+      "name": "a restless ghoul",
+      "label": "a restless ghoul (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 38.62,
+      "z": 45.94,
+      "y": 140.66
+    },
+    {
+      "name": "a restless skeleton",
+      "label": "a restless skeleton (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -46.23,
+      "z": -6.05,
+      "y": 140.5
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 3.21,
+      "z": -57.98,
+      "y": 70.54
+    },
+    {
+      "name": "Stygian Moss",
+      "label": "Stygian Moss (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 6.23,
+      "z": -53.8,
+      "y": 70.55
+    },
+    {
+      "name": "a Mur'Hua escapee",
+      "label": "a Mur'Hua escapee (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 157.39,
+      "z": 364.98,
+      "y": 197.07
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 33.58,
+      "z": -146.79,
+      "y": 99.0
+    },
+    {
+      "name": "a Plagueborn citizen",
+      "label": "a Plagueborn citizen (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -66.43,
+      "z": -11.57,
+      "y": 99.0
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 271.04,
+      "z": -47.46,
+      "y": 132.8
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 74.83,
+      "z": 196.93,
+      "y": 138.98
+    },
+    {
+      "name": "a Skri'Var guard",
+      "label": "a Skri'Var guard (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -113.08,
+      "z": 108.04,
+      "y": 157.0
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 137.52,
+      "z": -304.52,
+      "y": 57.74
+    },
+    {
+      "name": "a restless ghoul",
+      "label": "a restless ghoul (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -72.51,
+      "z": -23.22,
+      "y": 140.48
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 1.96,
+      "z": 215.77,
+      "y": 103.66
+    },
+    {
+      "name": "Darkfall's Corpse",
+      "label": "Darkfall's Corpse (x2)",
+      "etype": 3,
+      "etype_label": "corpse",
+      "count": 2,
+      "x": 115.99,
+      "z": 253.76,
+      "y": 145.1
+    },
+    {
+      "name": "Iron Vein",
+      "label": "Iron Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -93.21,
+      "z": 179.87,
+      "y": 193.02
+    },
+    {
+      "name": "Iron Vein",
+      "label": "Iron Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 61.57,
+      "z": 303.51,
+      "y": 185.69
+    },
+    {
+      "name": "Ironroot",
+      "label": "Ironroot (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 39.16,
+      "z": 143.16,
+      "y": 129.03
+    },
+    {
+      "name": "Last Breath",
+      "label": "Last Breath (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 52.82,
+      "z": 48.63,
+      "y": 140.47
+    },
+    {
+      "name": "Last Breath",
+      "label": "Last Breath (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -78.38,
+      "z": 1.89,
+      "y": 119.66
+    },
+    {
+      "name": "Limestone Deposit",
+      "label": "Limestone Deposit (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 23.61,
+      "z": 308.41,
+      "y": 211.31
+    },
+    {
+      "name": "Rich Iron Vein",
+      "label": "Rich Iron Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 53.59,
+      "z": 276.42,
+      "y": 196.88
+    },
+    {
+      "name": "Stranglevine",
+      "label": "Stranglevine (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 22.36,
+      "z": 193.31,
+      "y": 119.9
+    },
+    {
+      "name": "a Mur'Hua shaman",
+      "label": "a Mur'Hua shaman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -57.94,
+      "z": 294.34,
+      "y": 200.55
+    },
+    {
+      "name": "a Mur'Hua shaman",
+      "label": "a Mur'Hua shaman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 53.42,
+      "z": 301.37,
+      "y": 214.15
+    },
+    {
+      "name": "a Mur'Hua tracker",
+      "label": "a Mur'Hua tracker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -81.7,
+      "z": 313.04,
+      "y": 206.81
+    },
+    {
+      "name": "a Plagueborn Skri'Var",
+      "label": "a Plagueborn Skri'Var (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -91.05,
+      "z": 132.1,
+      "y": 98.8
+    },
+    {
+      "name": "a Plagueborn drake",
+      "label": "a Plagueborn drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 261.51,
+      "z": 301.55,
+      "y": 139.49
+    },
+    {
+      "name": "a Plagueborn worshipper",
+      "label": "a Plagueborn worshipper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -15.93,
+      "z": 167.68,
+      "y": 100.29
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 128.8,
+      "z": 124.09,
+      "y": 139.77
+    },
+    {
+      "name": "a Pyrmos mercenary's pet",
+      "label": "a Pyrmos mercenary's pet (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 128.41,
+      "z": 126.04,
+      "y": 139.7
+    },
+    {
+      "name": "a Skri'Var slave hunter",
+      "label": "a Skri'Var slave hunter (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 49.85,
+      "z": 259.2,
+      "y": 194.53
+    },
+    {
+      "name": "a Skri'Var tracker",
+      "label": "a Skri'Var tracker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 52.14,
+      "z": 258.6,
+      "y": 193.93
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 280.66,
+      "z": -224.41,
+      "y": 56.54
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 205.04,
+      "z": -223.43,
+      "y": 57.52
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 128.06,
+      "z": -221.42,
+      "y": 55.22
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 135.36,
+      "z": -116.54,
+      "y": 55.24
+    },
+    {
+      "name": "a restless ghoul",
+      "label": "a restless ghoul (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -2.73,
+      "z": -1.87,
+      "y": 140.7
+    },
+    {
+      "name": "an undead rat",
+      "label": "an undead rat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -5.43,
+      "z": -31.52,
+      "y": 70.54
+    }
+  ]
+}

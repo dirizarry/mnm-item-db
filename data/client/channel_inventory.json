@@ -1,0 +1,900 @@
+{
+  "enum": "Channel",
+  "members": 106,
+  "note": "value == ordinal position (contiguous enum); confirmed = seen in live capture",
+  "inventory": [
+    {
+      "value": 0,
+      "name": "None",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 1,
+      "name": "Error",
+      "observed": true,
+      "count": 7,
+      "examples": [
+        "Only bags can go in bag slots.",
+        "You cannot loot that corpse."
+      ]
+    },
+    {
+      "value": 2,
+      "name": "Warning",
+      "observed": true,
+      "count": 3,
+      "examples": [
+        "You have joined the party.",
+        "You need a target to use that ability."
+      ]
+    },
+    {
+      "value": 3,
+      "name": "Information",
+      "observed": true,
+      "count": 12,
+      "examples": [
+        "Eryn has defeated Skizzo in a duel to the death!",
+        "Barkordor fled from Yatmus and conceded their duel!"
+      ]
+    },
+    {
+      "value": 4,
+      "name": "System",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 5,
+      "name": "Help",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 6,
+      "name": "Say",
+      "observed": true,
+      "count": 29,
+      "examples": [
+        "You say, \"Hail, Rolan Talmula.\"",
+        "Fistomighto says, \"Hail.\""
+      ]
+    },
+    {
+      "value": 7,
+      "name": "Tell",
+      "observed": true,
+      "count": 5,
+      "examples": [
+        "Spuuni tells you, \"Need straps for more of em\"",
+        "Spuuni tells you, \"like 24 straps and I can get your 12 (14) more stirups\""
+      ]
+    },
+    {
+      "value": 8,
+      "name": "TellSent",
+      "observed": true,
+      "count": 4,
+      "examples": [
+        "You tell Spuuni, \"ok let me see what I can make\"",
+        "You tell Spuuni, \"Whatever you made is fine for now.  I need to go hide farm.\""
+      ]
+    },
+    {
+      "value": 9,
+      "name": "Party",
+      "observed": true,
+      "count": 59,
+      "examples": [
+        "You tell your party, \"MB, where we headed?\"",
+        "Streetmoney tells the party, \"kb\""
+      ]
+    },
+    {
+      "value": 10,
+      "name": "Shout",
+      "observed": true,
+      "count": 45,
+      "examples": [
+        "You shout, \"Boo!\"",
+        "Velvet shouts, \"gg enjoy the gold\""
+      ]
+    },
+    {
+      "value": 11,
+      "name": "OOC",
+      "observed": true,
+      "count": 224,
+      "examples": [
+        "Strix says out of character, \"12 archer lfg\"",
+        "Dobitheblade says out of character, \"will all of my spells be on the one vendor "
+      ]
+    },
+    {
+      "value": 12,
+      "name": "Auction",
+      "observed": true,
+      "count": 133,
+      "examples": [
+        "Capis auctions, \"WTB Monk wepon\"",
+        "Duskbane auctions, \"WTB Wood\""
+      ]
+    },
+    {
+      "value": 13,
+      "name": "Guild",
+      "observed": true,
+      "count": 9,
+      "examples": [
+        "You say to your guild, \"Yo!\"",
+        "Rielle tells the guild, \"ay o im walkin ere\""
+      ]
+    },
+    {
+      "value": 14,
+      "name": "GuildOfficer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 15,
+      "name": "Emote",
+      "observed": true,
+      "count": 16,
+      "examples": [
+        "a desert bat screeches as it swoops in to attack you!",
+        "a large rat bares its teeth as it scurries toward Bluechew!"
+      ]
+    },
+    {
+      "value": 16,
+      "name": "Pet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 17,
+      "name": "Roll",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 18,
+      "name": "GM",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 19,
+      "name": "CombatHitMine",
+      "observed": true,
+      "count": 100,
+      "examples": [
+        "You crush a desert bat for 1 point of damage.",
+        "You crush a desert bat for 3 points of damage."
+      ]
+    },
+    {
+      "value": 20,
+      "name": "CombatHitVictim",
+      "observed": true,
+      "count": 8,
+      "examples": [
+        "a desert bat bites YOU for 3 points of damage.",
+        "a desert bat bites YOU for 2 points of damage."
+      ]
+    },
+    {
+      "value": 21,
+      "name": "CombatHitPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 22,
+      "name": "CombatHitOther",
+      "observed": true,
+      "count": 139,
+      "examples": [
+        "Bluechew crushes a young crypt scarab for 5 points of damage.",
+        "Bluechew crushes a young crypt scarab for 7 points of damage."
+      ]
+    },
+    {
+      "value": 23,
+      "name": "CombatHitOtherPlayer",
+      "observed": true,
+      "count": 45,
+      "examples": [
+        "a young crypt scarab bites Bluechew for 2 points of damage.",
+        "a young crypt scarab bites Bluechew for 1 point of damage."
+      ]
+    },
+    {
+      "value": 24,
+      "name": "CombatMissMine",
+      "observed": true,
+      "count": 12,
+      "examples": [
+        "You try to crush a desert bat, but miss!",
+        "You try to crush a desert bat, but a desert bat parries!"
+      ]
+    },
+    {
+      "value": 25,
+      "name": "CombatMissVictim",
+      "observed": true,
+      "count": 4,
+      "examples": [
+        "a desert bat tries to bite YOU, but misses!",
+        "a jackal pup tries to bite YOU, but misses!"
+      ]
+    },
+    {
+      "value": 26,
+      "name": "CombatMissPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 27,
+      "name": "CombatMissOther",
+      "observed": true,
+      "count": 10,
+      "examples": [
+        "Bluechew tries to crush a young crypt scarab, but a young crypt scarab parries!",
+        "Weirdbob tries to slash an emerald grass viper, but an emerald grass viper parri"
+      ]
+    },
+    {
+      "value": 28,
+      "name": "CombatMissOtherPlayer",
+      "observed": true,
+      "count": 3,
+      "examples": [
+        "a forest drakeling tries to bite Spuuni, but Spuuni dodges!",
+        "a bulky bandit tries to pierce Weirdbob, but Weirdbob dodges!"
+      ]
+    },
+    {
+      "value": 29,
+      "name": "LOS",
+      "observed": true,
+      "count": 4,
+      "examples": [
+        "You try to attack, but you are too far away.",
+        "You try to attack, but you must face your target."
+      ]
+    },
+    {
+      "value": 30,
+      "name": "AbilityHitBenefitMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 31,
+      "name": "AbilityHitBenefitVictim",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 32,
+      "name": "AbilityHitBenefitPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 33,
+      "name": "AbilityHitBenefitOther",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "Bluechew's Vampirism heals them for 2 Health.",
+        "Bluechew's Vampirism heals them for 0 Health."
+      ]
+    },
+    {
+      "value": 34,
+      "name": "AbilityHitBenefitOtherPlayer",
+      "observed": true,
+      "count": 6,
+      "examples": [
+        "Weirdbob's Restorative Smite heals Weirdbob for 15 Health.",
+        "Weirdbob's Restorative Smite heals Spuuni for 15 Health."
+      ]
+    },
+    {
+      "value": 35,
+      "name": "AbilityHitDetrimentMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 36,
+      "name": "AbilityHitDetrimentVictim",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 37,
+      "name": "AbilityHitDetrimentPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 38,
+      "name": "AbilityHitDetrimentOther",
+      "observed": true,
+      "count": 9,
+      "examples": [
+        "Bluechew's Vampirism hits a young crypt scarab for 2 points of Corruption Damage",
+        "Bluechew's Vampirism hits a young crypt scarab for 3 points of Corruption Damage"
+      ]
+    },
+    {
+      "value": 39,
+      "name": "AbilityHitDetrimentOtherPlayer",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "a bandit shoots Weirdbob for 55 points of damage.",
+        "a bandit shoots Weirdbob for 58 points of damage."
+      ]
+    },
+    {
+      "value": 40,
+      "name": "DamageShieldHitMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 41,
+      "name": "DamageShieldHitVictim",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "a bandit's Damage Shield hits YOU for 5 points of damage.",
+        "a trail bandit's Damage Shield hits YOU for 5 points of damage."
+      ]
+    },
+    {
+      "value": 42,
+      "name": "DamageShieldHitOther",
+      "observed": true,
+      "count": 6,
+      "examples": [
+        "a bandit's Damage Shield hits Spuuni for 5 points of damage.",
+        "a bandit's Damage Shield hits Temperate for 5 points of damage."
+      ]
+    },
+    {
+      "value": 43,
+      "name": "DamageShieldHitOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 44,
+      "name": "AbilityMissMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 45,
+      "name": "AbilityMissVictim",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 46,
+      "name": "AbilityMissPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 47,
+      "name": "AbilityMissOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 48,
+      "name": "AbilityMissOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 49,
+      "name": "AbilityResistMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 50,
+      "name": "AbilityResistVictim",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 51,
+      "name": "AbilityResistPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 52,
+      "name": "AbilityResistOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 53,
+      "name": "AbilityResistOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 54,
+      "name": "AbilityStatus",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 55,
+      "name": "AbilityMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 56,
+      "name": "AbilityPet",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 57,
+      "name": "AbilityOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 58,
+      "name": "AbilityOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 59,
+      "name": "BuffTickBenefitMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 60,
+      "name": "BuffTickBenefitVictim",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 61,
+      "name": "BuffTickBenefitOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 62,
+      "name": "BuffTickBenefitOtherPlayer",
+      "observed": true,
+      "count": 1,
+      "examples": [
+        "Nincle's Impart Devotion heals Spuuni for 426 Health."
+      ]
+    },
+    {
+      "value": 63,
+      "name": "BuffApplyBenefitMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 64,
+      "name": "BuffApplyBenefitVictim",
+      "observed": true,
+      "count": 13,
+      "examples": [
+        "Your skin becomes as hard as wood.",
+        "You are protected by holy focus."
+      ]
+    },
+    {
+      "value": 65,
+      "name": "BuffApplyBenefitOther",
+      "observed": true,
+      "count": 75,
+      "examples": [
+        "Wilbur's movements accelerate.",
+        "Harper is imbued with the speed of the wild."
+      ]
+    },
+    {
+      "value": 66,
+      "name": "BuffApplyBenefitOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 67,
+      "name": "BuffFadeBenefitMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 68,
+      "name": "BuffFadeBenefitVictim",
+      "observed": true,
+      "count": 7,
+      "examples": [
+        "The warmth of the campfire leaves you.",
+        "The warmth of the hearth leaves you."
+      ]
+    },
+    {
+      "value": 69,
+      "name": "BuffFadeBenefitOther",
+      "observed": true,
+      "count": 41,
+      "examples": [
+        "Malielle's strikes slow.",
+        "Igneous's magical shield fades."
+      ]
+    },
+    {
+      "value": 70,
+      "name": "BuffFadeBenefitOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 71,
+      "name": "BuffTickDetrimentMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 72,
+      "name": "BuffTickDetrimentVictim",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 73,
+      "name": "BuffTickDetrimentOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 74,
+      "name": "BuffTickDetrimentOtherPlayer",
+      "observed": true,
+      "count": 13,
+      "examples": [
+        "Temperate's Barbed Arrow III bleeds a forest drakeling for 21 points of damage.",
+        "Temperate's Barbed Arrow III bleeds a forest drakeling for 42 points of damage."
+      ]
+    },
+    {
+      "value": 75,
+      "name": "BuffApplyDetrimentMine",
+      "observed": true,
+      "count": 4,
+      "examples": [
+        "an emerald grass viper is stunned by an electric shock.",
+        "a bandit is stunned by an electric shock."
+      ]
+    },
+    {
+      "value": 76,
+      "name": "BuffApplyDetrimentVictim",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "You are stunned!",
+        "You are incapacitated."
+      ]
+    },
+    {
+      "value": 77,
+      "name": "BuffApplyDetrimentOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 78,
+      "name": "BuffApplyDetrimentOtherPlayer",
+      "observed": true,
+      "count": 41,
+      "examples": [
+        "a fire beetle looks weak.",
+        "a dire wolf is captivated."
+      ]
+    },
+    {
+      "value": 79,
+      "name": "BuffFadeDetrimentMine",
+      "observed": true,
+      "count": 4,
+      "examples": [
+        "Your Electric Shock wears off of an emerald grass viper.",
+        "Your Electric Shock wears off of a bandit."
+      ]
+    },
+    {
+      "value": 80,
+      "name": "BuffFadeDetrimentVictim",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "You are no longer stunned.",
+        "You are no longer incapacitated."
+      ]
+    },
+    {
+      "value": 81,
+      "name": "BuffFadeDetrimentOther",
+      "observed": true,
+      "count": 14,
+      "examples": [
+        "a forest drakeling is no longer silenced.",
+        "an emerald grass viper is no longer stunned."
+      ]
+    },
+    {
+      "value": 82,
+      "name": "BuffFadeDetrimentOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 83,
+      "name": "DeathMe",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 84,
+      "name": "DeathMine",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 85,
+      "name": "DeathOther",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 86,
+      "name": "DeathOtherPlayer",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 87,
+      "name": "Experience",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "You gain experience!",
+        "Someone in your group is too high level for you to receive experience from this "
+      ]
+    },
+    {
+      "value": 88,
+      "name": "Loot",
+      "observed": true,
+      "count": 42,
+      "examples": [
+        "--You loot [item|3b9eae4b79a3090957aed13e|7166704|Bat Wing] from a desert bat's ",
+        "--You loot [item|ecfab4f31a58122a9c917a93|7166706|Bat Tooth] from a desert bat's"
+      ]
+    },
+    {
+      "value": 89,
+      "name": "Coin",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 90,
+      "name": "Status",
+      "observed": true,
+      "count": 36,
+      "examples": [
+        "You drink Waterskin.",
+        "You eat Bread Rolls."
+      ]
+    },
+    {
+      "value": 91,
+      "name": "Faction",
+      "observed": true,
+      "count": 3,
+      "examples": [
+        "Your faction standing with Dragonkind got worse.",
+        "Your faction standing with Bandits of Calafrey got worse."
+      ]
+    },
+    {
+      "value": 92,
+      "name": "Skill",
+      "observed": true,
+      "count": 26,
+      "examples": [
+        "Your skill in Abjuration has increased! (1)",
+        "Your skill in Defense has increased! (1)"
+      ]
+    },
+    {
+      "value": 93,
+      "name": "Action",
+      "observed": true,
+      "count": 2,
+      "examples": [
+        "You complete your trade with Spuuni.",
+        "You complete your trade with Weirdbob."
+      ]
+    },
+    {
+      "value": 94,
+      "name": "ConsiderGREY",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 95,
+      "name": "ConsiderLIGHTGREEN",
+      "observed": true,
+      "count": 1,
+      "examples": [
+        "a timber wolf seethes at you, ready to strike -- You would almost certainly emer"
+      ]
+    },
+    {
+      "value": 96,
+      "name": "ConsiderGREEN",
+      "observed": true,
+      "count": 6,
+      "examples": [
+        "Willowcat -- They look weak. You would likely emerge victorious in battle with t",
+        "Ghalos -- They look weak. You would likely emerge victorious in battle with them"
+      ]
+    },
+    {
+      "value": 97,
+      "name": "ConsiderLIGHTBLUE",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 98,
+      "name": "ConsiderBLUE",
+      "observed": true,
+      "count": 7,
+      "examples": [
+        "a Zintari asp seems indifferent to your presence -- It might prove to be a diffi",
+        "a canyon stalker seethes at you, ready to strike -- It might prove to be a diffi"
+      ]
+    },
+    {
+      "value": 99,
+      "name": "ConsiderWHITE",
+      "observed": true,
+      "count": 3,
+      "examples": [
+        "a large rat seems indifferent to your presence -- Battle would be quite risky.",
+        "a snake seems indifferent to your presence -- Battle would be quite risky."
+      ]
+    },
+    {
+      "value": 100,
+      "name": "ConsiderYELLOW",
+      "observed": true,
+      "count": 3,
+      "examples": [
+        "an Easthymnite traveler appears uneasy with you -- You would likely be defeated ",
+        "a large diseased rat seethes at you, ready to strike -- You would likely be defe"
+      ]
+    },
+    {
+      "value": 101,
+      "name": "ConsiderRED",
+      "observed": true,
+      "count": 11,
+      "examples": [
+        "Konanab seems indifferent to your presence -- Would you like to die? You would a",
+        "Magiister -- They look incredibly powerful. You would almost certainly be crushe"
+      ]
+    },
+    {
+      "value": 102,
+      "name": "Who",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 103,
+      "name": "Hardcore",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 104,
+      "name": "Mud",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "value": 105,
+      "name": "MudError",
+      "observed": false,
+      "count": 0,
+      "examples": []
+    }
+  ]
+}

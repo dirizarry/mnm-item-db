@@ -59,6 +59,15 @@ client_re/dumps/
 data/client/icons/
 data/client/history/
 
+# World explorer: stripped bundles + reconstructed Unity project (local-only, never commit
+# ripped assets). See client_re/WORLD-EXPLORER.md. FlyCamera.cs is the only tracked artifact.
+mnm_stripped/
+mnm_unity/
+client_re/unity/Library/
+client_re/unity/Temp/
+client_re/unity/Logs/
+client_re/unity/obj/
+
 # Generated wiki fixes (can be regenerated)
 data/wiki-fixes/
 

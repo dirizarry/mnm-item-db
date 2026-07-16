@@ -1,0 +1,2403 @@
+{
+  "zone": "Night Harbor",
+  "point_count": 2870,
+  "landmark_count": 239,
+  "bbox": {
+    "min_x": -758.501,
+    "min_z": -2446.545,
+    "max_x": 1020.914,
+    "max_z": 0.0
+  },
+  "landmarks": [
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x50)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 50,
+      "x": 474.28,
+      "z": -911.24,
+      "y": 15.61
+    },
+    {
+      "name": "a grain beetle",
+      "label": "a grain beetle (x48)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 48,
+      "x": 465.65,
+      "z": -816.36,
+      "y": 7.25
+    },
+    {
+      "name": "a Steel Talons elite",
+      "label": "a Steel Talons elite (x36)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 36,
+      "x": 244.67,
+      "z": -707.35,
+      "y": 17.65
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x35)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 35,
+      "x": 537.0,
+      "z": -939.54,
+      "y": 18.95
+    },
+    {
+      "name": "a garrison guard",
+      "label": "a garrison guard (x35)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 35,
+      "x": 266.06,
+      "z": -714.34,
+      "y": 27.15
+    },
+    {
+      "name": "a small cellar rat",
+      "label": "a small cellar rat (x32)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 32,
+      "x": 466.86,
+      "z": -833.85,
+      "y": 7.25
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x24)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 24,
+      "x": 648.04,
+      "z": -1211.55,
+      "y": 37.47
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x23)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 23,
+      "x": 364.78,
+      "z": -889.87,
+      "y": 18.55
+    },
+    {
+      "name": "a garrison guard",
+      "label": "a garrison guard (x18)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 18,
+      "x": 276.59,
+      "z": -878.11,
+      "y": 28.0
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x17)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 17,
+      "x": 474.3,
+      "z": -716.05,
+      "y": 11.37
+    },
+    {
+      "name": "a Claw henchman",
+      "label": "a Claw henchman (x16)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 16,
+      "x": 324.43,
+      "z": -993.27,
+      "y": 11.24
+    },
+    {
+      "name": "an Easthymnite traveler",
+      "label": "an Easthymnite traveler (x16)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 16,
+      "x": 451.52,
+      "z": -810.62,
+      "y": 12.6
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x15)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 15,
+      "x": 440.33,
+      "z": -984.67,
+      "y": 17.3
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x15)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 15,
+      "x": 480.42,
+      "z": -710.73,
+      "y": 11.2
+    },
+    {
+      "name": "a Claw enforcer",
+      "label": "a Claw enforcer (x14)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 14,
+      "x": 308.48,
+      "z": -999.5,
+      "y": 13.9
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x13)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 13,
+      "x": 510.86,
+      "z": -810.24,
+      "y": 13.08
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 688.1,
+      "z": -1150.82,
+      "y": 9.28
+    },
+    {
+      "name": "a garrison guard",
+      "label": "a garrison guard (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 254.76,
+      "z": -959.08,
+      "y": 26.86
+    },
+    {
+      "name": "a hardened scarab",
+      "label": "a hardened scarab (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 637.2,
+      "z": -1029.41,
+      "y": 63.51
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 455.44,
+      "z": -680.31,
+      "y": 12.39
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 742.91,
+      "z": -1446.33,
+      "y": 36.64
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x10)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 10,
+      "x": 522.69,
+      "z": -939.28,
+      "y": 18.7
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x10)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 10,
+      "x": 444.71,
+      "z": -892.5,
+      "y": 16.46
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x10)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 10,
+      "x": 340.99,
+      "z": -893.0,
+      "y": 15.88
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x10)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 10,
+      "x": 442.18,
+      "z": -896.2,
+      "y": 19.72
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x10)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 10,
+      "x": 310.7,
+      "z": -963.4,
+      "y": 15.06
+    },
+    {
+      "name": "Wooden Table",
+      "label": "Wooden Table (x10)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 10,
+      "x": 555.5,
+      "z": -966.1,
+      "y": 20.85
+    },
+    {
+      "name": "a Claw shafi",
+      "label": "a Claw shafi (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 319.45,
+      "z": -990.75,
+      "y": 13.66
+    },
+    {
+      "name": "a Sojourner",
+      "label": "a Sojourner (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 577.62,
+      "z": -825.12,
+      "y": 13.02
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 741.4,
+      "z": -1433.67,
+      "y": 35.77
+    },
+    {
+      "name": "a garrison guard",
+      "label": "a garrison guard (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 302.58,
+      "z": -775.29,
+      "y": 29.32
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 538.16,
+      "z": -803.69,
+      "y": 20.25
+    },
+    {
+      "name": "a dusty scarab",
+      "label": "a dusty scarab (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 604.63,
+      "z": -1080.31,
+      "y": 47.61
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 549.54,
+      "z": -603.64,
+      "y": 12.95
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 506.48,
+      "z": -808.42,
+      "y": 13.17
+    },
+    {
+      "name": "a young crypt scarab",
+      "label": "a young crypt scarab (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 689.83,
+      "z": -1144.44,
+      "y": 9.25
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 489.31,
+      "z": -590.36,
+      "y": 10.4
+    },
+    {
+      "name": "a diseased bat",
+      "label": "a diseased bat (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 596.77,
+      "z": -1065.15,
+      "y": 42.99
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 688.85,
+      "z": -1174.21,
+      "y": 9.38
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 396.73,
+      "z": -713.2,
+      "y": 14.95
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 458.15,
+      "z": -706.89,
+      "y": 12.24
+    },
+    {
+      "name": "a Claw blackguard",
+      "label": "a Claw blackguard (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 313.24,
+      "z": -1004.39,
+      "y": 16.25
+    },
+    {
+      "name": "a Claw vilicus",
+      "label": "a Claw vilicus (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 293.39,
+      "z": -1000.29,
+      "y": 15.46
+    },
+    {
+      "name": "a Seeker initiate",
+      "label": "a Seeker initiate (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 500.66,
+      "z": -1210.48,
+      "y": 14.17
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x6)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 6,
+      "x": 537.11,
+      "z": -947.17,
+      "y": 22.33
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 594.22,
+      "z": -1366.98,
+      "y": 39.6
+    },
+    {
+      "name": "a cracked beetle",
+      "label": "a cracked beetle (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 631.33,
+      "z": -1031.4,
+      "y": 57.88
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 512.43,
+      "z": -809.42,
+      "y": 13.11
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 560.06,
+      "z": -732.12,
+      "y": 33.52
+    },
+    {
+      "name": "Dellor",
+      "label": "Dellor (x5)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 5,
+      "x": 510.88,
+      "z": -810.87,
+      "y": 13.54
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x5)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 5,
+      "x": 626.2,
+      "z": -1544.6,
+      "y": 53.3
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x5)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 5,
+      "x": 668.0,
+      "z": -1478.6,
+      "y": 42.41
+    },
+    {
+      "name": "Wooden Table",
+      "label": "Wooden Table (x5)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 5,
+      "x": 326.0,
+      "z": -910.41,
+      "y": 16.07
+    },
+    {
+      "name": "a catacombs rat",
+      "label": "a catacombs rat (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 586.88,
+      "z": -1035.67,
+      "y": 47.96
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 424.17,
+      "z": -737.48,
+      "y": 14.55
+    },
+    {
+      "name": "a dusty scarab",
+      "label": "a dusty scarab (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 608.88,
+      "z": -1025.13,
+      "y": 54.23
+    },
+    {
+      "name": "a laborer",
+      "label": "a laborer (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 404.88,
+      "z": -855.4,
+      "y": 13.96
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 533.11,
+      "z": -636.84,
+      "y": 10.67
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 367.99,
+      "z": -697.12,
+      "y": 15.1
+    },
+    {
+      "name": "a risen skeleton",
+      "label": "a risen skeleton (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 670.62,
+      "z": -1016.46,
+      "y": 74.38
+    },
+    {
+      "name": "a rotting skeleton",
+      "label": "a rotting skeleton (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 501.69,
+      "z": -723.36,
+      "y": 10.26
+    },
+    {
+      "name": "a traveler",
+      "label": "a traveler (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 405.55,
+      "z": -857.41,
+      "y": 14.36
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 421.56,
+      "z": -883.39,
+      "y": 14.42
+    },
+    {
+      "name": "Deepwoodz",
+      "label": "Deepwoodz (x4)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 4,
+      "x": 530.15,
+      "z": -787.73,
+      "y": 12.99
+    },
+    {
+      "name": "Dellorlol",
+      "label": "Dellorlol (x4)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 4,
+      "x": 516.77,
+      "z": -849.89,
+      "y": 13.69
+    },
+    {
+      "name": "Varian",
+      "label": "Varian (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 507.77,
+      "z": -836.67,
+      "y": 13.44
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x4)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 4,
+      "x": 497.75,
+      "z": -890.0,
+      "y": 18.36
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x4)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 4,
+      "x": 628.05,
+      "z": -1540.5,
+      "y": 60.01
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x4)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 4,
+      "x": 388.75,
+      "z": -1019.25,
+      "y": 15.0
+    },
+    {
+      "name": "a Sojourner",
+      "label": "a Sojourner (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 393.1,
+      "z": -1084.49,
+      "y": 13.34
+    },
+    {
+      "name": "a cackling skeleton",
+      "label": "a cackling skeleton (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 614.56,
+      "z": -1013.14,
+      "y": 59.64
+    },
+    {
+      "name": "a catacombs rat",
+      "label": "a catacombs rat (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 589.59,
+      "z": -1093.33,
+      "y": 48.03
+    },
+    {
+      "name": "a cracked beetle",
+      "label": "a cracked beetle (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 684.22,
+      "z": -1024.59,
+      "y": 73.06
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 374.57,
+      "z": -698.67,
+      "y": 15.21
+    },
+    {
+      "name": "a diseased desert bat",
+      "label": "a diseased desert bat (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 593.1,
+      "z": -586.44,
+      "y": 24.04
+    },
+    {
+      "name": "a fierce combatant",
+      "label": "a fierce combatant (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 290.56,
+      "z": -1005.64,
+      "y": 8.39
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 735.21,
+      "z": -1479.03,
+      "y": 35.96
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 422.85,
+      "z": -609.31,
+      "y": 13.77
+    },
+    {
+      "name": "a rotting skeleton",
+      "label": "a rotting skeleton (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 692.31,
+      "z": -1170.08,
+      "y": 9.15
+    },
+    {
+      "name": "a rotting skeleton",
+      "label": "a rotting skeleton (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 400.13,
+      "z": -716.91,
+      "y": 14.95
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 253.7,
+      "z": -473.5,
+      "y": 13.04
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 407.08,
+      "z": -774.37,
+      "y": 27.22
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 632.1,
+      "z": -707.6,
+      "y": 35.78
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 541.77,
+      "z": -930.7,
+      "y": 13.12
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 387.76,
+      "z": -941.25,
+      "y": 14.56
+    },
+    {
+      "name": "an Easthymnite traveler",
+      "label": "an Easthymnite traveler (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 515.66,
+      "z": -952.16,
+      "y": 14.02
+    },
+    {
+      "name": "an ashira scout",
+      "label": "an ashira scout (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 487.05,
+      "z": -714.11,
+      "y": 10.29
+    },
+    {
+      "name": "Bikichi",
+      "label": "Bikichi (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 426.61,
+      "z": -773.89,
+      "y": 14.3
+    },
+    {
+      "name": "Campfire",
+      "label": "Campfire (x3)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 3,
+      "x": 526.37,
+      "z": -834.48,
+      "y": 13.0
+    },
+    {
+      "name": "Darkdayz",
+      "label": "Darkdayz (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 525.88,
+      "z": -799.06,
+      "y": 13.01
+    },
+    {
+      "name": "Eatbugz",
+      "label": "Eatbugz (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 528.23,
+      "z": -884.93,
+      "y": 13.49
+    },
+    {
+      "name": "Fatrick",
+      "label": "Fatrick (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 490.69,
+      "z": -861.43,
+      "y": 13.82
+    },
+    {
+      "name": "Legoliath",
+      "label": "Legoliath (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 506.46,
+      "z": -823.93,
+      "y": 13.01
+    },
+    {
+      "name": "Lolaltok",
+      "label": "Lolaltok (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 514.74,
+      "z": -847.67,
+      "y": 13.67
+    },
+    {
+      "name": "Nariona",
+      "label": "Nariona (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 518.45,
+      "z": -842.48,
+      "y": 13.26
+    },
+    {
+      "name": "Nightbjorn",
+      "label": "Nightbjorn (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 405.68,
+      "z": -928.43,
+      "y": 14.63
+    },
+    {
+      "name": "Noel Klares",
+      "label": "Noel Klares (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 590.99,
+      "z": -724.0,
+      "y": 22.53
+    },
+    {
+      "name": "Reginald",
+      "label": "Reginald (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 499.42,
+      "z": -817.85,
+      "y": 13.83
+    },
+    {
+      "name": "Rek",
+      "label": "Rek (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 503.91,
+      "z": -851.13,
+      "y": 13.3
+    },
+    {
+      "name": "Rider Ebraim",
+      "label": "Rider Ebraim (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 594.91,
+      "z": -777.05,
+      "y": 13.06
+    },
+    {
+      "name": "Seraphina Yngestone",
+      "label": "Seraphina Yngestone (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 461.36,
+      "z": -806.82,
+      "y": 13.46
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 469.48,
+      "z": -655.07,
+      "y": 12.07
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x3)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 3,
+      "x": 628.03,
+      "z": -1544.65,
+      "y": 60.11
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x3)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 3,
+      "x": 523.0,
+      "z": -1213.0,
+      "y": 23.13
+    },
+    {
+      "name": "Wooden Table",
+      "label": "Wooden Table (x3)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 3,
+      "x": 422.63,
+      "z": -897.0,
+      "y": 19.18
+    },
+    {
+      "name": "Yemen",
+      "label": "Yemen (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 536.78,
+      "z": -832.94,
+      "y": 13.26
+    },
+    {
+      "name": "a Sojourner hound",
+      "label": "a Sojourner hound (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 588.44,
+      "z": -806.94,
+      "y": 13.07
+    },
+    {
+      "name": "a Steel Talons trainee",
+      "label": "a Steel Talons trainee (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 261.99,
+      "z": -767.65,
+      "y": 12.79
+    },
+    {
+      "name": "a Steel Talons trainee",
+      "label": "a Steel Talons trainee (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 432.61,
+      "z": -784.51,
+      "y": 14.03
+    },
+    {
+      "name": "a cobweaver spider",
+      "label": "a cobweaver spider (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 233.74,
+      "z": -1025.99,
+      "y": -0.26
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 411.25,
+      "z": -582.37,
+      "y": 14.57
+    },
+    {
+      "name": "a diseased snake",
+      "label": "a diseased snake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 520.35,
+      "z": -796.37,
+      "y": 12.98
+    },
+    {
+      "name": "a diseased snake",
+      "label": "a diseased snake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 612.59,
+      "z": -580.68,
+      "y": 26.8
+    },
+    {
+      "name": "a dusty scarab",
+      "label": "a dusty scarab (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 693.04,
+      "z": -1019.21,
+      "y": 72.43
+    },
+    {
+      "name": "a fire beetle",
+      "label": "a fire beetle (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 523.19,
+      "z": -545.6,
+      "y": 13.58
+    },
+    {
+      "name": "a hardened scarab",
+      "label": "a hardened scarab (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 676.95,
+      "z": -1011.73,
+      "y": 73.73
+    },
+    {
+      "name": "a large diseased rat",
+      "label": "a large diseased rat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 597.13,
+      "z": -589.35,
+      "y": 24.11
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 599.42,
+      "z": -614.27,
+      "y": 21.26
+    },
+    {
+      "name": "a mugger",
+      "label": "a mugger (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 558.68,
+      "z": -1258.08,
+      "y": 40.0
+    },
+    {
+      "name": "a rotting skeleton",
+      "label": "a rotting skeleton (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 742.52,
+      "z": -1455.33,
+      "y": 35.87
+    },
+    {
+      "name": "a sailor",
+      "label": "a sailor (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 233.24,
+      "z": -910.06,
+      "y": -1.08
+    },
+    {
+      "name": "a sailor",
+      "label": "a sailor (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 394.95,
+      "z": -957.47,
+      "y": 14.47
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 401.95,
+      "z": -555.48,
+      "y": 14.58
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 737.27,
+      "z": -1465.93,
+      "y": 36.65
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 364.79,
+      "z": -706.3,
+      "y": 15.34
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 513.44,
+      "z": -813.81,
+      "y": 13.01
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 492.7,
+      "z": -640.06,
+      "y": 8.82
+    },
+    {
+      "name": "a threatening figure",
+      "label": "a threatening figure (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 480.4,
+      "z": -931.52,
+      "y": 14.84
+    },
+    {
+      "name": "a wharf rat",
+      "label": "a wharf rat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 477.84,
+      "z": -790.58,
+      "y": 13.7
+    },
+    {
+      "name": "an off-duty guard",
+      "label": "an off-duty guard (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 585.87,
+      "z": -1209.59,
+      "y": 37.23
+    },
+    {
+      "name": "an off-duty guard",
+      "label": "an off-duty guard (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 404.35,
+      "z": -858.79,
+      "y": 14.29
+    },
+    {
+      "name": "Annalou",
+      "label": "Annalou (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 520.92,
+      "z": -845.1,
+      "y": 13.38
+    },
+    {
+      "name": "Beardor",
+      "label": "Beardor (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 522.74,
+      "z": -788.63,
+      "y": 13.32
+    },
+    {
+      "name": "Blackroot",
+      "label": "Blackroot (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 519.96,
+      "z": -842.87,
+      "y": 13.04
+    },
+    {
+      "name": "Bloodgate",
+      "label": "Bloodgate (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 517.39,
+      "z": -854.97,
+      "y": 13.75
+    },
+    {
+      "name": "Boozle",
+      "label": "Boozle (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 522.84,
+      "z": -853.73,
+      "y": 13.75
+    },
+    {
+      "name": "Brandenshaman",
+      "label": "Brandenshaman (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 495.28,
+      "z": -805.24,
+      "y": 13.19
+    },
+    {
+      "name": "Caretaker Etromalled",
+      "label": "Caretaker Etromalled (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 636.3,
+      "z": -1040.43,
+      "y": 24.77
+    },
+    {
+      "name": "Cheval",
+      "label": "Cheval (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 539.89,
+      "z": -800.15,
+      "y": 13.16
+    },
+    {
+      "name": "Chuffed",
+      "label": "Chuffed (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 531.87,
+      "z": -817.78,
+      "y": 13.01
+    },
+    {
+      "name": "Copper Vein",
+      "label": "Copper Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 705.54,
+      "z": -500.62,
+      "y": 42.36
+    },
+    {
+      "name": "Decay's Corpse",
+      "label": "Decay's Corpse (x2)",
+      "etype": 3,
+      "etype_label": "corpse",
+      "count": 2,
+      "x": 509.55,
+      "z": -834.41,
+      "y": 13.46
+    },
+    {
+      "name": "Esoderic",
+      "label": "Esoderic (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 513.39,
+      "z": -847.98,
+      "y": 13.51
+    },
+    {
+      "name": "Estrella",
+      "label": "Estrella (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 516.02,
+      "z": -799.82,
+      "y": 13.25
+    },
+    {
+      "name": "Gargle",
+      "label": "Gargle (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 523.27,
+      "z": -852.98,
+      "y": 13.75
+    },
+    {
+      "name": "Garycoleman",
+      "label": "Garycoleman (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 524.27,
+      "z": -840.79,
+      "y": 13.06
+    },
+    {
+      "name": "Ginge",
+      "label": "Ginge (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 515.07,
+      "z": -819.86,
+      "y": 13.22
+    },
+    {
+      "name": "Infiltrator",
+      "label": "Infiltrator (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 544.16,
+      "z": -788.82,
+      "y": 12.95
+    },
+    {
+      "name": "Jello",
+      "label": "Jello (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 516.62,
+      "z": -799.6,
+      "y": 13.33
+    },
+    {
+      "name": "Juniper",
+      "label": "Juniper (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 503.0,
+      "z": -806.62,
+      "y": 13.01
+    },
+    {
+      "name": "Kaisheepy",
+      "label": "Kaisheepy (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 526.41,
+      "z": -844.79,
+      "y": 13.13
+    },
+    {
+      "name": "Kekw",
+      "label": "Kekw (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 520.65,
+      "z": -850.59,
+      "y": 13.59
+    },
+    {
+      "name": "Kobayashi",
+      "label": "Kobayashi (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 520.05,
+      "z": -847.53,
+      "y": 13.38
+    },
+    {
+      "name": "Lenn",
+      "label": "Lenn (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 524.79,
+      "z": -815.83,
+      "y": 13.01
+    },
+    {
+      "name": "Lizzo",
+      "label": "Lizzo (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 500.71,
+      "z": -825.83,
+      "y": 13.01
+    },
+    {
+      "name": "Lumberjack Bubir",
+      "label": "Lumberjack Bubir (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 605.15,
+      "z": -815.34,
+      "y": 13.02
+    },
+    {
+      "name": "Lunarbeast",
+      "label": "Lunarbeast (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 543.43,
+      "z": -838.71,
+      "y": 13.49
+    },
+    {
+      "name": "Maple",
+      "label": "Maple (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 532.55,
+      "z": -830.46,
+      "y": 13.38
+    },
+    {
+      "name": "Mega",
+      "label": "Mega (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 507.09,
+      "z": -812.85,
+      "y": 13.39
+    },
+    {
+      "name": "Membrain",
+      "label": "Membrain (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 521.85,
+      "z": -854.6,
+      "y": 13.75
+    },
+    {
+      "name": "Miner Falmud",
+      "label": "Miner Falmud (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 601.5,
+      "z": -842.57,
+      "y": 13.0
+    },
+    {
+      "name": "Misses's Corpse",
+      "label": "Misses's Corpse (x2)",
+      "etype": 3,
+      "etype_label": "corpse",
+      "count": 2,
+      "x": 620.77,
+      "z": -993.43,
+      "y": 54.5
+    },
+    {
+      "name": "Modax",
+      "label": "Modax (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 554.6,
+      "z": -741.91,
+      "y": 21.49
+    },
+    {
+      "name": "Oldtimer",
+      "label": "Oldtimer (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 451.88,
+      "z": -800.93,
+      "y": 13.96
+    },
+    {
+      "name": "Ooboo",
+      "label": "Ooboo (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 529.56,
+      "z": -813.82,
+      "y": 13.01
+    },
+    {
+      "name": "Oona",
+      "label": "Oona (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 530.36,
+      "z": -810.23,
+      "y": 13.01
+    },
+    {
+      "name": "Pallas",
+      "label": "Pallas (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 500.4,
+      "z": -855.91,
+      "y": 13.84
+    },
+    {
+      "name": "Psyker",
+      "label": "Psyker (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 479.26,
+      "z": -862.28,
+      "y": 13.85
+    },
+    {
+      "name": "Quelyon",
+      "label": "Quelyon (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 435.69,
+      "z": -874.22,
+      "y": 13.99
+    },
+    {
+      "name": "Rangedps",
+      "label": "Rangedps (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 499.33,
+      "z": -852.41,
+      "y": 13.44
+    },
+    {
+      "name": "Regiss",
+      "label": "Regiss (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 534.45,
+      "z": -835.55,
+      "y": 13.49
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 298.78,
+      "z": -523.88,
+      "y": 14.46
+    },
+    {
+      "name": "Sarth",
+      "label": "Sarth (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 507.75,
+      "z": -835.37,
+      "y": 13.63
+    },
+    {
+      "name": "Shauna",
+      "label": "Shauna (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 528.5,
+      "z": -758.8,
+      "y": 12.44
+    },
+    {
+      "name": "Skoink",
+      "label": "Skoink (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 524.83,
+      "z": -837.02,
+      "y": 14.81
+    },
+    {
+      "name": "Stationary",
+      "label": "Stationary (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 431.53,
+      "z": -803.75,
+      "y": 14.04
+    },
+    {
+      "name": "Streetmoney",
+      "label": "Streetmoney (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 521.52,
+      "z": -845.87,
+      "y": 14.44
+    },
+    {
+      "name": "Tiger",
+      "label": "Tiger (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 519.24,
+      "z": -797.19,
+      "y": 13.3
+    },
+    {
+      "name": "Tornyslye",
+      "label": "Tornyslye (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 641.67,
+      "z": -1402.3,
+      "y": 37.22
+    },
+    {
+      "name": "Unabletosing",
+      "label": "Unabletosing (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 501.64,
+      "z": -796.68,
+      "y": 13.44
+    },
+    {
+      "name": "Vanuiil",
+      "label": "Vanuiil (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 524.16,
+      "z": -832.64,
+      "y": 13.01
+    },
+    {
+      "name": "Velikovsky",
+      "label": "Velikovsky (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 521.5,
+      "z": -844.68,
+      "y": 13.38
+    },
+    {
+      "name": "Vibektik",
+      "label": "Vibektik (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 521.06,
+      "z": -853.75,
+      "y": 13.75
+    },
+    {
+      "name": "Visage",
+      "label": "Visage (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 512.57,
+      "z": -847.17,
+      "y": 14.44
+    },
+    {
+      "name": "Watch Captain Badawi",
+      "label": "Watch Captain Badawi (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 365.83,
+      "z": -776.46,
+      "y": 31.21
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 736.61,
+      "z": -1371.49,
+      "y": 38.32
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 605.0,
+      "z": -986.0,
+      "y": 27.26
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 418.0,
+      "z": -978.5,
+      "y": 13.25
+    },
+    {
+      "name": "Wooden Chair",
+      "label": "Wooden Chair (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 478.0,
+      "z": -891.0,
+      "y": 13.98
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 527.0,
+      "z": -1219.0,
+      "y": 23.13
+    },
+    {
+      "name": "Wooden Stool",
+      "label": "Wooden Stool (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 371.94,
+      "z": -877.0,
+      "y": 16.99
+    },
+    {
+      "name": "Wooden Storage Crate",
+      "label": "Wooden Storage Crate (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 321.5,
+      "z": -864.0,
+      "y": 14.69
+    },
+    {
+      "name": "Wooden Table",
+      "label": "Wooden Table (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": 476.0,
+      "z": -888.5,
+      "y": 13.42
+    },
+    {
+      "name": "Xenocider",
+      "label": "Xenocider (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 500.91,
+      "z": -856.34,
+      "y": 13.85
+    },
+    {
+      "name": "Zonantik",
+      "label": "Zonantik (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 509.23,
+      "z": -817.43,
+      "y": 13.23
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 605.03,
+      "z": -1476.25,
+      "y": 38.32
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 552.62,
+      "z": -1185.98,
+      "y": 35.26
+    },
+    {
+      "name": "a Red Mantle inquisitor",
+      "label": "a Red Mantle inquisitor (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 656.14,
+      "z": -1209.15,
+      "y": 44.63
+    },
+    {
+      "name": "a Sojourner lookout",
+      "label": "a Sojourner lookout (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 561.99,
+      "z": -807.64,
+      "y": 13.0
+    },
+    {
+      "name": "a Steel Talons elite",
+      "label": "a Steel Talons elite (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 308.79,
+      "z": -712.83,
+      "y": 12.5
+    },
+    {
+      "name": "a barkeep",
+      "label": "a barkeep (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 418.28,
+      "z": -847.22,
+      "y": 15.25
+    },
+    {
+      "name": "a bathhouse patron",
+      "label": "a bathhouse patron (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 387.68,
+      "z": -799.83,
+      "y": 14.33
+    },
+    {
+      "name": "a beastmaster instructor",
+      "label": "a beastmaster instructor (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 505.67,
+      "z": -1267.83,
+      "y": 18.0
+    },
+    {
+      "name": "a cackling skeleton",
+      "label": "a cackling skeleton (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 702.59,
+      "z": -1025.91,
+      "y": 71.14
+    },
+    {
+      "name": "a citizen",
+      "label": "a citizen (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 405.54,
+      "z": -852.94,
+      "y": 13.81
+    },
+    {
+      "name": "a cook",
+      "label": "a cook (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 500.52,
+      "z": -814.98,
+      "y": 13.5
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 585.67,
+      "z": -577.09,
+      "y": 21.46
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 544.98,
+      "z": -484.43,
+      "y": 17.36
+    },
+    {
+      "name": "a diseased desert bat",
+      "label": "a diseased desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 523.5,
+      "z": -788.31,
+      "y": 12.96
+    },
+    {
+      "name": "a diseased jackal",
+      "label": "a diseased jackal (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 568.98,
+      "z": -641.75,
+      "y": 14.02
+    },
+    {
+      "name": "a dusty scarab",
+      "label": "a dusty scarab (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 679.76,
+      "z": -1059.74,
+      "y": 62.77
+    },
+    {
+      "name": "a fire beetle",
+      "label": "a fire beetle (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 373.13,
+      "z": -721.39,
+      "y": 14.98
+    },
+    {
+      "name": "a gem dealer",
+      "label": "a gem dealer (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 417.97,
+      "z": -954.97,
+      "y": 21.25
+    },
+    {
+      "name": "a goblin squatter",
+      "label": "a goblin squatter (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 220.88,
+      "z": -973.94,
+      "y": 1.35
+    },
+    {
+      "name": "a goblin troublemaker",
+      "label": "a goblin troublemaker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 216.72,
+      "z": -970.66,
+      "y": 3.52
+    },
+    {
+      "name": "a guard",
+      "label": "a guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 464.21,
+      "z": -771.35,
+      "y": 28.66
+    },
+    {
+      "name": "a horse",
+      "label": "a horse (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 333.17,
+      "z": -1077.18,
+      "y": 15.04
+    },
+    {
+      "name": "a jackal companion",
+      "label": "a jackal companion (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 725.79,
+      "z": -1418.93,
+      "y": 35.23
+    },
+    {
+      "name": "a jackal pup",
+      "label": "a jackal pup (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 728.75,
+      "z": -1448.91,
+      "y": 36.61
+    },
+    {
+      "name": "a jackal pup",
+      "label": "a jackal pup (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 409.3,
+      "z": -611.01,
+      "y": 14.57
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 513.61,
+      "z": -506.39,
+      "y": 14.03
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 499.57,
+      "z": -722.94,
+      "y": 10.63
+    },
+    {
+      "name": "a lumberjack",
+      "label": "a lumberjack (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 597.58,
+      "z": -816.21,
+      "y": 13.03
+    },
+    {
+      "name": "a necropolis guard",
+      "label": "a necropolis guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 647.76,
+      "z": -1129.54,
+      "y": 10.83
+    },
+    {
+      "name": "a patrolman",
+      "label": "a patrolman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 656.13,
+      "z": -1446.44,
+      "y": 36.64
+    },
+    {
+      "name": "a patrolman",
+      "label": "a patrolman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 418.22,
+      "z": -766.19,
+      "y": 14.52
+    },
+    {
+      "name": "a performer",
+      "label": "a performer (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 397.37,
+      "z": -851.25,
+      "y": 14.0
+    },
+    {
+      "name": "a resting blacksmith",
+      "label": "a resting blacksmith (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 403.26,
+      "z": -861.27,
+      "y": 14.21
+    },
+    {
+      "name": "a sailor",
+      "label": "a sailor (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 405.22,
+      "z": -855.87,
+      "y": 14.18
+    },
+    {
+      "name": "a skeleton",
+      "label": "a skeleton (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 715.42,
+      "z": -1410.23,
+      "y": 36.16
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 614.08,
+      "z": -539.58,
+      "y": 27.01
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 514.42,
+      "z": -810.15,
+      "y": 13.0
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 417.3,
+      "z": -621.61,
+      "y": 14.58
+    },
+    {
+      "name": "a sobbing widow",
+      "label": "a sobbing widow (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 464.5,
+      "z": -995.78,
+      "y": 15.06
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 422.29,
+      "z": -602.15,
+      "y": 14.56
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 505.99,
+      "z": -731.17,
+      "y": 10.46
+    },
+    {
+      "name": "a wash maiden",
+      "label": "a wash maiden (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 392.38,
+      "z": -793.18,
+      "y": 15.78
+    },
+    {
+      "name": "a watchman",
+      "label": "a watchman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 613.7,
+      "z": -870.61,
+      "y": 17.0
+    },
+    {
+      "name": "an Easthymnite traveler",
+      "label": "an Easthymnite traveler (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 543.59,
+      "z": -883.69,
+      "y": 13.16
+    }
+  ]
+}

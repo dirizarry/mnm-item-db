@@ -1,0 +1,153 @@
+{
+  "region": "sea",
+  "bundle": "zone_sea_scenes_all_196088016a1ded9a836c612f6175cb4a.bundle",
+  "client_scene_names": [
+    "GrimtideSanctum",
+    "HiddenGrotto",
+    "KingPyrotrsFortress",
+    "KingPyrotrsFortress_Subscene 01",
+    "OrcIsland",
+    "ShallowShoals",
+    "ShallowShoals_Subscene01"
+  ],
+  "scenes": [
+    {
+      "zone": "sea__00_Rock_001_Nodelink_Top",
+      "label": "Rock_001_Nodelink_Top",
+      "cab": "cab-ac0a30bb5a92f36f72e302fe9741f5eb",
+      "vertices": 639843,
+      "triangles": 644132,
+      "root_hints": [
+        "Rock_001_Nodelink_Top",
+        "Vines.001",
+        "Rock_001_Nodelink_Bottom",
+        "Docks",
+        "WwiseGlobal",
+        "Branches"
+      ],
+      "bbox": {
+        "min_x": -74800.00384560051,
+        "max_x": 127659.97682207501,
+        "min_y": -449061.05180775974,
+        "max_y": 248747.70646701424,
+        "min_z": -76570.03909215816,
+        "max_z": 59138.623257280706
+      }
+    },
+    {
+      "zone": "sea__01_BurntShrub_05",
+      "label": "BurntShrub_05",
+      "cab": "cab-8d049f8c4080040f847135918e880e3c",
+      "vertices": 270869,
+      "triangles": 530814,
+      "root_hints": [
+        "BurntShrub_05",
+        "Rock_001_Nodelink_Bottom",
+        "Point Light Slow Flicker",
+        "FumaroleSmoke2",
+        "ZoneLines",
+        "HeatDistortion"
+      ],
+      "bbox": {
+        "min_x": -17257.649940677344,
+        "max_x": 21698.436931511576,
+        "min_y": -63804.26153439129,
+        "max_y": 50633.231116626026,
+        "min_z": -10114.22715737578,
+        "max_z": 15881.497627646759
+      }
+    },
+    {
+      "zone": "sea__02_Branches",
+      "label": "Branches",
+      "cab": "cab-e50c7341e13c41d1db9b9531250a75df",
+      "vertices": 25288,
+      "triangles": 26332,
+      "root_hints": [
+        "Branches",
+        "NodelinkTop",
+        "Point Light Steady",
+        "NecronautCitadel",
+        "OceanDepthCache",
+        "HouseVolume - 1035 - House 1009"
+      ],
+      "bbox": {
+        "min_x": -5514.662847564738,
+        "max_x": 6287.685938465861,
+        "min_y": -7246.519932434063,
+        "max_y": 13241.00573399316,
+        "min_z": -5873.922232134571,
+        "max_z": 9558.572295825557
+      }
+    },
+    {
+      "zone": "sea__03_HeatDistortion",
+      "label": "HeatDistortion",
+      "cab": "cab-1482cc0827c786da533b3aa3c9c96649",
+      "vertices": 18403,
+      "triangles": 9233,
+      "root_hints": [
+        "HeatDistortion",
+        "LavaSmoke",
+        "SubsceneLoader",
+        "LavaFalls",
+        "ZoneLines",
+        "Structures"
+      ],
+      "bbox": {
+        "min_x": -2222.1119153418513,
+        "max_x": 2046.0666391822642,
+        "min_y": -264.1429678096435,
+        "max_y": 2015.479517861978,
+        "min_z": -1554.0034891103703,
+        "max_z": 1116.280341468936
+      }
+    },
+    {
+      "zone": "sea__04_Point Light Steady",
+      "label": "Point Light Steady",
+      "cab": "cab-02d75f7465b0d41e081f865f5d991235",
+      "vertices": 14210,
+      "triangles": 7126,
+      "root_hints": [
+        "Point Light Steady",
+        "GoblinM_Skull",
+        "GrimtideLink_Bottom",
+        "NavmeshBlocker",
+        "CageRoomTrigger",
+        "GrimtideLink_Top"
+      ],
+      "bbox": {
+        "min_x": -609.2194804998692,
+        "max_x": 1972.3012563898951,
+        "min_y": -140.17754585762117,
+        "max_y": 1843.1961581048122,
+        "min_z": -1266.2352701679977,
+        "max_z": 438.6466176926011
+      }
+    },
+    {
+      "zone": "sea__05_BoundryGeo",
+      "label": "BoundryGeo",
+      "cab": "cab-b5261549d2f0a701f04f59e8b828dfe0",
+      "vertices": 1152,
+      "triangles": 576,
+      "root_hints": [
+        "BoundryGeo",
+        "Astar",
+        "TEMP_Compass",
+        "Sphere Volume",
+        "Water Volume",
+        "ZoneLines"
+      ],
+      "bbox": {
+        "min_x": -2210.0320338579654,
+        "max_x": 2873.10262117604,
+        "min_y": -436.4266742690113,
+        "max_y": 1843.1963981721447,
+        "min_z": -3401.5407441778466,
+        "max_z": 1756.7023127761868
+      }
+    }
+  ]
+}

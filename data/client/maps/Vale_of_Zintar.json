@@ -1,0 +1,1143 @@
+{
+  "zone": "Vale of Zintar",
+  "point_count": 715,
+  "landmark_count": 113,
+  "bbox": {
+    "min_x": -2565.0,
+    "min_z": -415.156,
+    "max_x": 4788.08,
+    "max_z": 2557.324
+  },
+  "landmarks": [
+    {
+      "name": "a Dustrend legionary",
+      "label": "a Dustrend legionary (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 2187.14,
+      "z": 2423.99,
+      "y": 54.83
+    },
+    {
+      "name": "a dusty cave bat",
+      "label": "a dusty cave bat (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 2530.48,
+      "z": 1211.15,
+      "y": 148.68
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": -639.28,
+      "z": 180.03,
+      "y": 16.28
+    },
+    {
+      "name": "a Dustrend legionary",
+      "label": "a Dustrend legionary (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 2172.68,
+      "z": 2304.17,
+      "y": 69.71
+    },
+    {
+      "name": "a cave creeper",
+      "label": "a cave creeper (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 2468.43,
+      "z": 1165.82,
+      "y": 146.12
+    },
+    {
+      "name": "a Dustrend foot soldier",
+      "label": "a Dustrend foot soldier (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 2227.66,
+      "z": 2219.96,
+      "y": 66.26
+    },
+    {
+      "name": "a Blacktide guard",
+      "label": "a Blacktide guard (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": -623.21,
+      "z": 313.92,
+      "y": 14.87
+    },
+    {
+      "name": "a Dustrend venator",
+      "label": "a Dustrend venator (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 2152.08,
+      "z": 2423.62,
+      "y": 55.29
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": -869.15,
+      "z": 55.76,
+      "y": 9.5
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -628.34,
+      "z": -71.55,
+      "y": -4.98
+    },
+    {
+      "name": "a Blacktide guard",
+      "label": "a Blacktide guard (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -608.51,
+      "z": 231.0,
+      "y": 14.51
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -797.35,
+      "z": 81.12,
+      "y": 11.87
+    },
+    {
+      "name": "a Dustrend sacramir",
+      "label": "a Dustrend sacramir (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 2164.15,
+      "z": 2433.18,
+      "y": 49.38
+    },
+    {
+      "name": "a skeletal giant",
+      "label": "a skeletal giant (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 2037.37,
+      "z": 2252.69,
+      "y": 73.03
+    },
+    {
+      "name": "a tomb burrower",
+      "label": "a tomb burrower (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 1393.15,
+      "z": 2541.14,
+      "y": 63.48
+    },
+    {
+      "name": "Stygian Moss",
+      "label": "Stygian Moss (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 2158.7,
+      "z": 2443.8,
+      "y": 57.21
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -643.39,
+      "z": 71.3,
+      "y": 36.06
+    },
+    {
+      "name": "a Dustrend foot soldier",
+      "label": "a Dustrend foot soldier (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 2160.6,
+      "z": 2207.88,
+      "y": 69.23
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 2349.02,
+      "z": 2306.06,
+      "y": 87.73
+    },
+    {
+      "name": "a tomb burrower",
+      "label": "a tomb burrower (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 1461.54,
+      "z": 2511.5,
+      "y": 63.17
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 2128.72,
+      "z": 2463.07,
+      "y": 58.63
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 2172.97,
+      "z": 2419.12,
+      "y": 63.21
+    },
+    {
+      "name": "Fine Wood Pile",
+      "label": "Fine Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -614.62,
+      "z": 222.32,
+      "y": 14.46
+    },
+    {
+      "name": "Whispering Sage",
+      "label": "Whispering Sage (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -610.77,
+      "z": 284.12,
+      "y": 14.47
+    },
+    {
+      "name": "a Blacktide bowman",
+      "label": "a Blacktide bowman (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -615.54,
+      "z": 322.65,
+      "y": 15.55
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -648.8,
+      "z": 180.31,
+      "y": 14.03
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -626.67,
+      "z": 249.79,
+      "y": 11.74
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -622.69,
+      "z": -72.1,
+      "y": -5.27
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -618.65,
+      "z": 259.49,
+      "y": 13.21
+    },
+    {
+      "name": "a Dustrend cultor",
+      "label": "a Dustrend cultor (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2172.42,
+      "z": 2424.69,
+      "y": 35.47
+    },
+    {
+      "name": "a Dustrend cultor's pet",
+      "label": "a Dustrend cultor's pet (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2160.22,
+      "z": 2425.46,
+      "y": 35.84
+    },
+    {
+      "name": "a Dustrend deshpar",
+      "label": "a Dustrend deshpar (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2186.32,
+      "z": 2417.27,
+      "y": 35.62
+    },
+    {
+      "name": "a Dustrend priest",
+      "label": "a Dustrend priest (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2172.71,
+      "z": 2223.31,
+      "y": 65.92
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 1944.98,
+      "z": 2021.99,
+      "y": 93.13
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2429.52,
+      "z": 2372.08,
+      "y": 76.62
+    },
+    {
+      "name": "a boulder viper",
+      "label": "a boulder viper (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -866.9,
+      "z": -316.51,
+      "y": 13.88
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 3815.39,
+      "z": 610.92,
+      "y": 33.86
+    },
+    {
+      "name": "a dire wolf ravager",
+      "label": "a dire wolf ravager (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2084.26,
+      "z": 2454.91,
+      "y": 63.64
+    },
+    {
+      "name": "a giant tomb burrower",
+      "label": "a giant tomb burrower (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 1554.2,
+      "z": 2452.85,
+      "y": 42.97
+    },
+    {
+      "name": "a purified water elemental",
+      "label": "a purified water elemental (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2627.23,
+      "z": 2181.48,
+      "y": 18.04
+    },
+    {
+      "name": "a skeletal giant",
+      "label": "a skeletal giant (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 2000.82,
+      "z": 2111.81,
+      "y": 64.55
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 2500.55,
+      "z": 1192.85,
+      "y": 148.66
+    },
+    {
+      "name": "Iron Vein",
+      "label": "Iron Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 3987.64,
+      "z": 953.57,
+      "y": 85.53
+    },
+    {
+      "name": "Ironroot",
+      "label": "Ironroot (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -832.1,
+      "z": -186.78,
+      "y": 44.59
+    },
+    {
+      "name": "Ironroot",
+      "label": "Ironroot (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -866.52,
+      "z": 144.46,
+      "y": 52.71
+    },
+    {
+      "name": "Stygian Moss",
+      "label": "Stygian Moss (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 2241.8,
+      "z": 2421.48,
+      "y": 63.51
+    },
+    {
+      "name": "Stygian Moss",
+      "label": "Stygian Moss (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 2517.56,
+      "z": 1204.54,
+      "y": 148.7
+    },
+    {
+      "name": "Stygian Moss",
+      "label": "Stygian Moss (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 2458.53,
+      "z": 1149.16,
+      "y": 143.64
+    },
+    {
+      "name": "Whisperpine Wood Pile",
+      "label": "Whisperpine Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -918.18,
+      "z": 329.42,
+      "y": 12.2
+    },
+    {
+      "name": "Whisperpine Wood Pile",
+      "label": "Whisperpine Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -619.9,
+      "z": 230.25,
+      "y": 13.62
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -901.05,
+      "z": 131.44,
+      "y": 15.76
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -911.97,
+      "z": -147.22,
+      "y": 10.0
+    },
+    {
+      "name": "a Ba'Haara guard",
+      "label": "a Ba'Haara guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2517.64,
+      "z": 2219.05,
+      "y": 34.06
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -652.46,
+      "z": 170.52,
+      "y": 33.6
+    },
+    {
+      "name": "a Blacktide guard",
+      "label": "a Blacktide guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -909.8,
+      "z": 326.73,
+      "y": 11.62
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -622.0,
+      "z": -71.36,
+      "y": -5.08
+    },
+    {
+      "name": "a Blacktide tracker",
+      "label": "a Blacktide tracker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -609.27,
+      "z": 266.08,
+      "y": 13.79
+    },
+    {
+      "name": "a Bloodchain overseer",
+      "label": "a Bloodchain overseer (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -639.65,
+      "z": 72.67,
+      "y": 35.97
+    },
+    {
+      "name": "a Dustrend cultor",
+      "label": "a Dustrend cultor (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2193.57,
+      "z": 2344.24,
+      "y": 64.79
+    },
+    {
+      "name": "a Dustrend cultor's pet",
+      "label": "a Dustrend cultor's pet (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2193.82,
+      "z": 2345.34,
+      "y": 64.76
+    },
+    {
+      "name": "a Dustrend legionary",
+      "label": "a Dustrend legionary (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2099.72,
+      "z": 2485.72,
+      "y": 63.55
+    },
+    {
+      "name": "a Dustrend patroller",
+      "label": "a Dustrend patroller (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2101.84,
+      "z": 2460.76,
+      "y": 58.29
+    },
+    {
+      "name": "a Dustrend patroller's pet",
+      "label": "a Dustrend patroller's pet (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2104.66,
+      "z": 2460.61,
+      "y": 56.75
+    },
+    {
+      "name": "a Dustrend sacramir",
+      "label": "a Dustrend sacramir (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2136.76,
+      "z": 2283.99,
+      "y": 71.56
+    },
+    {
+      "name": "a Dustrend venator",
+      "label": "a Dustrend venator (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2198.17,
+      "z": 2351.33,
+      "y": 63.84
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1519.08,
+      "z": 2068.63,
+      "y": 67.88
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1440.18,
+      "z": 1944.56,
+      "y": 48.97
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1459.44,
+      "z": 2001.13,
+      "y": 60.78
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1603.12,
+      "z": 1739.88,
+      "y": 52.26
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2041.84,
+      "z": 1638.55,
+      "y": 37.42
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2325.53,
+      "z": 1884.85,
+      "y": 69.06
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2540.35,
+      "z": 1842.27,
+      "y": 87.54
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2722.05,
+      "z": 1280.02,
+      "y": 90.12
+    },
+    {
+      "name": "a Zintari asp",
+      "label": "a Zintari asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3473.04,
+      "z": 1390.96,
+      "y": 59.94
+    },
+    {
+      "name": "a canyon stalker",
+      "label": "a canyon stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -905.37,
+      "z": -296.82,
+      "y": 10.57
+    },
+    {
+      "name": "a chasm drake",
+      "label": "a chasm drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -865.04,
+      "z": -312.48,
+      "y": 19.69
+    },
+    {
+      "name": "a corrupted creeper",
+      "label": "a corrupted creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2270.14,
+      "z": 1137.25,
+      "y": 35.55
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1506.26,
+      "z": 1906.36,
+      "y": 38.43
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1985.86,
+      "z": 2076.65,
+      "y": 69.45
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2390.72,
+      "z": 2276.73,
+      "y": 75.22
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2559.28,
+      "z": 1833.73,
+      "y": 89.3
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2908.56,
+      "z": 1944.06,
+      "y": 84.24
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2993.16,
+      "z": 1882.2,
+      "y": 76.33
+    },
+    {
+      "name": "a desert creeper",
+      "label": "a desert creeper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3219.16,
+      "z": 489.68,
+      "y": 137.93
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1461.2,
+      "z": 2134.34,
+      "y": 77.37
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1842.22,
+      "z": 1798.36,
+      "y": 65.6
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2016.91,
+      "z": 1782.27,
+      "y": 35.53
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2407.64,
+      "z": 2344.55,
+      "y": 78.29
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2678.83,
+      "z": 1414.38,
+      "y": 61.6
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2821.23,
+      "z": 1457.29,
+      "y": 80.98
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2756.51,
+      "z": 1924.86,
+      "y": 90.48
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2996.91,
+      "z": 1805.36,
+      "y": 70.34
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2934.25,
+      "z": 1910.89,
+      "y": 81.71
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3417.32,
+      "z": 1217.5,
+      "y": 36.68
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3458.84,
+      "z": 870.07,
+      "y": 36.32
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3686.47,
+      "z": 623.47,
+      "y": 31.83
+    },
+    {
+      "name": "a dire wolf",
+      "label": "a dire wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 4171.21,
+      "z": 187.98,
+      "y": 52.02
+    },
+    {
+      "name": "a dire wolf patroller",
+      "label": "a dire wolf patroller (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2185.14,
+      "z": 2263.27,
+      "y": 66.35
+    },
+    {
+      "name": "a dry bone skeletal giant",
+      "label": "a dry bone skeletal giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2391.69,
+      "z": 2347.38,
+      "y": 83.08
+    },
+    {
+      "name": "a giant tomb burrower",
+      "label": "a giant tomb burrower (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1504.94,
+      "z": 2538.12,
+      "y": 64.69
+    },
+    {
+      "name": "a giant wolf",
+      "label": "a giant wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3951.74,
+      "z": 1119.8,
+      "y": 70.03
+    },
+    {
+      "name": "a sand dervish",
+      "label": "a sand dervish (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2530.26,
+      "z": 1782.38,
+      "y": 67.06
+    },
+    {
+      "name": "a sand giant bandit",
+      "label": "a sand giant bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3796.4,
+      "z": 1246.0,
+      "y": 102.94
+    },
+    {
+      "name": "a sand giant bandit",
+      "label": "a sand giant bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 4168.02,
+      "z": 848.26,
+      "y": 98.23
+    },
+    {
+      "name": "a skeletal giant",
+      "label": "a skeletal giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1728.68,
+      "z": 1739.42,
+      "y": 75.04
+    },
+    {
+      "name": "a skeletal giant",
+      "label": "a skeletal giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2048.99,
+      "z": 2063.45,
+      "y": 68.23
+    },
+    {
+      "name": "a skeletal giant",
+      "label": "a skeletal giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2065.38,
+      "z": 2191.66,
+      "y": 76.03
+    },
+    {
+      "name": "a skeletal giant",
+      "label": "a skeletal giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3846.64,
+      "z": 532.58,
+      "y": 46.8
+    },
+    {
+      "name": "a tomb burrower",
+      "label": "a tomb burrower (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 1363.16,
+      "z": 2449.27,
+      "y": 67.72
+    },
+    {
+      "name": "a young basilisk",
+      "label": "a young basilisk (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3376.03,
+      "z": 1366.98,
+      "y": 39.4
+    },
+    {
+      "name": "a young basilisk",
+      "label": "a young basilisk (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 3460.43,
+      "z": 823.08,
+      "y": 41.44
+    },
+    {
+      "name": "an infected wolf",
+      "label": "an infected wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2317.65,
+      "z": 1259.43,
+      "y": 54.17
+    },
+    {
+      "name": "an infected wolf",
+      "label": "an infected wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2281.73,
+      "z": 1178.3,
+      "y": 40.76
+    }
+  ]
+}

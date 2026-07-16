@@ -1,0 +1,16 @@
+{
+  "zone": "sea__03_HeatDistortion",
+  "vertices": 18403,
+  "triangles": 9233,
+  "offmap_tris_dropped": 479,
+  "bbox": {
+    "min_x": -2222.1119153418513,
+    "max_x": 2046.0666391822642,
+    "min_y": -264.1429678096435,
+    "max_y": 2015.479517861978,
+    "min_z": -1554.0034891103703,
+    "max_z": 1116.280341468936
+  },
+  "mesh_file": "sea__03_HeatDistortion.mesh",
+  "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space"
+}

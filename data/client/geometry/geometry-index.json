@@ -1,0 +1,196 @@
+{
+  "results": [
+    {
+      "zone": "sea__00_Rock_001_Nodelink_Top",
+      "vertices": 639843,
+      "triangles": 644132,
+      "offmap_tris_dropped": 39182,
+      "bbox": {
+        "min_x": -74800.00384560051,
+        "max_x": 127659.97682207501,
+        "min_y": -449061.05180775974,
+        "max_y": 248747.70646701424,
+        "min_z": -76570.03909215816,
+        "max_z": 59138.623257280706
+      },
+      "mesh_file": "sea__00_Rock_001_Nodelink_Top.mesh",
+      "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space",
+      "outputs": {
+        "png": "data\\client\\geometry\\sea__00_Rock_001_Nodelink_Top.png",
+        "mesh": "sea__00_Rock_001_Nodelink_Top.mesh",
+        "json": "data\\client\\geometry\\sea__00_Rock_001_Nodelink_Top.json"
+      },
+      "region": "sea",
+      "cab": "cab-ac0a30bb5a92f36f72e302fe9741f5eb",
+      "label": "Rock_001_Nodelink_Top",
+      "root_hints": [
+        "Rock_001_Nodelink_Top",
+        "Vines.001",
+        "Rock_001_Nodelink_Bottom",
+        "Docks",
+        "WwiseGlobal",
+        "Branches"
+      ]
+    },
+    {
+      "zone": "sea__01_BurntShrub_05",
+      "vertices": 270869,
+      "triangles": 530814,
+      "offmap_tris_dropped": 322,
+      "bbox": {
+        "min_x": -17257.649940677344,
+        "max_x": 21698.436931511576,
+        "min_y": -63804.26153439129,
+        "max_y": 50633.231116626026,
+        "min_z": -10114.22715737578,
+        "max_z": 15881.497627646759
+      },
+      "mesh_file": "sea__01_BurntShrub_05.mesh",
+      "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space",
+      "outputs": {
+        "png": "data\\client\\geometry\\sea__01_BurntShrub_05.png",
+        "mesh": "sea__01_BurntShrub_05.mesh",
+        "json": "data\\client\\geometry\\sea__01_BurntShrub_05.json"
+      },
+      "region": "sea",
+      "cab": "cab-8d049f8c4080040f847135918e880e3c",
+      "label": "BurntShrub_05",
+      "root_hints": [
+        "BurntShrub_05",
+        "Rock_001_Nodelink_Bottom",
+        "Point Light Slow Flicker",
+        "FumaroleSmoke2",
+        "ZoneLines",
+        "HeatDistortion"
+      ]
+    },
+    {
+      "zone": "sea__02_Branches",
+      "vertices": 25288,
+      "triangles": 26332,
+      "offmap_tris_dropped": 11288,
+      "bbox": {
+        "min_x": -5514.662847564738,
+        "max_x": 6287.685938465861,
+        "min_y": -7246.519932434063,
+        "max_y": 13241.00573399316,
+        "min_z": -5873.922232134571,
+        "max_z": 9558.572295825557
+      },
+      "mesh_file": "sea__02_Branches.mesh",
+      "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space",
+      "outputs": {
+        "png": "data\\client\\geometry\\sea__02_Branches.png",
+        "mesh": "sea__02_Branches.mesh",
+        "json": "data\\client\\geometry\\sea__02_Branches.json"
+      },
+      "region": "sea",
+      "cab": "cab-e50c7341e13c41d1db9b9531250a75df",
+      "label": "Branches",
+      "root_hints": [
+        "Branches",
+        "NodelinkTop",
+        "Point Light Steady",
+        "NecronautCitadel",
+        "OceanDepthCache",
+        "HouseVolume - 1035 - House 1009"
+      ]
+    },
+    {
+      "zone": "sea__03_HeatDistortion",
+      "vertices": 18403,
+      "triangles": 9233,
+      "offmap_tris_dropped": 479,
+      "bbox": {
+        "min_x": -2222.1119153418513,
+        "max_x": 2046.0666391822642,
+        "min_y": -264.1429678096435,
+        "max_y": 2015.479517861978,
+        "min_z": -1554.0034891103703,
+        "max_z": 1116.280341468936
+      },
+      "mesh_file": "sea__03_HeatDistortion.mesh",
+      "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space",
+      "outputs": {
+        "png": "data\\client\\geometry\\sea__03_HeatDistortion.png",
+        "mesh": "sea__03_HeatDistortion.mesh",
+        "json": "data\\client\\geometry\\sea__03_HeatDistortion.json"
+      },
+      "region": "sea",
+      "cab": "cab-1482cc0827c786da533b3aa3c9c96649",
+      "label": "HeatDistortion",
+      "root_hints": [
+        "HeatDistortion",
+        "LavaSmoke",
+        "SubsceneLoader",
+        "LavaFalls",
+        "ZoneLines",
+        "Structures"
+      ]
+    },
+    {
+      "zone": "sea__04_Point Light Steady",
+      "vertices": 14210,
+      "triangles": 7126,
+      "offmap_tris_dropped": 810,
+      "bbox": {
+        "min_x": -609.2194804998692,
+        "max_x": 1972.3012563898951,
+        "min_y": -140.17754585762117,
+        "max_y": 1843.1961581048122,
+        "min_z": -1266.2352701679977,
+        "max_z": 438.6466176926011
+      },
+      "mesh_file": "sea__04_Point_Light_Steady.mesh",
+      "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space",
+      "outputs": {
+        "png": "data\\client\\geometry\\sea__04_Point_Light_Steady.png",
+        "mesh": "sea__04_Point_Light_Steady.mesh",
+        "json": "data\\client\\geometry\\sea__04_Point_Light_Steady.json"
+      },
+      "region": "sea",
+      "cab": "cab-02d75f7465b0d41e081f865f5d991235",
+      "label": "Point Light Steady",
+      "root_hints": [
+        "Point Light Steady",
+        "GoblinM_Skull",
+        "GrimtideLink_Bottom",
+        "NavmeshBlocker",
+        "CageRoomTrigger",
+        "GrimtideLink_Top"
+      ]
+    },
+    {
+      "zone": "sea__05_BoundryGeo",
+      "vertices": 1152,
+      "triangles": 576,
+      "offmap_tris_dropped": 48,
+      "bbox": {
+        "min_x": -2210.0320338579654,
+        "max_x": 2873.10262117604,
+        "min_y": -436.4266742690113,
+        "max_y": 1843.1963981721447,
+        "min_z": -3401.5407441778466,
+        "max_z": 1756.7023127761868
+      },
+      "mesh_file": "sea__05_BoundryGeo.mesh",
+      "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space",
+      "outputs": {
+        "png": "data\\client\\geometry\\sea__05_BoundryGeo.png",
+        "mesh": "sea__05_BoundryGeo.mesh",
+        "json": "data\\client\\geometry\\sea__05_BoundryGeo.json"
+      },
+      "region": "sea",
+      "cab": "cab-b5261549d2f0a701f04f59e8b828dfe0",
+      "label": "BoundryGeo",
+      "root_hints": [
+        "BoundryGeo",
+        "Astar",
+        "TEMP_Compass",
+        "Sphere Volume",
+        "Water Volume",
+        "ZoneLines"
+      ]
+    }
+  ]
+}

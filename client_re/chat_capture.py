@@ -173,18 +173,61 @@ CHAT_INDICATORS = [
 
 
 def _extract_line_at(data: bytes, pos: int, max_len: int = 400) -> str | None:
-    """Extract UTF-16-LE line around position."""
-    # Find start (go backwards to null/newline)
+    """Extract UTF-16-LE line around position.
+
+    Message format discovered:
+    [4 bytes hash][c1 01 = ǁ][10 bytes nulls][4 bytes length][UTF-16-LE text]
+    """
+    # Method 1: Try to use the length-prefixed format
+    # Look backwards for the separator (c1 01) + header pattern
+    search_start = max(0, pos - max_len)
+    search_chunk = data[search_start:pos]
+
+    # Find the last c1 01 before our position
+    sep_pos = search_chunk.rfind(b"\xc1\x01")
+    if sep_pos >= 0:
+        abs_sep = search_start + sep_pos + 2  # Position after c1 01
+        # Check if we have the header structure: 10 nulls + 4 byte length
+        if abs_sep + 14 <= len(data):
+            header = data[abs_sep:abs_sep+14]
+            # Should be mostly nulls then a length
+            if header[:8] == b"\x00" * 8:  # At least 8 nulls
+                try:
+                    msg_len = int.from_bytes(data[abs_sep+10:abs_sep+14], 'little')
+                    if 5 < msg_len < 500:
+                        text_start = abs_sep + 14
+                        text_end = text_start + (msg_len * 2)
+                        if text_end <= len(data) and text_start < pos < text_end + 50:
+                            text = data[text_start:text_end].decode("utf-16-le", errors="replace")
+                            text = re.sub(r"[\x00-\x1f\x7f-\x9f]", " ", text).strip()
+                            if len(text) > 10:
+                                return text
+                except:
+                    pass
+
+    # Method 2: Fallback - scan for boundaries
     start = pos
     while start > 0 and start > pos - max_len:
-        if data[start-2:start] in (b"\x00\x00", b"\x0a\x00", b"\x0d\x00"):
+        two_bytes = data[start-2:start]
+        # Stop at null-null, newline, or high control chars that indicate structure
+        if two_bytes == b"\x00\x00":
+            break
+        if two_bytes in (b"\x0a\x00", b"\x0d\x00"):
+            break
+        # Stop if we hit the separator marker
+        if two_bytes == b"\xc1\x01":
+            # Skip past the header (14 bytes: 10 nulls + 4 length)
+            start = start + 14
             break
         start -= 2
 
-    # Find end (go forwards to null/newline)
+    # Find end
     end = pos
     while end < len(data) and end < pos + max_len:
-        if data[end:end+2] in (b"\x00\x00", b"\x0a\x00", b"\x0d\x00"):
+        two_bytes = data[end:end+2]
+        if two_bytes == b"\x00\x00":
+            break
+        if two_bytes in (b"\x0a\x00", b"\x0d\x00"):
             break
         end += 2
 
@@ -193,7 +236,6 @@ def _extract_line_at(data: bytes, pos: int, max_len: int = 400) -> str | None:
 
     try:
         text = data[start:end].decode("utf-16-le", errors="replace")
-        # Clean up control characters
         text = re.sub(r"[\x00-\x1f\x7f-\x9f]", " ", text).strip()
         return text if len(text) > 10 else None
     except Exception:
@@ -251,7 +293,8 @@ def scan_chat_regions(
     handle,
     *,
     max_regions: int | None = None,
-    max_bytes: int = 5_000_000_000,
+    max_bytes: int = 5_000_000_000,  # 5GB - scan everything
+    target_regions: list[int] | None = None,  # If set, only scan these bases
 ) -> Iterator[ChatMessage]:
     """Scan memory regions for chat messages."""
     scanned = 0
@@ -261,14 +304,20 @@ def scan_chat_regions(
     for base, size, _prot, typ in iter_regions(handle):
         if typ != MEM_PRIVATE:
             continue
-        if size < 4096 or size > 50_000_000:
+        # Allow larger regions - chat might be anywhere
+        if size < 4096 or size > 100_000_000:
+            continue
+
+        # If targeting specific regions, skip others
+        if target_regions and base not in target_regions:
             continue
 
         scanned += 1
         if max_regions and scanned > max_regions:
             break
 
-        data = read_memory(handle, base, min(size, 10_000_000))
+        # Read full region
+        data = read_memory(handle, base, min(size, 50_000_000))
         if not data:
             continue
 
@@ -276,7 +325,7 @@ def scan_chat_regions(
         if total_bytes > max_bytes:
             break
 
-        # Search for indicators
+        # Search for all indicators
         for indicator in CHAT_INDICATORS:
             idx = 0
             while True:
@@ -318,6 +367,7 @@ def capture_chat(
     *,
     channels: list[str] | None = None,
     max_messages: int = 10000,
+    target_regions: list[int] | None = None,
 ) -> list[ChatMessage]:
     """Capture chat messages from game memory.
 
@@ -325,6 +375,7 @@ def capture_chat(
         pid: Process ID (auto-detected if None)
         channels: Filter to specific channels (all if None)
         max_messages: Maximum messages to return
+        target_regions: If set, only scan these memory region bases (much faster)
 
     Returns:
         List of ChatMessage objects
@@ -337,7 +388,7 @@ def capture_chat(
     messages: list[ChatMessage] = []
 
     try:
-        for msg in scan_chat_regions(handle):
+        for msg in scan_chat_regions(handle, target_regions=target_regions):
             if channels and msg.channel not in channels:
                 continue
             messages.append(msg)

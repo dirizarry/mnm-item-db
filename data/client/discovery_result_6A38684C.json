@@ -1,0 +1,194 @@
+{
+  "session_id": "6A38684C",
+  "found": true,
+  "hit_count": 66,
+  "hits": [
+    {
+      "address": 2654374699032,
+      "region_base": 2654370594816,
+      "region_offset": 4104216,
+      "context_before": "000000000000000090df25a06702000000000000000000006400000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374699272,
+      "region_base": 2654370594816,
+      "region_offset": 4104456,
+      "context_before": "0060df0a6a02000090df25a06702000000000000000000006400000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374699512,
+      "region_base": 2654370594816,
+      "region_offset": 4104696,
+      "context_before": "c066de0a6a02000090df25a06702000000000000000000006400000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374699752,
+      "region_base": 2654370594816,
+      "region_offset": 4104936,
+      "context_before": "000972e26702000090df25a06702000000000000000000006400000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374699992,
+      "region_base": 2654370594816,
+      "region_offset": 4105176,
+      "context_before": "e067db0a6a02000090df25a06702000000000000000000006300000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374701672,
+      "region_base": 2654370594816,
+      "region_offset": 4106856,
+      "context_before": "40c2b90a6a02000090df25a06702000000000000000000006300000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374701912,
+      "region_base": 2654370594816,
+      "region_offset": 4107096,
+      "context_before": "6043b80a6a02000090df25a06702000000000000000000006300000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374702152,
+      "region_base": 2654370594816,
+      "region_offset": 4107336,
+      "context_before": "0070b50a6a02000090df25a06702000000000000000000006300000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374702392,
+      "region_base": 2654370594816,
+      "region_offset": 4107576,
+      "context_before": "60dc9b446c02000090df25a06702000000000000000000006300000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485557448,
+      "region_base": 2654485544960,
+      "region_offset": 12488,
+      "context_before": "fb823e3b0000000090df25a06702000000000000000000004900000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485557800,
+      "region_base": 2654485544960,
+      "region_offset": 12840,
+      "context_before": "e8dd1dbff6d09f3f90df25a06702000000000000000000004900000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485558152,
+      "region_base": 2654485544960,
+      "region_offset": 13192,
+      "context_before": "0070653f0000000090df25a06702000000000000000000004900000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485558680,
+      "region_base": 2654485544960,
+      "region_offset": 13720,
+      "context_before": "0000000008d9f93e90df25a06702000000000000000000004900000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485558856,
+      "region_base": 2654485544960,
+      "region_offset": 13896,
+      "context_before": "208fa8596a02000090df25a06702000000000000000000004800000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485559208,
+      "region_base": 2654485544960,
+      "region_offset": 14248,
+      "context_before": "007da8596a02000090df25a06702000000000000000000004800000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485559560,
+      "region_base": 2654485544960,
+      "region_offset": 14600,
+      "context_before": "000000000000000090df25a06702000000000000000000004800000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485559912,
+      "region_base": 2654485544960,
+      "region_offset": 14952,
+      "context_before": "ffffffff0000000090df25a06702000000000000000000004800000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485560792,
+      "region_base": 2654485544960,
+      "region_offset": 15832,
+      "context_before": "fb823e3b0000000090df25a06702000000000000000000004800000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654485560968,
+      "region_base": 2654485544960,
+      "region_offset": 16008,
+      "context_before": "b03aeebe0000000090df25a06702000000000000000000004700000020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_000]",
+      "encoding": "utf-16-le"
+    },
+    {
+      "address": 2654374699078,
+      "region_base": 2654370594816,
+      "region_offset": 4104262,
+      "context_before": "5f00360041003300380036003800340043005f003000300030005d0020002000",
+      "context_after": "200020005b004d004e004d005200450058005f00360041003300380036003800",
+      "message": "[MNMREX_6A38684C_001]",
+      "encoding": "utf-16-le"
+    }
+  ],
+  "inferred_offsets": {
+    "analyses_count": 0,
+    "offset_votes": {},
+    "best_text_offset": null,
+    "confidence": "medium",
+    "analyses": []
+  }
+}

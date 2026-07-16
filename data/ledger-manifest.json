@@ -1,6 +1,6 @@
 {
   "schema": "mnm-ledger-manifest/v1",
-  "generated_at": "2026-06-20T22:35:28.654873+00:00",
+  "generated_at": "2026-06-24T12:07:33.329584+00:00",
   "locallow": "C:\\Users\\84dan\\AppData\\LocalLow\\Niche Worlds Cult\\Monsters and Memories",
   "install_id": "9f3efa0cc804a972",
   "characters": [
@@ -10,31 +10,35 @@
     "Dhominate",
     "Dhomist",
     "Dhomit",
+    "Druboo",
     "Freed",
     "Indhomitable",
     "Lizardwizard",
-    "Onelife"
+    "Magnific",
+    "Manychances",
+    "Onelife",
+    "Onelifeii"
   ],
   "servers": [
     "betapvp",
     "haradrel"
   ],
   "stats": {
-    "files": 95,
-    "events": 42565,
-    "drops": 1340,
-    "drop_rates": 183,
-    "heatmap": 66,
-    "kills": 3199,
-    "loot_events": 21874,
-    "ground_loot": 72,
-    "items": 800,
-    "mobs": 121,
-    "levelups": 334,
-    "trades": 319,
-    "party": 1153,
-    "vendor": 165,
-    "journal_npcs": 54,
+    "files": 111,
+    "events": 45757,
+    "drops": 1457,
+    "drop_rates": 192,
+    "heatmap": 76,
+    "kills": 3567,
+    "loot_events": 23563,
+    "ground_loot": 79,
+    "items": 884,
+    "mobs": 130,
+    "levelups": 363,
+    "trades": 383,
+    "party": 1254,
+    "vendor": 169,
+    "journal_npcs": 57,
     "hardcore_n": 1,
     "errors": 0
   },
@@ -50,6 +54,18 @@
     "betapvp\\Dhomina\\Ledger\\Dhomina_Character_2026-06-19.json": {
       "mtime": 1781915662,
       "size": 41273
+    },
+    "betapvp\\Dhomina\\Ledger\\Dhomina_Character_2026-06-20.json": {
+      "mtime": 1782017478,
+      "size": 914
+    },
+    "betapvp\\Dhomina\\Ledger\\Dhomina_Character_2026-06-21.json": {
+      "mtime": 1782090692,
+      "size": 4212
+    },
+    "betapvp\\Druboo\\Ledger\\Druboo_Character_2026-06-23.json": {
+      "mtime": 1782258482,
+      "size": 2027
     },
     "betapvp\\Freed\\Ledger\\Freed_Character_2026-06-06.json": {
       "mtime": 1780810803,
@@ -108,12 +124,40 @@
       "size": 3110
     },
     "betapvp\\Freed\\Ledger\\Freed_Character_2026-06-20.json": {
-      "mtime": 1781994435,
-      "size": 47240
+      "mtime": 1782012608,
+      "size": 65138
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Character_2026-06-21.json": {
+      "mtime": 1782078162,
+      "size": 37939
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Character_2026-06-22.json": {
+      "mtime": 1782188960,
+      "size": 60456
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Character_2026-06-23.json": {
+      "mtime": 1782277825,
+      "size": 64532
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Character_2026-06-24.json": {
+      "mtime": 1782298388,
+      "size": 201970
+    },
+    "betapvp\\Manychances\\Ledger\\Manychances_Character_2026-06-21.json": {
+      "mtime": 1782092729,
+      "size": 2086
     },
     "betapvp\\Onelife\\Ledger\\Onelife_Character_2026-06-19.json": {
       "mtime": 1781916474,
       "size": 323619
+    },
+    "betapvp\\Onelife\\Ledger\\Onelife_Character_2026-06-20.json": {
+      "mtime": 1782008040,
+      "size": 964
+    },
+    "betapvp\\Onelifeii\\Ledger\\Onelifeii_Character_2026-06-20.json": {
+      "mtime": 1782016834,
+      "size": 97520
     },
     "haradrel\\Dhom\\Ledger\\Dhom_Character_2026-05-29.json": {
       "mtime": 1780102991,
@@ -228,12 +272,36 @@
       "size": 321649
     },
     "betapvp\\Freed\\Ledger\\Freed_Social_2026-06-20.json": {
-      "mtime": 1781994313,
-      "size": 142158
+      "mtime": 1781999278,
+      "size": 152190
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Social_2026-06-21.json": {
+      "mtime": 1782078192,
+      "size": 214517
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Social_2026-06-22.json": {
+      "mtime": 1782188964,
+      "size": 153234
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Social_2026-06-23.json": {
+      "mtime": 1782277822,
+      "size": 227183
+    },
+    "betapvp\\Freed\\Ledger\\Freed_Social_2026-06-24.json": {
+      "mtime": 1782282807,
+      "size": 4855
     },
     "betapvp\\Onelife\\Ledger\\Onelife_Social_2026-06-19.json": {
       "mtime": 1781917062,
       "size": 10966
+    },
+    "betapvp\\Onelife\\Ledger\\Onelife_Social_2026-06-20.json": {
+      "mtime": 1782008243,
+      "size": 9670
+    },
+    "betapvp\\Onelifeii\\Ledger\\Onelifeii_Social_2026-06-20.json": {
+      "mtime": 1782016834,
+      "size": 123895
     },
     "haradrel\\Dhom\\Ledger\\Dhom_Social_2026-05-29.json": {
       "mtime": 1780104551,
@@ -483,6 +551,14 @@
       "mtime": 1781851317,
       "size": 1004
     },
+    "betapvp\\Dhomina\\journal\\Sufi the Pauper": {
+      "mtime": 1782091135,
+      "size": 144
+    },
+    "betapvp\\Druboo\\journal\\Rolan Talmula": {
+      "mtime": 1782257837,
+      "size": 994
+    },
     "betapvp\\Freed\\journal\\a shifty gnome": {
       "mtime": 1780772380,
       "size": 107
@@ -527,6 +603,10 @@
       "mtime": 1780981621,
       "size": 5678
     },
+    "betapvp\\Freed\\journal\\Old Rankle": {
+      "mtime": 1782155198,
+      "size": 282
+    },
     "betapvp\\Freed\\journal\\Quartermaster Obaid": {
       "mtime": 1780817119,
       "size": 149
@@ -534,6 +614,18 @@
     "betapvp\\Freed\\journal\\Tust Brookturner": {
       "mtime": 1781486285,
       "size": 2020
+    },
+    "betapvp\\Magnific\\journal\\Magnificent Malkiyah": {
+      "mtime": 1782007201,
+      "size": 694
+    },
+    "betapvp\\Manychances\\journal\\Magnificent Malkiyah": {
+      "mtime": 1782091868,
+      "size": 694
+    },
+    "betapvp\\Manychances\\journal\\Sufi the Pauper": {
+      "mtime": 1782091661,
+      "size": 641
     },
     "betapvp\\Onelife\\journal\\Magnificent Malkiyah": {
       "mtime": 1781887273,
@@ -545,6 +637,14 @@
     },
     "betapvp\\Onelife\\journal\\Sekhmet": {
       "mtime": 1781888352,
+      "size": 1004
+    },
+    "betapvp\\Onelifeii\\journal\\Marvion Hallows": {
+      "mtime": 1782008909,
+      "size": 519
+    },
+    "betapvp\\Onelifeii\\journal\\Sekhmet": {
+      "mtime": 1782009463,
       "size": 1004
     },
     "haradrel\\Dhom\\journal\\a shifty gnome": {

@@ -1,0 +1,928 @@
+{
+  "schema": "mnm-chat-items/v1",
+  "item_count": 58,
+  "drop_observation_count": 42,
+  "items": [
+    {
+      "itemId": "e01fb56ebf44e98a4a2611de",
+      "name": "Ashira Hunter Tooth",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "8fbfcae92a1252e48c977fd9",
+      "name": "Ashira War Tooth",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "4bd63c9adfb5348a4e0832e7",
+      "name": "Bronze Scraps",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "636307c9a243105dd3dda0aa",
+      "name": "Chainfall Gauntlets",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "cd1415450059682f5d211146",
+      "name": "Chipped Bloodstone",
+      "firstSeen": "2026-06-24T06:20:17.807326",
+      "lastSeen": "2026-06-24T06:31:05.971116",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "name": "Cloth Scraps",
+      "firstSeen": "2026-06-24T03:35:41.739342",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 10,
+      "sources": [
+        "Grandmaster Gildas",
+        "a risen zombie",
+        "a skeletal cleric",
+        "a skeletal deacon",
+        "a skeletal defender",
+        "a skeletal fighter",
+        "a skeletal knight",
+        "a skeletal marksman",
+        "a skeletal warrior",
+        "a zombie laborer"
+      ]
+    },
+    {
+      "itemId": "b9a484aa8e41da672ce8e6e2",
+      "name": "Dull Golden Hoop",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T06:49:55.791186",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "6a1051b9c3a962970f47c349",
+      "name": "Dune Giant's Pendant",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "52aeba1642a3a0f4af057679",
+      "name": "Eggspinner's Cuff",
+      "firstSeen": "2026-06-24T06:42:55.330305",
+      "lastSeen": "2026-06-24T06:42:55.330305",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "567caeb5ab7ddfad11d033e9",
+      "name": "Enchanted Frond",
+      "firstSeen": "2026-06-24T06:12:25.800566",
+      "lastSeen": "2026-06-24T06:19:50.576960",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "593418e6423eebaf90e921f3",
+      "name": "Ghostly Cloth Scraps",
+      "firstSeen": "2026-06-24T04:04:55.939149",
+      "lastSeen": "2026-06-24T04:13:33.684901",
+      "mentions": 0,
+      "looted": 2,
+      "sources": [
+        "Grandmaster Gildas"
+      ]
+    },
+    {
+      "itemId": "539e6bdd75ff2e83eac606de",
+      "name": "Gilded Spellbook",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "65e09d340238802c80c4898e",
+      "name": "Grandmaster's Dark Leather Hood",
+      "firstSeen": "2026-06-24T04:13:33.141993",
+      "lastSeen": "2026-06-24T04:22:14.809926",
+      "mentions": 0,
+      "looted": 2,
+      "sources": [
+        "Grandmaster Gildas"
+      ]
+    },
+    {
+      "itemId": "d25edc6e7fb767801621671d",
+      "name": "Jasper",
+      "firstSeen": "2026-06-24T06:19:50.576960",
+      "lastSeen": "2026-06-24T06:19:50.576960",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "b2277c6859f864cf4735391f",
+      "name": "Lapis Lazuli",
+      "firstSeen": "2026-06-24T06:19:50.576960",
+      "lastSeen": "2026-06-24T06:19:50.576960",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "93c7b5ec77c344640cd19b6c",
+      "name": "Magic Frond",
+      "firstSeen": "2026-06-24T06:12:25.800566",
+      "lastSeen": "2026-06-24T06:19:50.576960",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "e6fc588d4819e27d853423b1",
+      "name": "Malachite",
+      "firstSeen": "2026-06-24T06:19:50.576960",
+      "lastSeen": "2026-06-24T06:19:50.576960",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "3cf0b17f09cec00ae1d4bfd3",
+      "name": "Maleq's Toothpick",
+      "firstSeen": "2026-06-24T06:37:15.477289",
+      "lastSeen": "2026-06-24T06:41:28.547086",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "11ecf9e97b1412702e436253",
+      "name": "Mantle of Night",
+      "firstSeen": "2026-06-24T06:17:25.220959",
+      "lastSeen": "2026-06-24T06:17:25.220959",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "90c1997be5c9363d9af9ecbb",
+      "name": "Medallion of the Ninth Flame",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "7e6c72a02250c3d24e4c8d4d",
+      "name": "Midnight Anklet",
+      "firstSeen": "2026-06-24T06:17:25.220959",
+      "lastSeen": "2026-06-24T06:17:25.220959",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "3fef9d1ed9efb1e90de296b3",
+      "name": "Night Terror's Wing",
+      "firstSeen": "2026-06-24T03:42:41.810672",
+      "lastSeen": "2026-06-24T03:42:41.810672",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "4bf5cf901495ca634df5a98f",
+      "name": "Ragged Leather Cloak",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "4674d8c8e77842b6166de680",
+      "name": "Rawhide Backpack",
+      "firstSeen": "2026-06-24T05:25:53.712347",
+      "lastSeen": "2026-06-24T05:28:27.015779",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "name": "Rawhide Scraps",
+      "firstSeen": "2026-06-24T03:31:15.382868",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 6,
+      "sources": [
+        "a skeletal defender",
+        "a skeletal knight",
+        "a skeletal marksman",
+        "a skeletal monk",
+        "a skeletal paladin",
+        "a skeletal warrior"
+      ]
+    },
+    {
+      "itemId": "5f9890d40f57d4ec92307b77",
+      "name": "Ring of Regret",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "72fd0731aaa81245aab8e283",
+      "name": "Rusty Iron Chain Boots",
+      "firstSeen": "2026-06-24T06:13:52.293732",
+      "lastSeen": "2026-06-24T06:13:52.293732",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "c9ceb0935c1754385b86a7bb",
+      "name": "Saltlash",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 3,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "d5d76a7d5b5a9627f62ec6c2",
+      "name": "Scarab Shell Shield",
+      "firstSeen": "2026-06-24T06:31:05.971116",
+      "lastSeen": "2026-06-24T06:31:05.971116",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "5686b7eba4922c79fb14b336",
+      "name": "Sepulcher Gauntlets",
+      "firstSeen": "2026-06-24T06:59:36.315826",
+      "lastSeen": "2026-06-24T06:59:36.315826",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "2a27cb837d6359d6487eb342",
+      "name": "Shawl of the Font Seeress",
+      "firstSeen": "2026-06-24T06:37:15.477289",
+      "lastSeen": "2026-06-24T06:41:28.547086",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "11d9ba3a32f681ff16fda403",
+      "name": "Shriki's Rivet-Boots",
+      "firstSeen": "2026-06-24T06:56:10.041054",
+      "lastSeen": "2026-06-24T06:56:10.041054",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "b734a5618af2dd8c2df33bdc",
+      "name": "Silent Oath",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T06:49:55.791186",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "f289ce7db510e5575e0c19b0",
+      "name": "Skeletal Mantle",
+      "firstSeen": "2026-06-24T05:25:00.607595",
+      "lastSeen": "2026-06-24T05:25:00.607595",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "bb3136b6896c207683d23972",
+      "name": "Skri'Var Scapula",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "1ae6cbe3772c409706fccab8",
+      "name": "Spiked Onyx Pauldrons",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "5a82846ee11a7983318c7027",
+      "name": "Stablemaster's Claymore",
+      "firstSeen": "2026-06-24T06:06:56.957973",
+      "lastSeen": "2026-06-24T06:06:56.957973",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "cd97a5feae6e5d81543aec2f",
+      "name": "Star Ruby",
+      "firstSeen": "2026-06-24T06:19:50.576960",
+      "lastSeen": "2026-06-24T06:19:50.576960",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "c1923d0b52a3d6bb3ff7ffe7",
+      "name": "Stolen Circlet",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "b91d4603d8526220419e56cb",
+      "name": "Tattered Cloth Belt",
+      "firstSeen": "2026-06-24T03:56:51.651490",
+      "lastSeen": "2026-06-24T03:56:51.651490",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a risen zombie"
+      ]
+    },
+    {
+      "itemId": "e0e8cf04c99554e536986a36",
+      "name": "Tattered Cloth Bracer",
+      "firstSeen": "2026-06-24T04:15:21.364793",
+      "lastSeen": "2026-06-24T04:28:57.599315",
+      "mentions": 0,
+      "looted": 2,
+      "sources": [
+        "a skeletal monk",
+        "a skeletal warrior"
+      ]
+    },
+    {
+      "itemId": "daf197fd2b29e1f92c519af4",
+      "name": "Tattered Cloth Cape",
+      "firstSeen": "2026-06-24T04:18:42.316092",
+      "lastSeen": "2026-06-24T04:18:42.316092",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a skeletal knight"
+      ]
+    },
+    {
+      "itemId": "bcbfff539564fc4866f60931",
+      "name": "Tattered Cloth Gloves",
+      "firstSeen": "2026-06-24T03:56:54.200684",
+      "lastSeen": "2026-06-24T05:53:07.572653",
+      "mentions": 0,
+      "looted": 3,
+      "sources": [
+        "a risen zombie",
+        "a skeletal priest",
+        "an ashira scout"
+      ]
+    },
+    {
+      "itemId": "12331f1850ee94625029bc27",
+      "name": "Tattered Cloth Gorget",
+      "firstSeen": "2026-06-24T03:44:59.310112",
+      "lastSeen": "2026-06-24T04:02:46.924066",
+      "mentions": 0,
+      "looted": 3,
+      "sources": [
+        "a skeletal defender",
+        "a skeletal fighter"
+      ]
+    },
+    {
+      "itemId": "eaf4513f72004256d4fccf0a",
+      "name": "Tattered Cloth Robe",
+      "firstSeen": "2026-06-24T04:01:46.383465",
+      "lastSeen": "2026-06-24T04:01:46.383465",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a skeletal marksman"
+      ]
+    },
+    {
+      "itemId": "1739f902090356c4087cac3f",
+      "name": "Tattered Cloth Veil",
+      "firstSeen": "2026-06-24T03:58:48.344049",
+      "lastSeen": "2026-06-24T04:29:03.402157",
+      "mentions": 0,
+      "looted": 3,
+      "sources": [
+        "a skeletal cleric",
+        "a skeletal paladin",
+        "a skeletal priest"
+      ]
+    },
+    {
+      "itemId": "4f3e4218adc23c7ef3206b54",
+      "name": "Tattered Rawhide Boots",
+      "firstSeen": "2026-06-24T04:16:18.513688",
+      "lastSeen": "2026-06-24T04:16:18.513688",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a skeletal defender"
+      ]
+    },
+    {
+      "itemId": "ae5224e7e3ff338e04d7733b",
+      "name": "Tattered Rawhide Bracer",
+      "firstSeen": "2026-06-24T04:20:54.612341",
+      "lastSeen": "2026-06-24T04:20:54.612341",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a skeletal warrior"
+      ]
+    },
+    {
+      "itemId": "fb0a6b915f808f08569451ad",
+      "name": "Tattered Rawhide Cloak",
+      "firstSeen": "2026-06-24T03:57:39.820113",
+      "lastSeen": "2026-06-24T04:05:00.888069",
+      "mentions": 0,
+      "looted": 3,
+      "sources": [
+        "a skeletal deacon",
+        "a skeletal monk"
+      ]
+    },
+    {
+      "itemId": "27a5df3bdd81439a38b7c42b",
+      "name": "Tattered Rawhide Gloves",
+      "firstSeen": "2026-06-24T04:11:54.582005",
+      "lastSeen": "2026-06-24T04:11:54.582005",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a skeletal monk"
+      ]
+    },
+    {
+      "itemId": "dc55325002594d2ec2cdb35b",
+      "name": "Tattered Rawhide Shoulderpads",
+      "firstSeen": "2026-06-24T04:00:05.723256",
+      "lastSeen": "2026-06-24T04:18:08.282716",
+      "mentions": 0,
+      "looted": 3,
+      "sources": [
+        "a skeletal cleric",
+        "a skeletal defender",
+        "a skeletal warrior"
+      ]
+    },
+    {
+      "itemId": "fa9d4f67d38b90196ae9c750",
+      "name": "Thrym's Mantlepiece",
+      "firstSeen": "2026-06-24T06:49:55.791186",
+      "lastSeen": "2026-06-24T07:07:55.912681",
+      "mentions": 2,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "69b90fc34eabff23aefc9f96",
+      "name": "Whispering Hours Pendant",
+      "firstSeen": "2026-06-24T06:13:52.293732",
+      "lastSeen": "2026-06-24T06:13:52.293732",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "09a5d2baf931db48aee9cf9a",
+      "name": "Wool Scraps",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "4a3a4919e69d4dfb1cb47dd7",
+      "name": "Worn Bow",
+      "firstSeen": "2026-06-24T05:53:08.472678",
+      "lastSeen": "2026-06-24T05:53:08.472678",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "an ashira scout"
+      ]
+    },
+    {
+      "itemId": "c66adc717d9a0923bf2352ac",
+      "name": "Wyrmsbane Clergy Rosary",
+      "firstSeen": "2026-06-24T05:04:27.389219",
+      "lastSeen": "2026-06-24T05:04:27.389219",
+      "mentions": 1,
+      "looted": 0,
+      "sources": []
+    },
+    {
+      "itemId": "8d3df0fd0c205d4288058f1a",
+      "name": "Wyrmsbane Grandmaster's Earring",
+      "firstSeen": "2026-06-24T04:04:55.336386",
+      "lastSeen": "2026-06-24T04:04:55.336386",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "Grandmaster Gildas"
+      ]
+    },
+    {
+      "itemId": "538565bc5f8d5379816e2115",
+      "name": "Zombie Skin",
+      "firstSeen": "2026-06-24T03:56:11.588616",
+      "lastSeen": "2026-06-24T03:56:11.588616",
+      "mentions": 0,
+      "looted": 1,
+      "sources": [
+        "a risen zombie"
+      ]
+    }
+  ],
+  "drops": [
+    {
+      "itemId": "593418e6423eebaf90e921f3",
+      "item_name": "Ghostly Cloth Scraps",
+      "mob_name": "Grandmaster Gildas",
+      "observations": 2,
+      "firstSeen": "2026-06-24T04:04:55.939149",
+      "lastSeen": "2026-06-24T04:13:33.684901"
+    },
+    {
+      "itemId": "65e09d340238802c80c4898e",
+      "item_name": "Grandmaster's Dark Leather Hood",
+      "mob_name": "Grandmaster Gildas",
+      "observations": 2,
+      "firstSeen": "2026-06-24T04:13:33.141993",
+      "lastSeen": "2026-06-24T04:22:14.809926"
+    },
+    {
+      "itemId": "12331f1850ee94625029bc27",
+      "item_name": "Tattered Cloth Gorget",
+      "mob_name": "a skeletal fighter",
+      "observations": 2,
+      "firstSeen": "2026-06-24T03:44:59.310112",
+      "lastSeen": "2026-06-24T03:53:15.999318"
+    },
+    {
+      "itemId": "fb0a6b915f808f08569451ad",
+      "item_name": "Tattered Rawhide Cloak",
+      "mob_name": "a skeletal monk",
+      "observations": 2,
+      "firstSeen": "2026-06-24T04:04:58.393491",
+      "lastSeen": "2026-06-24T04:05:00.888069"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal knight",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:35:41.739342",
+      "lastSeen": "2026-06-24T03:35:41.739342"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a zombie laborer",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:52:47.741896",
+      "lastSeen": "2026-06-24T03:52:47.741896"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal cleric",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:52:49.741166",
+      "lastSeen": "2026-06-24T03:52:49.741166"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal fighter",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:53:20.142649",
+      "lastSeen": "2026-06-24T03:53:20.142649"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a risen zombie",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:56:15.845545",
+      "lastSeen": "2026-06-24T03:56:15.845545"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal deacon",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:57:37.315521",
+      "lastSeen": "2026-06-24T03:57:37.315521"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal marksman",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:00:59.566507",
+      "lastSeen": "2026-06-24T04:00:59.566507"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal defender",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:02:33.827794",
+      "lastSeen": "2026-06-24T04:02:33.827794"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "Grandmaster Gildas",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:04:56.333478",
+      "lastSeen": "2026-06-24T04:04:56.333478"
+    },
+    {
+      "itemId": "b688897ebe26c20e25e8b0b8",
+      "item_name": "Cloth Scraps",
+      "mob_name": "a skeletal warrior",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:20:47.862416",
+      "lastSeen": "2026-06-24T04:20:47.862416"
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "item_name": "Rawhide Scraps",
+      "mob_name": "a skeletal defender",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:31:15.382868",
+      "lastSeen": "2026-06-24T03:31:15.382868"
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "item_name": "Rawhide Scraps",
+      "mob_name": "a skeletal warrior",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:58:01.676434",
+      "lastSeen": "2026-06-24T03:58:01.676434"
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "item_name": "Rawhide Scraps",
+      "mob_name": "a skeletal paladin",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:58:47.949900",
+      "lastSeen": "2026-06-24T03:58:47.949900"
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "item_name": "Rawhide Scraps",
+      "mob_name": "a skeletal marksman",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:00:59.961327",
+      "lastSeen": "2026-06-24T04:00:59.961327"
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "item_name": "Rawhide Scraps",
+      "mob_name": "a skeletal monk",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:12:24.377412",
+      "lastSeen": "2026-06-24T04:12:24.377412"
+    },
+    {
+      "itemId": "6a2f49f8c5733b91b9fa1bd9",
+      "item_name": "Rawhide Scraps",
+      "mob_name": "a skeletal knight",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:18:41.918122",
+      "lastSeen": "2026-06-24T04:18:41.918122"
+    },
+    {
+      "itemId": "b91d4603d8526220419e56cb",
+      "item_name": "Tattered Cloth Belt",
+      "mob_name": "a risen zombie",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:56:51.651490",
+      "lastSeen": "2026-06-24T03:56:51.651490"
+    },
+    {
+      "itemId": "e0e8cf04c99554e536986a36",
+      "item_name": "Tattered Cloth Bracer",
+      "mob_name": "a skeletal warrior",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:15:21.364793",
+      "lastSeen": "2026-06-24T04:15:21.364793"
+    },
+    {
+      "itemId": "e0e8cf04c99554e536986a36",
+      "item_name": "Tattered Cloth Bracer",
+      "mob_name": "a skeletal monk",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:28:57.599315",
+      "lastSeen": "2026-06-24T04:28:57.599315"
+    },
+    {
+      "itemId": "daf197fd2b29e1f92c519af4",
+      "item_name": "Tattered Cloth Cape",
+      "mob_name": "a skeletal knight",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:18:42.316092",
+      "lastSeen": "2026-06-24T04:18:42.316092"
+    },
+    {
+      "itemId": "bcbfff539564fc4866f60931",
+      "item_name": "Tattered Cloth Gloves",
+      "mob_name": "a risen zombie",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:56:54.200684",
+      "lastSeen": "2026-06-24T03:56:54.200684"
+    },
+    {
+      "itemId": "bcbfff539564fc4866f60931",
+      "item_name": "Tattered Cloth Gloves",
+      "mob_name": "a skeletal priest",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:37:09.709125",
+      "lastSeen": "2026-06-24T04:37:09.709125"
+    },
+    {
+      "itemId": "bcbfff539564fc4866f60931",
+      "item_name": "Tattered Cloth Gloves",
+      "mob_name": "an ashira scout",
+      "observations": 1,
+      "firstSeen": "2026-06-24T05:53:07.572653",
+      "lastSeen": "2026-06-24T05:53:07.572653"
+    },
+    {
+      "itemId": "12331f1850ee94625029bc27",
+      "item_name": "Tattered Cloth Gorget",
+      "mob_name": "a skeletal defender",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:02:46.924066",
+      "lastSeen": "2026-06-24T04:02:46.924066"
+    },
+    {
+      "itemId": "eaf4513f72004256d4fccf0a",
+      "item_name": "Tattered Cloth Robe",
+      "mob_name": "a skeletal marksman",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:01:46.383465",
+      "lastSeen": "2026-06-24T04:01:46.383465"
+    },
+    {
+      "itemId": "1739f902090356c4087cac3f",
+      "item_name": "Tattered Cloth Veil",
+      "mob_name": "a skeletal paladin",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:58:48.344049",
+      "lastSeen": "2026-06-24T03:58:48.344049"
+    },
+    {
+      "itemId": "1739f902090356c4087cac3f",
+      "item_name": "Tattered Cloth Veil",
+      "mob_name": "a skeletal cleric",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:58:59.102621",
+      "lastSeen": "2026-06-24T03:58:59.102621"
+    },
+    {
+      "itemId": "1739f902090356c4087cac3f",
+      "item_name": "Tattered Cloth Veil",
+      "mob_name": "a skeletal priest",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:29:03.402157",
+      "lastSeen": "2026-06-24T04:29:03.402157"
+    },
+    {
+      "itemId": "4f3e4218adc23c7ef3206b54",
+      "item_name": "Tattered Rawhide Boots",
+      "mob_name": "a skeletal defender",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:16:18.513688",
+      "lastSeen": "2026-06-24T04:16:18.513688"
+    },
+    {
+      "itemId": "ae5224e7e3ff338e04d7733b",
+      "item_name": "Tattered Rawhide Bracer",
+      "mob_name": "a skeletal warrior",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:20:54.612341",
+      "lastSeen": "2026-06-24T04:20:54.612341"
+    },
+    {
+      "itemId": "fb0a6b915f808f08569451ad",
+      "item_name": "Tattered Rawhide Cloak",
+      "mob_name": "a skeletal deacon",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:57:39.820113",
+      "lastSeen": "2026-06-24T03:57:39.820113"
+    },
+    {
+      "itemId": "27a5df3bdd81439a38b7c42b",
+      "item_name": "Tattered Rawhide Gloves",
+      "mob_name": "a skeletal monk",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:11:54.582005",
+      "lastSeen": "2026-06-24T04:11:54.582005"
+    },
+    {
+      "itemId": "dc55325002594d2ec2cdb35b",
+      "item_name": "Tattered Rawhide Shoulderpads",
+      "mob_name": "a skeletal cleric",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:00:05.723256",
+      "lastSeen": "2026-06-24T04:00:05.723256"
+    },
+    {
+      "itemId": "dc55325002594d2ec2cdb35b",
+      "item_name": "Tattered Rawhide Shoulderpads",
+      "mob_name": "a skeletal warrior",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:12:07.086610",
+      "lastSeen": "2026-06-24T04:12:07.086610"
+    },
+    {
+      "itemId": "dc55325002594d2ec2cdb35b",
+      "item_name": "Tattered Rawhide Shoulderpads",
+      "mob_name": "a skeletal defender",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:18:08.282716",
+      "lastSeen": "2026-06-24T04:18:08.282716"
+    },
+    {
+      "itemId": "4a3a4919e69d4dfb1cb47dd7",
+      "item_name": "Worn Bow",
+      "mob_name": "an ashira scout",
+      "observations": 1,
+      "firstSeen": "2026-06-24T05:53:08.472678",
+      "lastSeen": "2026-06-24T05:53:08.472678"
+    },
+    {
+      "itemId": "8d3df0fd0c205d4288058f1a",
+      "item_name": "Wyrmsbane Grandmaster's Earring",
+      "mob_name": "Grandmaster Gildas",
+      "observations": 1,
+      "firstSeen": "2026-06-24T04:04:55.336386",
+      "lastSeen": "2026-06-24T04:04:55.336386"
+    },
+    {
+      "itemId": "538565bc5f8d5379816e2115",
+      "item_name": "Zombie Skin",
+      "mob_name": "a risen zombie",
+      "observations": 1,
+      "firstSeen": "2026-06-24T03:56:11.588616",
+      "lastSeen": "2026-06-24T03:56:11.588616"
+    }
+  ]
+}

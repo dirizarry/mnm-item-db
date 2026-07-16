@@ -1,0 +1,2607 @@
+{
+ "stations": {
+  "cok": "Stove",
+  "jwl": "Jewelcrafting",
+  "tai": "Loom"
+ },
+ "recipes": {
+  "ltr:rawhide_canvas": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_canvas",
+    "name": "Rawhide Canvas"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_scraps",
+     "name": "Rawhide Scraps",
+     "qty": 6
+    }
+   ]
+  },
+  "ltr:rawhide_strap": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_strap",
+    "name": "Rawhide Strap"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_scraps",
+     "name": "Rawhide Scraps",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:rawhide_fore": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_fore",
+    "name": "Rawhide Bracelet"
+   },
+   "ingredients": []
+  },
+  "ltr:rawhide_neck": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_neck",
+    "name": "Rawhide Gorget"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:rawhide_back": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_back",
+    "name": "Rawhide Cloak"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:rawhide_hand": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_hand",
+    "name": "Rawhide Gloves"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:rawhide_belt": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_belt",
+    "name": "Rawhide Belt"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:rawhide_face": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_face",
+    "name": "Rawhide Mask"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:rawhide_feet": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_feet",
+    "name": "Rawhide Boots"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:enchanted_rawhide_canvas": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "enchanted_rawhide_canvas",
+    "name": "Enchanted Rawhide Canvas"
+   },
+   "ingredients": []
+  },
+  "ltr:rawhide_head": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_head",
+    "name": "Rawhide Cap"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 2
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:rawhide_shld": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_shld",
+    "name": "Rawhide Shoulderpads"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_canvas",
+     "name": "Rawhide Canvas",
+     "qty": 2
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:rawhide_saddle": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "rawhide_saddle",
+    "name": "Rawhide Saddle"
+   },
+   "ingredients": [
+    {
+     "slug": "rawhide_scraps",
+     "name": "Rawhide Scraps",
+     "qty": 2
+    },
+    {
+     "slug": "rawhide_strap",
+     "name": "Rawhide Strap",
+     "qty": 3
+    },
+    {
+     "slug": "copper_stirrups",
+     "name": "Copper Stirrups",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:enchanted_rawhide_head": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "enchanted_rawhide_head",
+    "name": "Enchanted Rawhide Cap"
+   },
+   "ingredients": [
+    {
+     "slug": "enchanted_rawhide_canvas",
+     "name": "Enchanted Rawhide Canvas",
+     "qty": 2
+    },
+    {
+     "slug": "cloth_padding",
+     "name": "Cloth Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:hide_canvas": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "hide_canvas",
+    "name": "Hide Canvas"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_scraps",
+     "name": "Hide Scraps",
+     "qty": 6
+    }
+   ]
+  },
+  "ltr:hide_strap": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "hide_strap",
+    "name": "Hide Strap"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_scraps",
+     "name": "Hide Scraps",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:hide_fore": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "hide_fore",
+    "name": "Hide Bracelet"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:hide_neck": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "hide_neck",
+    "name": "Hide Gorget"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:hide_back": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "hide_back",
+    "name": "Hide Cloak"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:hide_hand": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 0,
+   "result": {
+    "slug": "hide_hand",
+    "name": "Hide Gloves"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:hide_belt": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 2,
+   "result": {
+    "slug": "hide_belt",
+    "name": "Hide Belt"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:hide_face": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 2,
+   "result": {
+    "slug": "hide_face",
+    "name": "Hide Mask"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 1
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:hide_feet": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 4,
+   "result": {
+    "slug": "hide_feet",
+    "name": "Hide Boots"
+   },
+   "ingredients": []
+  },
+  "ltr:enchanted_hide_canvas": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 6,
+   "result": {
+    "slug": "enchanted_hide_canvas",
+    "name": "Enchanted Hide Canvas"
+   },
+   "ingredients": [
+    {
+     "slug": "enchanted_hide",
+     "name": "Enchanted Hide",
+     "qty": 6
+    }
+   ]
+  },
+  "ltr:hide_head": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 6,
+   "result": {
+    "slug": "hide_head",
+    "name": "Hide Cap"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_canvas",
+     "name": "Hide Canvas",
+     "qty": 2
+    },
+    {
+     "slug": "wool_padding",
+     "name": "Wool Padding",
+     "qty": 2
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": 2
+    }
+   ]
+  },
+  "ltr:hide_shld": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 6,
+   "result": {
+    "slug": "hide_shld",
+    "name": "Hide Shoulderpads"
+   },
+   "ingredients": []
+  },
+  "ltr:hide_saddle": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 6,
+   "result": {
+    "slug": "hide_saddle",
+    "name": "Hide Saddle"
+   },
+   "ingredients": [
+    {
+     "slug": "hide_scraps",
+     "name": "Hide Scraps",
+     "qty": 2
+    },
+    {
+     "slug": "hide_strap",
+     "name": "Hide Strap",
+     "qty": 3
+    },
+    {
+     "slug": "bronze_stirrups",
+     "name": "Bronze Stirrups",
+     "qty": 1
+    }
+   ]
+  },
+  "ltr:enchanted_hide_head": {
+   "tradeskill": "ltr",
+   "tradeskill_name": null,
+   "skill_req": 6,
+   "result": {
+    "slug": "enchanted_hide_head",
+    "name": "Enchanted Hide Cap"
+   },
+   "ingredients": []
+  },
+  "tai:bolt_of_cloth": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 0,
+   "result": {
+    "slug": "bolt_of_cloth",
+    "name": "Bolt of Cloth"
+   },
+   "ingredients": []
+  },
+  "tai:cloth_padding": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 0,
+   "result": {
+    "slug": "cloth_padding",
+    "name": "Cloth Padding"
+   },
+   "ingredients": []
+  },
+  "tai:bat_fur_braid": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 1,
+   "result": {
+    "slug": "bat_fur_braid",
+    "name": "Bat Fur Braid"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_fore": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 1,
+   "result": {
+    "slug": "fine_cloth_fore",
+    "name": "Fine Cloth Bracer"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_neck": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 1,
+   "result": {
+    "slug": "fine_cloth_neck",
+    "name": "Fine Cloth Gorget"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_back": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 3,
+   "result": {
+    "slug": "fine_cloth_back",
+    "name": "Fine Cloth Cape"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_hand": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 3,
+   "result": {
+    "slug": "fine_cloth_hand",
+    "name": "Fine Cloth Gloves"
+   },
+   "ingredients": []
+  },
+  "tai:cloth_pouch": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 4,
+   "result": {
+    "slug": "cloth_pouch",
+    "name": "Cloth Pouch"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_belt": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 5,
+   "result": {
+    "slug": "fine_cloth_belt",
+    "name": "Fine Cloth Belt"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_face": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 5,
+   "result": {
+    "slug": "fine_cloth_face",
+    "name": "Fine Cloth Veil"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_feet": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 6,
+   "result": {
+    "slug": "fine_cloth_feet",
+    "name": "Fine Cloth Boots"
+   },
+   "ingredients": []
+  },
+  "tai:enchanted_bolt_of_cloth": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 6,
+   "result": {
+    "slug": "enchanted_bolt_of_cloth",
+    "name": "Enchanted Bolt of Cloth"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_head": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 6,
+   "result": {
+    "slug": "fine_cloth_head",
+    "name": "Fine Cloth Cap"
+   },
+   "ingredients": []
+  },
+  "tai:fine_cloth_shld": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 6,
+   "result": {
+    "slug": "fine_cloth_shld",
+    "name": "Fine Cloth Mantle"
+   },
+   "ingredients": []
+  },
+  "jwl:copper_mounting": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 1,
+   "result": {
+    "slug": "copper_mounting",
+    "name": "Copper Mounting"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_bar_enc",
+     "name": "Enchanted Copper Bar",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:copper_setting": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 1,
+   "result": {
+    "slug": "copper_setting",
+    "name": "Copper Setting"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_bar_enc",
+     "name": "Enchanted Copper Bar",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:copper_wire": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 1,
+   "result": {
+    "slug": "copper_wire",
+    "name": "Copper Wire"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_bar",
+     "name": "Copper Bar",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_black_sapphire_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_black_sapphire_copper_ring",
+    "name": "Inlaid Black Sapphire Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_black_sapphire",
+     "name": "Chipped Black Sapphire",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_bloodstone_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_bloodstone_copper_ring",
+    "name": "Inlaid Bloodstone Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_bloodstone",
+     "name": "Chipped Bloodstone",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_carnelian_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_carnelian_copper_ring",
+    "name": "Inlaid Carnelian Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_carnelian",
+     "name": "Chipped Carnelian",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_cats_eye_agate_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_cats_eye_agate_copper_ring",
+    "name": "Inlaid Cat's Eye Agate Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_cats_eye_agate",
+     "name": "Chipped Cat's Eye Agate",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_diamond_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_diamond_copper_ring",
+    "name": "Inlaid Diamond Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_diamond",
+     "name": "Chipped Diamond",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_emerald_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_emerald_copper_ring",
+    "name": "Inlaid Emerald Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_emerald",
+     "name": "Chipped Emerald",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_hematite_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_hematite_copper_ring",
+    "name": "Inlaid Hematite Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_hematite",
+     "name": "Chipped Hematite",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_lapis_lazuli_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_lapis_lazuli_copper_ring",
+    "name": "Inlaid Lapis Lazuli Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_lapis_lazuli",
+     "name": "Chipped Lapis Lazuli",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_onyx_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_onyx_copper_ring",
+    "name": "Inlaid Onyx Copper Ring"
+   },
+   "ingredients": []
+  },
+  "jwl:inlaid_opal_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_opal_copper_ring",
+    "name": "Inlaid Opal Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_opal",
+     "name": "Chipped Opal",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_peridot_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_peridot_copper_ring",
+    "name": "Inlaid Peridot Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_peridot",
+     "name": "Chipped Peridot",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_sapphire_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_sapphire_copper_ring",
+    "name": "Inlaid Sapphire Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_sapphire",
+     "name": "Chipped Sapphire",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_topaz_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 3,
+   "result": {
+    "slug": "inlaid_topaz_copper_ring",
+    "name": "Inlaid Topaz Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_topaz",
+     "name": "Chipped Topaz",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_amber_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_amber_copper_ring",
+    "name": "Inlaid Amber Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_amber",
+     "name": "Chipped Amber",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_black_pearl_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_black_pearl_copper_ring",
+    "name": "Inlaid Black Pearl Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_black_pearl",
+     "name": "Chipped Black Pearl",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_blue_diamond_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_blue_diamond_copper_ring",
+    "name": "Inlaid Blue Diamond Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_blue_diamond",
+     "name": "Chipped Blue Diamond",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_fire_emerald_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_fire_emerald_copper_ring",
+    "name": "Inlaid Fire Emerald Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_fire_emerald",
+     "name": "Chipped Fire Emerald",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_fire_opal_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_fire_opal_copper_ring",
+    "name": "Inlaid Fire Opal Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_fire_opal",
+     "name": "Chipped Fire Opal",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_jacinth_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_jacinth_copper_ring",
+    "name": "Inlaid Jacinth Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_jacinth",
+     "name": "Chipped Jacinth",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_jade_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_jade_copper_ring",
+    "name": "Inlaid Jade Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_jade",
+     "name": "Chipped Jade",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_jasper_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_jasper_copper_ring",
+    "name": "Inlaid Jasper Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_jasper",
+     "name": "Chipped Jasper",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_malachite_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_malachite_copper_ring",
+    "name": "Inlaid Malachite Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_malachite",
+     "name": "Chipped Malachite",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_pearl_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_pearl_copper_ring",
+    "name": "Inlaid Pearl Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_pearl",
+     "name": "Chipped Pearl",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_ruby_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_ruby_copper_ring",
+    "name": "Inlaid Ruby Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_ruby",
+     "name": "Chipped Ruby",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_star_rose_quartz_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_star_rose_quartz_copper_ring",
+    "name": "Inlaid Star Rose Quartz Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_star_rose_quartz",
+     "name": "Chipped Star Rose Quartz",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_star_ruby_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_star_ruby_copper_ring",
+    "name": "Inlaid Star Ruby Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_star_ruby",
+     "name": "Chipped Star Ruby",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_turquoise_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_turquoise_copper_ring",
+    "name": "Inlaid Turquoise Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_turquoise",
+     "name": "Chipped Turquoise",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_wolfs_eye_agate_copper_ring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 5,
+   "result": {
+    "slug": "inlaid_wolfs_eye_agate_copper_ring",
+    "name": "Inlaid Wolf's Eye Agate Copper Ring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_wolfs_eye_agate",
+     "name": "Chipped Wolf's Eye Agate",
+     "qty": null
+    },
+    {
+     "slug": "copper_setting",
+     "name": "Copper Setting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_black_sapphire_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_black_sapphire_copper_earring",
+    "name": "Inlaid Black Sapphire Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_black_sapphire",
+     "name": "Chipped Black Sapphire",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_bloodstone_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_bloodstone_copper_earring",
+    "name": "Inlaid Bloodstone Copper Earring"
+   },
+   "ingredients": []
+  },
+  "jwl:inlaid_carnelian_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_carnelian_copper_earring",
+    "name": "Inlaid Carnelian Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_carnelian",
+     "name": "Chipped Carnelian",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_cats_eye_agate_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_cats_eye_agate_copper_earring",
+    "name": "Inlaid Cat's Eye Agate Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_cats_eye_agate",
+     "name": "Chipped Cat's Eye Agate",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_diamond_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_diamond_copper_earring",
+    "name": "Inlaid Diamond Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_diamond",
+     "name": "Chipped Diamond",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_emerald_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_emerald_copper_earring",
+    "name": "Inlaid Emerald Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_emerald",
+     "name": "Chipped Emerald",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_hematite_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_hematite_copper_earring",
+    "name": "Inlaid Hematite Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_hematite",
+     "name": "Chipped Hematite",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_lapis_lazuli_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_lapis_lazuli_copper_earring",
+    "name": "Inlaid Lapis Lazuli Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_lapis_lazuli",
+     "name": "Chipped Lapis Lazuli",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_onyx_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_onyx_copper_earring",
+    "name": "Inlaid Onyx Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_onyx",
+     "name": "Chipped Onyx",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_opal_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_opal_copper_earring",
+    "name": "Inlaid Opal Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_opal",
+     "name": "Chipped Opal",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_peridot_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_peridot_copper_earring",
+    "name": "Inlaid Peridot Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_peridot",
+     "name": "Chipped Peridot",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_sapphire_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_sapphire_copper_earring",
+    "name": "Inlaid Sapphire Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_sapphire",
+     "name": "Chipped Sapphire",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_topaz_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_topaz_copper_earring",
+    "name": "Inlaid Topaz Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_topaz",
+     "name": "Chipped Topaz",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_amber_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_amber_copper_earring",
+    "name": "Inlaid Amber Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_amber",
+     "name": "Chipped Amber",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_black_pearl_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_black_pearl_copper_earring",
+    "name": "Inlaid Black Pearl Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_black_pearl",
+     "name": "Chipped Black Pearl",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_blue_diamond_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_blue_diamond_copper_earring",
+    "name": "Inlaid Blue Diamond Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_blue_diamond",
+     "name": "Chipped Blue Diamond",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_fire_emerald_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_fire_emerald_copper_earring",
+    "name": "Inlaid Fire Emerald Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_fire_emerald",
+     "name": "Chipped Fire Emerald",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_fire_opal_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_fire_opal_copper_earring",
+    "name": "Inlaid Fire Opal Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_fire_opal",
+     "name": "Chipped Fire Opal",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_jacinth_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_jacinth_copper_earring",
+    "name": "Inlaid Jacinth Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_jacinth",
+     "name": "Chipped Jacinth",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_jade_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_jade_copper_earring",
+    "name": "Inlaid Jade Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_jade",
+     "name": "Chipped Jade",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_jasper_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_jasper_copper_earring",
+    "name": "Inlaid Jasper Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_jasper",
+     "name": "Chipped Jasper",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_malachite_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_malachite_copper_earring",
+    "name": "Inlaid Malachite Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_malachite",
+     "name": "Chipped Malachite",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_pearl_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_pearl_copper_earring",
+    "name": "Inlaid Pearl Copper Earring"
+   },
+   "ingredients": []
+  },
+  "jwl:inlaid_ruby_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_ruby_copper_earring",
+    "name": "Inlaid Ruby Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_ruby",
+     "name": "Chipped Ruby",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_star_rose_quartz_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_star_rose_quartz_copper_earring",
+    "name": "Inlaid Star Rose Quartz Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_star_rose_quartz",
+     "name": "Chipped Star Rose Quartz",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_star_ruby_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_star_ruby_copper_earring",
+    "name": "Inlaid Star Ruby Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_star_ruby",
+     "name": "Chipped Star Ruby",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_turquoise_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_turquoise_copper_earring",
+    "name": "Inlaid Turquoise Copper Earring"
+   },
+   "ingredients": [
+    {
+     "slug": "copper_wire",
+     "name": "Copper Wire",
+     "qty": null
+    },
+    {
+     "slug": "chipped_turquoise",
+     "name": "Chipped Turquoise",
+     "qty": null
+    },
+    {
+     "slug": "copper_mounting",
+     "name": "Copper Mounting",
+     "qty": null
+    }
+   ]
+  },
+  "jwl:inlaid_wolfs_eye_agate_copper_earring": {
+   "tradeskill": "jwl",
+   "tradeskill_name": "Jewelcrafting",
+   "skill_req": 6,
+   "result": {
+    "slug": "inlaid_wolfs_eye_agate_copper_earring",
+    "name": "Inlaid Wolf's Eye Agate Copper Earring"
+   },
+   "ingredients": []
+  },
+  "tai:cloth_satchel": {
+   "tradeskill": "tai",
+   "tradeskill_name": "Loom",
+   "skill_req": 6,
+   "result": {
+    "slug": "cloth_satchel",
+    "name": "Cloth Satchel"
+   },
+   "ingredients": [
+    {
+     "slug": "bolt_of_cloth",
+     "name": "Bolt of Cloth",
+     "qty": null
+    },
+    {
+     "slug": "rough_thread",
+     "name": "Rough Thread",
+     "qty": null
+    }
+   ]
+  },
+  "cok:pan_fried_whitefish": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 3,
+   "result": {
+    "slug": "pan_fried_whitefish",
+    "name": "Pan Fried Whitefish"
+   },
+   "ingredients": [
+    {
+     "slug": "raw_whitefish_filet",
+     "name": "Cooked Whitefish Fillet",
+     "qty": null
+    },
+    {
+     "slug": "butter",
+     "name": "Butter",
+     "qty": null
+    }
+   ]
+  },
+  "cok:roasted_rat_with_onion": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 3,
+   "result": {
+    "slug": "roasted_rat_with_onion",
+    "name": "Roasted Rat with Onion"
+   },
+   "ingredients": [
+    {
+     "slug": "rat_meat",
+     "name": "Raw Rat Meat",
+     "qty": null
+    },
+    {
+     "slug": "onion",
+     "name": "Onion",
+     "qty": null
+    },
+    {
+     "slug": "pepper",
+     "name": "Black Pepper",
+     "qty": null
+    }
+   ]
+  },
+  "cok:boiled_scarab_legs": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 4,
+   "result": {
+    "slug": "boiled_scarab_legs",
+    "name": "Boiled Scarab Legs"
+   },
+   "ingredients": [
+    {
+     "slug": "scarab_leg",
+     "name": "Scarab Leg",
+     "qty": null
+    }
+   ]
+  },
+  "cok:cabbage_stew": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 4,
+   "result": {
+    "slug": "cabbage_stew",
+    "name": "Cabbage Stew"
+   },
+   "ingredients": [
+    {
+     "slug": "cabbage",
+     "name": "Cabbage",
+     "qty": null
+    },
+    {
+     "slug": "onion",
+     "name": "Onion",
+     "qty": null
+    },
+    {
+     "slug": "stock",
+     "name": "Stock",
+     "qty": null
+    }
+   ]
+  },
+  "cok:peppered_wolf_meat": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 4,
+   "result": {
+    "slug": "peppered_wolf_meat",
+    "name": "Peppered Wolf Meat"
+   },
+   "ingredients": [
+    {
+     "slug": "wolf_meat",
+     "name": "Raw Wolf Meat",
+     "qty": null
+    },
+    {
+     "slug": "pepper",
+     "name": "Black Pepper",
+     "qty": null
+    }
+   ]
+  },
+  "cok:bat_jerky": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 5,
+   "result": {
+    "slug": "bat_jerky",
+    "name": "Bat Jerky"
+   },
+   "ingredients": [
+    {
+     "slug": "bat_meat",
+     "name": "Raw Bat Meat",
+     "qty": null
+    },
+    {
+     "slug": "pepper",
+     "name": "Black Pepper",
+     "qty": null
+    },
+    {
+     "slug": "crystalized_salt",
+     "name": "Crystallized Salt",
+     "qty": null
+    }
+   ]
+  },
+  "cok:crocodile_steak": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 5,
+   "result": {
+    "slug": "crocodile_steak",
+    "name": "Crocodile Steak"
+   },
+   "ingredients": [
+    {
+     "slug": "gator_meat",
+     "name": "Raw Crocodile Meat",
+     "qty": null
+    },
+    {
+     "slug": "butter",
+     "name": "Butter",
+     "qty": null
+    },
+    {
+     "slug": "basil",
+     "name": "Basil",
+     "qty": null
+    }
+   ]
+  },
+  "cok:cured_jackal_meat": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "cured_jackal_meat",
+    "name": "Cured Jackal Meat"
+   },
+   "ingredients": []
+  },
+  "cok:smoked_bear_flank": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "smoked_bear_flank",
+    "name": "Smoked Bear Flank"
+   },
+   "ingredients": [
+    {
+     "slug": "bear_meat",
+     "name": "Raw Bear Meat",
+     "qty": null
+    },
+    {
+     "slug": "thyme",
+     "name": "Thyme",
+     "qty": null
+    },
+    {
+     "slug": "pepper",
+     "name": "Black Pepper",
+     "qty": null
+    }
+   ]
+  },
+  "cok:stuffed_peppers": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "stuffed_peppers",
+    "name": "Stuffed Peppers"
+   },
+   "ingredients": [
+    {
+     "slug": "bell_pepper",
+     "name": "Bell Pepper",
+     "qty": null
+    },
+    {
+     "slug": "onion",
+     "name": "Onion",
+     "qty": null
+    },
+    {
+     "slug": "rice",
+     "name": "Rice",
+     "qty": null
+    }
+   ]
+  },
+  "cok:wolf_jerky": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "wolf_jerky",
+    "name": "Wolf Jerky"
+   },
+   "ingredients": [
+    {
+     "slug": "wolf_meat",
+     "name": "Raw Wolf Meat",
+     "qty": null
+    },
+    {
+     "slug": "pepper",
+     "name": "Black Pepper",
+     "qty": null
+    },
+    {
+     "slug": "crystalized_salt",
+     "name": "Crystallized Salt",
+     "qty": null
+    }
+   ]
+  },
+  "cok:spiced_snake_cutlet": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "spiced_snake_cutlet",
+    "name": "Spiced Snake Cutlet"
+   },
+   "ingredients": []
+  },
+  "cok:garlic_rat_haunch": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "garlic_rat_haunch",
+    "name": "Garlic Rat Haunch"
+   },
+   "ingredients": []
+  },
+  "cok:lemon_basa_fillet": {
+   "tradeskill": "cok",
+   "tradeskill_name": "Stove",
+   "skill_req": 6,
+   "result": {
+    "slug": "lemon_basa_fillet",
+    "name": "Lemon Basa Fillet"
+   },
+   "ingredients": []
+  }
+ },
+ "skills": {
+  "rawhide_canvas": 0,
+  "rawhide_strap": 0,
+  "rawhide_fore": 0,
+  "rawhide_neck": 0,
+  "rawhide_back": 0,
+  "rawhide_hand": 0,
+  "rawhide_belt": 0,
+  "rawhide_face": 0,
+  "rawhide_feet": 0,
+  "rawhide_saddlebag": 6,
+  "enchanted_rawhide_canvas": 0,
+  "rawhide_head": 0,
+  "rawhide_shld": 0,
+  "rawhide_saddle": 0,
+  "enchanted_rawhide_head": 0,
+  "hide_canvas": 0,
+  "hide_strap": 0,
+  "hide_fore": 0,
+  "hide_neck": 0,
+  "hide_back": 0,
+  "hide_hand": 0,
+  "hide_belt": 2,
+  "hide_face": 2,
+  "hide_feet": 4,
+  "enchanted_hide_canvas": 6,
+  "hide_head": 6,
+  "hide_shld": 6,
+  "hide_saddle": 6,
+  "enchanted_hide_head": 6,
+  "bolt_of_cloth": 0,
+  "cloth_padding": 0,
+  "bat_fur_braid": 1,
+  "fine_cloth_fore": 1,
+  "fine_cloth_neck": 1,
+  "fine_cloth_back": 3,
+  "fine_cloth_hand": 3,
+  "cloth_pouch": 4,
+  "fine_cloth_belt": 5,
+  "fine_cloth_face": 5,
+  "fine_cloth_feet": 6,
+  "enchanted_bolt_of_cloth": 6,
+  "fine_cloth_head": 6,
+  "fine_cloth_shld": 6,
+  "copper_mounting": 1,
+  "copper_setting": 1,
+  "copper_wire": 1,
+  "inlaid_black_sapphire_copper_ring": 3,
+  "inlaid_bloodstone_copper_ring": 3,
+  "inlaid_carnelian_copper_ring": 3,
+  "inlaid_cats_eye_agate_copper_ring": 3,
+  "inlaid_diamond_copper_ring": 3,
+  "inlaid_emerald_copper_ring": 3,
+  "inlaid_hematite_copper_ring": 3,
+  "inlaid_lapis_lazuli_copper_ring": 3,
+  "inlaid_onyx_copper_ring": 3,
+  "inlaid_opal_copper_ring": 3,
+  "inlaid_peridot_copper_ring": 3,
+  "inlaid_sapphire_copper_ring": 3,
+  "inlaid_topaz_copper_ring": 3,
+  "inlaid_amber_copper_ring": 5,
+  "inlaid_black_pearl_copper_ring": 5,
+  "inlaid_blue_diamond_copper_ring": 5,
+  "inlaid_fire_emerald_copper_ring": 5,
+  "inlaid_fire_opal_copper_ring": 5,
+  "inlaid_jacinth_copper_ring": 5,
+  "inlaid_jade_copper_ring": 5,
+  "inlaid_jasper_copper_ring": 5,
+  "inlaid_malachite_copper_ring": 5,
+  "inlaid_pearl_copper_ring": 5,
+  "inlaid_ruby_copper_ring": 5,
+  "inlaid_star_rose_quartz_copper_ring": 5,
+  "inlaid_star_ruby_copper_ring": 5,
+  "inlaid_turquoise_copper_ring": 5,
+  "inlaid_wolfs_eye_agate_copper_ring": 5,
+  "inlaid_black_sapphire_copper_earring": 6,
+  "inlaid_bloodstone_copper_earring": 6,
+  "inlaid_carnelian_copper_earring": 6,
+  "inlaid_cats_eye_agate_copper_earring": 6,
+  "inlaid_diamond_copper_earring": 6,
+  "inlaid_emerald_copper_earring": 6,
+  "inlaid_hematite_copper_earring": 6,
+  "inlaid_lapis_lazuli_copper_earring": 6,
+  "inlaid_onyx_copper_earring": 6,
+  "inlaid_opal_copper_earring": 6,
+  "inlaid_peridot_copper_earring": 6,
+  "inlaid_sapphire_copper_earring": 6,
+  "inlaid_topaz_copper_earring": 6,
+  "inlaid_amber_copper_earring": 6,
+  "inlaid_black_pearl_copper_earring": 6,
+  "inlaid_blue_diamond_copper_earring": 6,
+  "inlaid_fire_emerald_copper_earring": 6,
+  "inlaid_fire_opal_copper_earring": 6,
+  "inlaid_jacinth_copper_earring": 6,
+  "inlaid_jade_copper_earring": 6,
+  "inlaid_jasper_copper_earring": 6,
+  "inlaid_malachite_copper_earring": 6,
+  "inlaid_pearl_copper_earring": 6,
+  "inlaid_ruby_copper_earring": 6,
+  "inlaid_star_rose_quartz_copper_earring": 6,
+  "inlaid_star_ruby_copper_earring": 6,
+  "inlaid_turquoise_copper_earring": 6,
+  "inlaid_wolfs_eye_agate_copper_earring": 6,
+  "cloth_satchel": 6,
+  "pan_fried_whitefish": 3,
+  "roasted_rat_with_onion": 3,
+  "boiled_scarab_legs": 4,
+  "cabbage_stew": 4,
+  "peppered_wolf_meat": 4,
+  "bat_jerky": 5,
+  "crocodile_steak": 5,
+  "cured_jackal_meat": 6,
+  "smoked_bear_flank": 6,
+  "stuffed_peppers": 6,
+  "wolf_jerky": 6,
+  "spiced_snake_cutlet": 6,
+  "garlic_rat_haunch": 6,
+  "lemon_basa_fillet": 6
+ }
+}

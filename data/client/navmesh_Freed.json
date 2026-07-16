@@ -1,0 +1,19 @@
+{
+  "zone": "Freed",
+  "status": "no_navmesh_loaded",
+  "extracted": false,
+  "reason": "The Monsters & Memories client does not load or query an A* (AstarPathfindingProject) navmesh at runtime for this zone. Movement is server-authoritative; the client only interpolates entity positions from packets.",
+  "evidence": {
+    "astar_path_active": "0x0 (AstarPath.active getter RVA 0x19D440 returns null -- the game never assigns the singleton)",
+    "astar_path_instance": "resolvable via Client static-fields cache (CheckNavmeshValid path), but its AstarData.graphs contains no populated RecastGraph",
+    "client_CheckNavmeshValid": "returns 0 (false) consistently while in-world -- the game's own navmesh-validity check (RVA 0x5736C0)",
+    "pathfinding_hooks": "0 calls across 21 A* methods (GetNearest x5, GetTile/GetTileCoordinates/GetVertex x2, ReplaceTile x2, CreateNodes, recast GetNearest x5) hooked for 50s while in-world with active NPCs",
+    "heap_scan": "no il2cpp Int3[] vertex arrays in world-millimetre coordinate range found in committed heap"
+  },
+  "vertices": 0,
+  "triangles": 0,
+  "bbox_min": null,
+  "bbox_max": null,
+  "data": [],
+  "notes": "frida_navmesh.js + extract_navmesh.py will export OBJ/JSON automatically (Int3 mm /1000 = world units, per-tile world verts at NavmeshTile+0x20, triangles reconstructed from TriangleMeshNode v0/v1/v2 at node+0x30/+0x34/+0x38) the moment a navmesh is ever populated -- e.g. a future build, a client-side-pathed zone, or a server that ships the recast graph."
+}

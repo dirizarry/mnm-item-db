@@ -1,0 +1,158 @@
+{
+  "timestamp": "2026-06-21T18:06:29.611408",
+  "regions_scanned": 1971,
+  "total_bytes_scanned": 4560264064,
+  "chat_regions_found": 45,
+  "total_chat_hits": 125,
+  "top_regions": [
+    {
+      "base": 2645250277376,
+      "base_hex": "0x267e5340000",
+      "size": 9707520,
+      "hit_count": 36,
+      "sample_indicators": [
+        "has joined the"
+      ],
+      "sample_texts": [
+        "999           \ufffd\ua025\u0267       250                   \ufffd\ua025\u0267     \u0726 AerithWind leveled to 60",
+        "has left the guild. GrimReaver leveled to 45! ZephyrBlade has been kicked from t",
+        "st has been promoted to member. EmberWisp leveled to 50! DuskRanger has left the",
+        "omoted to officer. RuneCrafter has been kicked from the guild. StarViper leveled",
+        "promoted to member. MistWalker leveled to 40! FangSaber has been kicked from the"
+      ]
+    },
+    {
+      "base": 2654468505600,
+      "base_hex": "0x26a0aa70000",
+      "size": 16777216,
+      "hit_count": 18,
+      "sample_indicators": [
+        "has left the",
+        "has joined the"
+      ],
+      "sample_texts": [
+        "\u7900\ua14a\u0267                             \ufffd\ua025\u0267     \u0726 AerithWind leveled to 60! ShadowBane h",
+        "has left the guild. GrimReaver leveled to 45! ZephyrBlade has been kicked from t",
+        "st has been promoted to member. EmberWisp leveled to 50! DuskRanger has left the",
+        "omoted to officer. RuneCrafter has been kicked from the guild. StarViper leveled",
+        "promoted to member. MistWalker leveled to 40! FangSaber has been kicked from the"
+      ]
+    },
+    {
+      "base": 2665461121024,
+      "base_hex": "0x26c99dd0000",
+      "size": 7671808,
+      "hit_count": 5,
+      "sample_indicators": [
+        "auctions,"
+      ],
+      "sample_texts": [
+        "5 MultiScatteringLUT_32x32_B10G11R11_UFloatPack32_Tex2D \uc1b6\ub693\u328a\u53a3 \u1fc0ha\ufffd\ua025\u0267     8 <color",
+        "ScatteredRadianceTable2_128x32 \uce60meSe\ufffd\ua025\u0267       InScatteredRadianceTable1_128x32  ",
+        "ScatteredRadianceTable1_128x32  gSet\ufffd\ua025\u0267     ! Gazlo auctions, \"wtb wisdom gear\" ",
+        "\ufffd\ua025\u0267       Krosengob auctions, \"WTS: 5 stacks of <link=\"item|43e9d5b85dbdc81fa268",
+        "\ufe00\u46ff    \ufe00\uc6ff  \ufe00\u46ff \u3efa\u4294     \ufffd\ua025\u0267     . Your Armor Class is increased by 5 for 1 hour. nt "
+      ]
+    },
+    {
+      "base": 2665476042752,
+      "base_hex": "0x26c9ac0b000",
+      "size": 1855488,
+      "hit_count": 4,
+      "sample_indicators": [
+        "auctions,"
+      ],
+      "sample_texts": [
+        "\uc4b8\u28a2\u42b4     \u9c01\uc3c1D         .       \u8a90\ua2ae\u0267             a   b a g   v e n d o r             ",
+        "ardLeather01-SilverMetal01-HairLightBrown-RGBA(1.000, 1.000, 1.000, 1.000)-1    ",
+        "\ub113 \u9b8b\ua6d8\u3d3d\u8000\u26ba \u2580\ub6f0\u3e0c\u8000\ua69a \u2710\u0dbc\u3d83\ufffe\u30ff\u800d\ubce1\u8e38\u3e00\u0541\ubc21 \u335e\u9f9c\u3dae \u31c9\u800d\u3ce1\u8e38\u3e00\u054f\ubc21 \ub36e\u9f9c\u3dae \u31c1\u5c23\ub2d6\u7ee7\u3dd8\ua697\ubda3 \u8000\u912a\u3e02 \u273f \u1b10\u7e11\u3dc8 \u272c \u8000\ue291\u3dce \u272c \u8000     \u8000     ",
+        "EV_De\\  \ufffd\ua025\u0267       <color=#009C00>Pen auctions, \"WTB: Elder Wood 50s/stack, Ironb"
+      ]
+    },
+    {
+      "base": 2655643566080,
+      "base_hex": "0x26a50b10000",
+      "size": 16777216,
+      "hit_count": 3,
+      "sample_indicators": [
+        "You have entered"
+      ],
+      "sample_texts": [
+        "NH_GarrisonChain_Prefab.prefab        \ufffd\ua025\u0267       7b85fc657ed35554e80aa1c7d1b29163",
+        "6452188455b0fca4aba0de3934a75397      \ufffd\ua025\u0267       bc7d72fdff013944eb09aa8bca260804",
+        "aa\\Stand\u4d70\ua02c\u0267                     r te_ass\u4d70\ua02c\u0267                     097d96d4\ufffd\ua025\u0267     "
+      ]
+    },
+    {
+      "base": 2663749255168,
+      "base_hex": "0x26c33d40000",
+      "size": 16777216,
+      "hit_count": 3,
+      "sample_indicators": [
+        "auctions,"
+      ],
+      "sample_texts": [
+        "\ufffd\ua025\u0267       Krosengob auctions, \"WTS: 5 stacks of <link=\"item|43e9d5b85dbdc81fa268",
+        "\ufffd\ua025\u0267       Krosengob auctions, \"WTS: 5 stacks of <link=\"item|43e9d5b85dbdc81fa268",
+        "0 \u2e30   \ueb77\uc457 \uc040\u1dfc\u43f5\ua000\u432c \u40c0 \u4334                                      \u4d70\ua02c\u0267     \ufffd\ua025\u0267     : <color"
+      ]
+    },
+    {
+      "base": 2664033030144,
+      "base_hex": "0x26c44be1000",
+      "size": 14020608,
+      "hit_count": 3,
+      "sample_indicators": [
+        "auctions,"
+      ],
+      "sample_texts": [
+        "\u1fba\u4416\u6ed8\u421d\ua09c\uc4b8\u28a2\u42b4     \u6c01\u9cb4D   \u7073\u6565d\u0400\u6200\u6e65\u8202)  \u5d90+;\u6f59\u7275\u4d20\u766f\u6d65\u6e65\u2074\u7053\u6565\u2064\u7369\u6920\u636e\u6572\u7361\u6465\u6220\u2079\u3034\u2025\u6f74\u3620\u2530\u6620\u726f\u3120\u6820\u756f\u2e72\u01eb \ufffd\ua025\u0267     E <color=",
+        "\u6d00\u1e18\u0100\u7510\u441b\uc1db\u4218\u074a\uc4bc\ufffd\u3d9a\u59a0\u72cd\u441b\uc191\u4218\u086d\uc4bc\ufffd\u6957\u646c    \u7073\u6565d\u0400\u6200\u6e65\u9726)  \u5d90+;\u6f59\u7275\u4d20\u766f\u6d65\u6e65\u2074\u7053\u6565\u2064\u7369\u6920\u636e\u6572\u7361\u6465\u6220\u2079\u3034\u2025\u6f74\u3620\u2530\u6620\u726f\u3120\u6820\u756f\u2e72  \ufffd\ua025\u0267     D <",
+        "B\ub220\ua0c4U\ua000Y  \ufffd\ua025\u0267       Gazlo auctions, \"wts fire wood 10s per stack and <link=\"item|0"
+      ]
+    },
+    {
+      "base": 2665468846080,
+      "base_hex": "0x26c9a52e000",
+      "size": 2875392,
+      "hit_count": 3,
+      "sample_indicators": [
+        "tells you,",
+        "auctions,"
+      ],
+      "sample_texts": [
+        "Table0_128x32x1024         \ufffd\ua025\u0267     % InScatteredRadianceTable2_128x32x1024      ",
+        ".000, 1.000)-0;1--1-Skin00-SKN_HumanEspresso-EYE_BaseBlue-ORG_TeethClean- \u00ba A(\u746e.",
+        "\uc4b8\u048f\ubf36\ue68f\u3e30\u7f90\u3f2e\uffff\uffff\ua3b4\u4065    \u1b6c\ufffd\ua762\u4415\u1672\u421f\u20ad\uc4b9\uff26\u3f6c\ue729\ubd36\u3a5b\u3ec0\uffff\uffff\uccd8\u40fd    \u4c18 \u7f67\u4415\uca9b\u421c\u393d\uc4b9 \u3f80\u8c75\u2dcb\u031c\ub8ac\u0cf9 \u34b5\u4111\uc9cb\u3ded\u22b6\u3f24\u4294 \uac42\ub1ce\ue9c4\u1d5b\u6cc4]\ufffd\ua025\u0267     C <co"
+      ]
+    },
+    {
+      "base": 2665691938816,
+      "base_hex": "0x26ca79f0000",
+      "size": 3911680,
+      "hit_count": 3,
+      "sample_indicators": [
+        "auctions,"
+      ],
+      "sample_texts": [
+        "\u72c4\u0a5c\ua047\u3559\u19f6\u9f44\u1a03\u0442\uab6e\u72c4\u1e5c \u0210\u693d \u30c6 \ud404\u21a0\ua144\u220a\uad42\ubae1\u52c4\\\ua000\u1e59 \u0210\u6da9 \u30c6 \uc204\u20a2\u9344\u14bf\ufffd\uaf7c\u32c4Z\ua000\u2c59 \u0210\u7008 \u30c6 \ubf05\u1926\u9f44\u1a03\u6942\uac88\u19c4\u3e56\ua047\u3059\u1af4\u9f44\u1a03\ufffd\uac9d\u19c4V  \ufffd\ua025\u0267       <c",
+        "\uba00\u161f\ufffd\u1d6e\u9c42\ub8a0\ua2c4\ub428B    \u0100\ubabd\u44c4\u0d00\u0200\u2464\uff02\uffff\uffff\uffff\u00ff                                    . \ufffd\ua025\u0267     G <color=#",
+        "our.      \ufffd\ua025\u0267     8 Your maximum Health is increased by 10 to 20 for 1 hour.    "
+      ]
+    },
+    {
+      "base": 2658727170048,
+      "base_hex": "0x26b087d1000",
+      "size": 12513280,
+      "hit_count": 2,
+      "sample_indicators": [
+        "tells you,",
+        "auctions,"
+      ],
+      "sample_texts": [
+        "5 MultiScatteringLUT_32x32_B10G11R11_UFloatPack32_Tex2D         \ufffd\ua025\u0267     : <color",
+        "\ufffd\ua025\u0267     8 GroundIrradianceTable_256x1_B10G11R11_UFloatPack32_Tex2D      \ufffd\ua025\u0267     "
+      ]
+    }
+  ]
+}

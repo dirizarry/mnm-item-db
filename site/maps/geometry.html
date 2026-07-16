@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M&amp;M Zone Geometry — extracted from client</title>
+<link rel="stylesheet" href="maps.css">
+<style>
+  .zg-bar { display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; padding:.5rem .8rem;
+            background:#15151c; border-bottom:1px solid #2a2a36; }
+  .zg-bar select, .zg-bar button { background:#22222c; color:#e6e6ee; border:1px solid #34343f;
+            border-radius:6px; padding:.35rem .6rem; font-size:.85rem; cursor:pointer; }
+  .zg-bar button.active { background:#3a5a8a; border-color:#4a6aa0; }
+  .zg-bar .zg-stat { color:#8a8a9a; font-size:.8rem; margin-left:auto; }
+  #viewport { width:100%; height:100%; display:block; }
+  .zg-wrap { position:relative; width:100%; height:calc(100vh - 110px); }
+  .zg-loading { position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+            color:#9a9aac; font-size:1rem; pointer-events:none; }
+</style>
+</head>
+<body>
+<header class="mp-header">
+  <div class="mp-brand">
+    <a href="../index.html" class="mp-back">← Item DB</a>
+    <h1>Zone Geometry <span class="mp-proto-badge">from client</span></h1>
+    <div class="sub">True terrain + collider geometry extracted from the game's scene bundles</div>
+  </div>
+  <a href="index.html" class="mp-btn" style="text-decoration:none">Traced maps →</a>
+</header>
+
+<div class="zg-bar">
+  <label for="zone-select" style="color:#9a9aac;font-size:.85rem">Zone</label>
+  <select id="zone-select"></select>
+  <button id="btn-top" class="active">Top-down</button>
+  <button id="btn-persp">Perspective</button>
+  <button id="btn-wire">Wireframe</button>
+  <button id="btn-fit">Fit</button>
+  <span class="zg-stat" id="stat"></span>
+</div>
+
+<div class="zg-wrap">
+  <canvas id="viewport"></canvas>
+  <div class="zg-loading" id="loading">Select a zone…</div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="geometry.js"></script>
+</body>
+</html>

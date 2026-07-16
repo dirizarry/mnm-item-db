@@ -1,0 +1,198 @@
+Chat-Related Strings in GameAssembly.dll
+======================================================================
+
+ASCII STRINGS:
+----------------------------------------------------------------------
+0x04323DA0: CSharp_AkChannelEmitter_position_set
+
+0x04323DC8: CSharp_AkChannelEmitter_position_get
+
+0x04323DF0: CSharp_AkChannelEmitter_uInputChannels_set
+
+0x04323E20: CSharp_AkChannelEmitter_uInputChannels_get
+
+0x04323E50: CSharp_delete_AkChannelEmitter
+
+0x043243C0: CSharp_Ak3DAudioSinkCapabilities_channelConfig_set
+
+0x043243F8: CSharp_Ak3DAudioSinkCapabilities_channelConfig_get
+
+0x043245B8: CSharp_Ak3DAudioSinkCapabilities_bMultiChannelObjects_set
+
+0x043245F8: CSharp_Ak3DAudioSinkCapabilities_bMultiChannelObjects_get
+
+0x04324798: CSharp_AkOutputDeviceInfo_channelConfig_set
+  -> Referenced at 1 locations:
+     0x054C0DA4
+
+0x043247C8: CSharp_AkOutputDeviceInfo_channelConfig_get
+
+0x04324EC8: CSharp_AkOutputSettings_channelConfig_set
+
+0x04324EF8: CSharp_AkOutputSettings_channelConfig_get
+
+0x04325080: CSharp_AkAudioFormat_channelConfig_set
+
+0x043250A8: CSharp_AkAudioFormat_channelConfig_get
+
+0x04325210: CSharp_AkAudioFormat_GetNumChannels
+
+0x04325420: CSharp_Ak3dData_uEmitterChannelMask_set
+
+0x04325448: CSharp_Ak3dData_uEmitterChannelMask_get
+
+0x043258F0: CSharp_AK_INVALID_MIDI_CHANNEL_get
+
+0x04325D28: CSharp_AkMIDIChannelAftertouch_byValue_set
+
+0x04325D58: CSharp_AkMIDIChannelAftertouch_byValue_get
+
+0x04325D88: CSharp_new_AkMIDIChannelAftertouch
+
+0x04325DB0: CSharp_delete_AkMIDIChannelAftertouch
+
+0x0432B780: CSharp_AkMonitoringCallbackInfo_message_get
+
+0x0432BD88: CSharp_MonitorErrorInfo_m_message_set
+
+0x0432BDB0: CSharp_MonitorErrorInfo_m_message_get
+
+0x0432CD18: CSharp_ChannelMaskToNumChannels
+
+0x0432CD38: CSharp_ChannelMaskFromNumChannels
+
+0x0432CD60: CSharp_ChannelBitToIndex
+
+0x0432CD80: CSharp_HasSurroundChannels
+
+0x0432CDA0: CSharp_HasStrictlyOnePairOfSurroundChannels
+
+0x0432CDD0: CSharp_HasSideAndRearChannels
+
+0x0432CDF0: CSharp_HasHeightChannels
+
+0x0432CE10: CSharp_BackToSideChannels
+
+0x0432CE30: CSharp_AkChannelConfig_uNumChannels_set
+
+0x0432CE58: CSharp_AkChannelConfig_uNumChannels_get
+
+0x0432CE80: CSharp_AkChannelConfig_eConfigType_set
+
+0x0432CEA8: CSharp_AkChannelConfig_eConfigType_get
+
+0x0432CED0: CSharp_AkChannelConfig_uChannelMask_set
+
+0x0432CEF8: CSharp_AkChannelConfig_uChannelMask_get
+
+0x0432CF20: CSharp_AkChannelConfig_uFullCfg_set
+
+0x0432CF48: CSharp_AkChannelConfig_uFullCfg_get
+
+0x0432CF70: CSharp_AkChannelConfig_Standard
+
+0x0432CF90: CSharp_AkChannelConfig_Anonymous
+
+0x0432CFB8: CSharp_AkChannelConfig_Ambisonic
+
+0x0432CFE0: CSharp_AkChannelConfig_Object
+
+0x0432D000: CSharp_new_AkChannelConfig__SWIG_0
+  -> Referenced at 1 locations:
+     0x049BA6C7
+
+0x0432D028: CSharp_new_AkChannelConfig__SWIG_1
+
+0x0432D050: CSharp_new_AkChannelConfig__SWIG_2
+
+0x0432D078: CSharp_AkChannelConfig_Clear
+
+0x0432D098: CSharp_AkChannelConfig_SetStandard
+
+0x0432D0C0: CSharp_AkChannelConfig_SetStandardOrAnonymous
+
+0x0432D0F0: CSharp_AkChannelConfig_SetAnonymous
+
+0x0432D118: CSharp_AkChannelConfig_SetAmbisonic
+
+0x0432D140: CSharp_AkChannelConfig_SetObject
+
+0x0432D168: CSharp_AkChannelConfig_SetSameAsMainMix
+
+0x0432D190: CSharp_AkChannelConfig_SetSameAsPassthrough
+
+0x0432D1C0: CSharp_AkChannelConfig_IsValid
+
+0x0432D1E0: CSharp_AkChannelConfig_Serialize
+
+0x0432D208: CSharp_AkChannelConfig_Deserialize
+
+0x0432D230: CSharp_AkChannelConfig_RemoveLFE
+
+0x0432D258: CSharp_AkChannelConfig_RemoveCenter
+
+0x0432D280: CSharp_delete_AkChannelConfig
+
+0x044707F0: FormatMessageW
+
+0x0447DD40: UnityEngine.AudioClip::get_channels_Injected(System.IntPtr)
+
+0x04498180: UnityEngine.Mesh::PrintErrorCantAccessChannel_Injected(System.IntPtr,UnityEngine.Rendering.VertexAttribute)
+
+0x04498420: UnityEngine.Mesh::SetArrayForChannelImpl_Injected(System.IntPtr,UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array,System.Int32,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+
+0x04498520: UnityEngine.Mesh::SetNativeArrayForChannelImpl_Injected(System.IntPtr,UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.IntPtr,System.Int32,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+
+0x04498630: UnityEngine.Mesh::GetAllocArrayFromChannelImpl_Injected(System.IntPtr,UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32)
+
+0x044986E0: UnityEngine.Mesh::GetArrayFromChannelImpl_Injected(System.IntPtr,UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array)
+
+0x044A0F50: UnityEngine.PlayerConnectionInternal::SendMessage_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
+
+0x044A0FF0: UnityEngine.PlayerConnectionInternal::TrySendMessage_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
+
+0x044A2160: UnityEngine.Component::BroadcastMessage_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Object,UnityEngine.SendMessageOptions)
+
+0x044A2F40: UnityEngine.GameObject::SendMessageUpwards_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Object,UnityEngine.SendMessageOptions)
+
+0x044A2FE0: UnityEngine.GameObject::SendMessage_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Object,UnityEngine.SendMessageOptions)
+
+0x044A3080: UnityEngine.GameObject::BroadcastMessage_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Object,UnityEngine.SendMessageOptions)
+
+0x044BCAF0: UnityEngine.ParticleSystem::EmitOld_Internal_Injected(System.IntPtr,UnityEngine.ParticleSystem/Particle&)
+
+0x044CF8A0: UnityEngine.Canvas::get_additionalShaderChannels_Injected(System.IntPtr)
+
+0x044CF8F0: UnityEngine.Canvas::set_additionalShaderChannels_Injected(System.IntPtr,UnityEngine.AdditionalCanvasShaderChannels)
+
+0x051AF958: MonoMethodMessage
+
+0x0520E600: bad message
+
+0x0520E810: message size
+  -> Referenced at 5 locations:
+     0x042D3DB2
+     0x042D3DC3
+     0x042D433A
+     0x042D434B
+     0x042E8AF6
+
+0x0520E8A0: no message available
+
+0x0520E8B8: no message
+
+0x054C043D: OGXKSrfSOoC
+
+0x054C0959: gSSsayyKAJp
+
+0x054C0B2D: saYLSfygNTk
+
+0x054C1BB4: FormatMessageW
+
+0x054C1F72: MessageBoxA
+
+
+======================================================================
+
+UTF-16 STRINGS:
+----------------------------------------------------------------------

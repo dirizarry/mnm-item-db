@@ -1,0 +1,886 @@
+{
+  "captured_at": "2026-06-21T18:15:40.617822",
+  "message_count": 110,
+  "messages": [
+    {
+      "channel": "guild",
+      "text": "AerithWind leveled to 60!",
+      "raw": "AerithWind leveled to 60!",
+      "address": "0x267e53d702a",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600227"
+    },
+    {
+      "channel": "guild",
+      "text": "GrimReaver leveled to 45!",
+      "raw": "GrimReaver leveled to 45!",
+      "address": "0x267e53d7154",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600276"
+    },
+    {
+      "channel": "guild",
+      "text": "EmberWisp leveled to 50!",
+      "raw": "EmberWisp leveled to 50!",
+      "address": "0x267e53d7288",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600294"
+    },
+    {
+      "channel": "guild",
+      "text": "VexIron leveled to 30!",
+      "raw": "VexIron leveled to 30!",
+      "address": "0x267e53d7352",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600307"
+    },
+    {
+      "channel": "guild",
+      "text": "StarViper leveled to 55!",
+      "raw": "StarViper leveled to 55!",
+      "address": "0x267e53d742e",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600320"
+    },
+    {
+      "channel": "guild",
+      "text": "MistWalker leveled to 40!",
+      "raw": "MistWalker leveled to 40!",
+      "address": "0x267e53d7548",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600333"
+    },
+    {
+      "channel": "guild",
+      "text": "NightShade leveled to 60!",
+      "raw": "NightShade leveled to 60!",
+      "address": "0x267e53d762e",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600345"
+    },
+    {
+      "channel": "guild",
+      "text": "BloodRaven leveled to 35!",
+      "raw": "BloodRaven leveled to 35!",
+      "address": "0x267e53d76f0",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600357"
+    },
+    {
+      "channel": "guild",
+      "text": "MoonDrift leveled to 50!",
+      "raw": "MoonDrift leveled to 50!",
+      "address": "0x267e53d7828",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600369"
+    },
+    {
+      "channel": "guild",
+      "text": "DuskWarden leveled to 45!",
+      "raw": "DuskWarden leveled to 45!",
+      "address": "0x267e53d78fa",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600384"
+    },
+    {
+      "channel": "guild",
+      "text": "ShadowViper leveled to 55!",
+      "raw": "ShadowViper leveled to 55!",
+      "address": "0x267e53d7a3c",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600397"
+    },
+    {
+      "channel": "guild",
+      "text": "ArcaneRift leveled to 60!",
+      "raw": "ArcaneRift leveled to 60!",
+      "address": "0x267e53d7afe",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600409"
+    },
+    {
+      "channel": "guild",
+      "text": "FrostReaver leveled to 25!",
+      "raw": "FrostReaver leveled to 25!",
+      "address": "0x267e53d7be8",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600421"
+    },
+    {
+      "channel": "guild",
+      "text": "RuneViper leveled to 30!",
+      "raw": "RuneViper leveled to 30!",
+      "address": "0x267e53d7d0a",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600433"
+    },
+    {
+      "channel": "guild",
+      "text": "MistRanger leveled to 50!",
+      "raw": "MistRanger leveled to 50!",
+      "address": "0x267e53d7de6",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.600445"
+    },
+    {
+      "channel": "guild",
+      "text": "ShadowBane has joined the guild as a recruit.",
+      "raw": "ShadowBane has joined the guild as a recruit.",
+      "address": "0x267e53d705e",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616584"
+    },
+    {
+      "channel": "guild",
+      "text": "NovaSpark has joined the guild as a recruit.",
+      "raw": "NovaSpark has joined the guild as a recruit.",
+      "address": "0x267e53d71de",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616608"
+    },
+    {
+      "channel": "guild",
+      "text": "StormChaser has joined the guild as a recruit.",
+      "raw": "StormChaser has joined the guild as a recruit.",
+      "address": "0x267e53d72fc",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616627"
+    },
+    {
+      "channel": "guild",
+      "text": "ThornWeaver has joined the guild as a recruit.",
+      "raw": "ThornWeaver has joined the guild as a recruit.",
+      "address": "0x267e53d7464",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616644"
+    },
+    {
+      "channel": "guild",
+      "text": "DawnStrider has joined the guild as a recruit.",
+      "raw": "DawnStrider has joined the guild as a recruit.",
+      "address": "0x267e53d75d2",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616661"
+    },
+    {
+      "channel": "guild",
+      "text": "FrostWarden has joined the guild as a recruit.",
+      "raw": "FrostWarden has joined the guild as a recruit.",
+      "address": "0x267e53d7726",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616677"
+    },
+    {
+      "channel": "guild",
+      "text": "SoulBinder has joined the guild as a recruit.",
+      "raw": "SoulBinder has joined the guild as a recruit.",
+      "address": "0x267e53d785c",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616694"
+    },
+    {
+      "channel": "guild",
+      "text": "TideCaller has joined the guild as a recruit.",
+      "raw": "TideCaller has joined the guild as a recruit.",
+      "address": "0x267e53d79de",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616710"
+    },
+    {
+      "channel": "guild",
+      "text": "VoidStalker has joined the guild as a recruit.",
+      "raw": "VoidStalker has joined the guild as a recruit.",
+      "address": "0x267e53d7b34",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616726"
+    },
+    {
+      "channel": "guild",
+      "text": "SolarFlare has joined the guild as a recruit.",
+      "raw": "SolarFlare has joined the guild as a recruit.",
+      "address": "0x267e53d7cb0",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616742"
+    },
+    {
+      "channel": "guild",
+      "text": "BladeWarden has joined the guild as a recruit.",
+      "raw": "BladeWarden has joined the guild as a recruit.",
+      "address": "0x267e53d7e1c",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.616759"
+    },
+    {
+      "channel": "guild",
+      "text": "LunaStarlight has left the guild.",
+      "raw": "LunaStarlight has left the guild.",
+      "address": "0x267e53d7116",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632600"
+    },
+    {
+      "channel": "guild",
+      "text": "DuskRanger has left the guild.",
+      "raw": "DuskRanger has left the guild.",
+      "address": "0x267e53d72bc",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632621"
+    },
+    {
+      "channel": "guild",
+      "text": "BlazeFury has left the guild.",
+      "raw": "BlazeFury has left the guild.",
+      "address": "0x267e53d74be",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632635"
+    },
+    {
+      "channel": "guild",
+      "text": "SkyLancer has left the guild.",
+      "raw": "SkyLancer has left the guild.",
+      "address": "0x267e53d76b2",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632648"
+    },
+    {
+      "channel": "guild",
+      "text": "StarCrusader has left the guild.",
+      "raw": "StarCrusader has left the guild.",
+      "address": "0x267e53d78bc",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632663"
+    },
+    {
+      "channel": "guild",
+      "text": "StormWisp has left the guild.",
+      "raw": "StormWisp has left the guild.",
+      "address": "0x267e53d7ac0",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632676"
+    },
+    {
+      "channel": "guild",
+      "text": "NightStrider has left the guild.",
+      "raw": "NightStrider has left the guild.",
+      "address": "0x267e53d7c72",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.632689"
+    },
+    {
+      "channel": "guild",
+      "text": "KaelDraconis has been promoted to officer.",
+      "raw": "KaelDraconis has been promoted to officer.",
+      "address": "0x267e53d70d0",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648668"
+    },
+    {
+      "channel": "guild",
+      "text": "TalonFrost has been promoted to member.",
+      "raw": "TalonFrost has been promoted to member.",
+      "address": "0x267e53d724c",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648802"
+    },
+    {
+      "channel": "guild",
+      "text": "SylphArrow has been promoted to officer.",
+      "raw": "SylphArrow has been promoted to officer.",
+      "address": "0x267e53d7398",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648884"
+    },
+    {
+      "channel": "guild",
+      "text": "IronClaw has been promoted to member.",
+      "raw": "IronClaw has been promoted to member.",
+      "address": "0x267e53d750a",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648908"
+    },
+    {
+      "channel": "guild",
+      "text": "VortexTide has been promoted to officer.",
+      "raw": "VortexTide has been promoted to officer.",
+      "address": "0x267e53d7674",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648925"
+    },
+    {
+      "channel": "guild",
+      "text": "CinderWolf has been promoted to member.",
+      "raw": "CinderWolf has been promoted to member.",
+      "address": "0x267e53d7794",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648940"
+    },
+    {
+      "channel": "guild",
+      "text": "IronSpecter has been promoted to officer.",
+      "raw": "IronSpecter has been promoted to officer.",
+      "address": "0x267e53d7942",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.648957"
+    },
+    {
+      "channel": "guild",
+      "text": "LightWraith has been promoted to member.",
+      "raw": "LightWraith has been promoted to member.",
+      "address": "0x267e53d7a84",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.649073"
+    },
+    {
+      "channel": "guild",
+      "text": "DawnChaser has been promoted to officer.",
+      "raw": "DawnChaser has been promoted to officer.",
+      "address": "0x267e53d7c2e",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.649101"
+    },
+    {
+      "channel": "guild",
+      "text": "ThunderWisp has been promoted to member.",
+      "raw": "ThunderWisp has been promoted to member.",
+      "address": "0x267e53d7d52",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.649118"
+    },
+    {
+      "channel": "guild",
+      "text": "ZephyrBlade has been kicked from the guild.",
+      "raw": "ZephyrBlade has been kicked from the guild.",
+      "address": "0x267e53d719c",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665331"
+    },
+    {
+      "channel": "guild",
+      "text": "RuneCrafter has been kicked from the guild.",
+      "raw": "RuneCrafter has been kicked from the guild.",
+      "address": "0x267e53d73ec",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665374"
+    },
+    {
+      "channel": "guild",
+      "text": "FangSaber has been kicked from the guild.",
+      "raw": "FangSaber has been kicked from the guild.",
+      "address": "0x267e53d758c",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665392"
+    },
+    {
+      "channel": "guild",
+      "text": "GaleStriker has been kicked from the guild.",
+      "raw": "GaleStriker has been kicked from the guild.",
+      "address": "0x267e53d77e6",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665410"
+    },
+    {
+      "channel": "guild",
+      "text": "FlameSorcerer has been kicked from the guild.",
+      "raw": "FlameSorcerer has been kicked from the guild.",
+      "address": "0x267e53d799a",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665427"
+    },
+    {
+      "channel": "guild",
+      "text": "EmberTalon has been kicked from the guild.",
+      "raw": "EmberTalon has been kicked from the guild.",
+      "address": "0x267e53d7ba2",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665444"
+    },
+    {
+      "channel": "guild",
+      "text": "StarReaver has been kicked from the guild.",
+      "raw": "StarReaver has been kicked from the guild.",
+      "address": "0x267e53d7da2",
+      "region_base": "0x267e5340000",
+      "timestamp": "2026-06-21T18:12:23.665460"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTB [Wolf Heart]1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|700",
+      "raw": "Keg auctions, \"WTB <link=\"item|fb8a415e77949d27805986e9|4528097\"><color=green><b><u>[Wolf Heart]</u></b></color></link>1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|700",
+      "address": "0x26a0bab4c9c",
+      "region_base": "0x26a0bab0000",
+      "timestamp": "2026-06-21T18:12:44.056184"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTB [Wolf Heart]1g. WTB Ethereal Ectoplasm, Phantom Residue, <colo",
+      "raw": "Keg auctions, \"WTB <link=\"item|fb8a415e77949d27805986e9|4528097\"><color=green><b><u>[Wolf Heart]</u></b></color></link>1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|7008134\"><colo",
+      "address": "0x26a0bab4cb2",
+      "region_base": "0x26a0bab0000",
+      "timestamp": "2026-06-21T18:12:44.060423"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTB [Wolf Heart]1g. WTB Ethereal Ectoplasm, Phantom Residue, [Ancient Amber]<color=gre",
+      "raw": "Keg auctions, \"WTB <link=\"item|fb8a415e77949d27805986e9|4528097\"><color=green><b><u>[Wolf Heart]</u></b></color></link>1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|7008134\"><color=green><b><u>[Ancient Amber]</u></b></color></link><link=\"item|337181df8d5a7049511d0170|4659955\"><color=gre",
+      "address": "0x26a0bab4d8a",
+      "region_base": "0x26a0bab0000",
+      "timestamp": "2026-06-21T18:12:44.060618"
+    },
+    {
+      "channel": "auction",
+      "text": "Krosengob auctions, \"WTS: 5 stacks of [Wood], 5s each stack.\"",
+      "raw": "<color=#009C00>Krosengob auctions, \"WTS: 5 stacks of <link=\"item|43e9d5b85dbdc81fa268da3a|7003616\"><color=green><b><u>[Wood]</u></b></color></link>, 5s each stack.\"</color>",
+      "address": "0x26a22ed94c6",
+      "region_base": "0x26a22b40000",
+      "timestamp": "2026-06-21T18:12:51.643609"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTB [Wolf Heart]1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|700",
+      "raw": "<color=#009C00>Keg auctions, \"WTB <link=\"item|fb8a415e77949d27805986e9|4528097\"><color=green><b><u>[Wolf Heart]</u></b></color></link>1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|700",
+      "address": "0x26a517f857a",
+      "region_base": "0x26a5122e000",
+      "timestamp": "2026-06-21T18:13:05.182104"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTB [Wolf Heart]1g. WTB Ethereal Ectoplasm, Phantom Residue, <colo",
+      "raw": "<color=#009C00>Keg auctions, \"WTB <link=\"item|fb8a415e77949d27805986e9|4528097\"><color=green><b><u>[Wolf Heart]</u></b></color></link>1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|7008134\"><colo",
+      "address": "0x26a517f8590",
+      "region_base": "0x26a5122e000",
+      "timestamp": "2026-06-21T18:13:05.217911"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTB [Wolf Heart]1g. WTB Ethereal Ectoplasm, Phantom Residue, [Ancient Amber]<color=gre",
+      "raw": "<color=#009C00>Keg auctions, \"WTB <link=\"item|fb8a415e77949d27805986e9|4528097\"><color=green><b><u>[Wolf Heart]</u></b></color></link>1g. WTB Ethereal Ectoplasm, Phantom Residue, <link=\"item|0259ca3562b4509997024c73|7008134\"><color=green><b><u>[Ancient Amber]</u></b></color></link><link=\"item|337181df8d5a7049511d0170|4659955\"><color=gre",
+      "address": "0x26a517f8668",
+      "region_base": "0x26a5122e000",
+      "timestamp": "2026-06-21T18:13:05.218035"
+    },
+    {
+      "channel": "auction",
+      "text": "Joanark auctions, \"wts one padded leather\"",
+      "raw": "Joanark auctions, \"wts one padded leather\"",
+      "address": "0x26a59bc1a34",
+      "region_base": "0x26a598b0000",
+      "timestamp": "2026-06-21T18:13:09.155222"
+    },
+    {
+      "channel": "auction",
+      "text": "Wrongdog auctions, \"anyone doing backpacks for 10s?\"",
+      "raw": "<color=#009C00>Wrongdog auctions, \"anyone doing backpacks for 10s?\"</color>",
+      "address": "0x26b08678284",
+      "region_base": "0x26b083c0000",
+      "timestamp": "2026-06-21T18:13:43.329913"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb widom gear\"",
+      "raw": "Gazlo auctions, \"wtb widom gear\"",
+      "address": "0x26b089f0620",
+      "region_base": "0x26b087de000",
+      "timestamp": "2026-06-21T18:13:43.521767"
+    },
+    {
+      "channel": "auction",
+      "text": "Wrongdog auctions, \"anyone doing backpacks for 10s?\"",
+      "raw": "Wrongdog auctions, \"anyone doing backpacks for 10s?\"",
+      "address": "0x26b08e7a806",
+      "region_base": "0x26b087de000",
+      "timestamp": "2026-06-21T18:13:43.528475"
+    },
+    {
+      "channel": "auction",
+      "text": "Pen auctions, \"WTB: >> 2g/stack > 2g/stack <<\"",
+      "raw": "Pen auctions, \"WTB: >> 2g/stack << | Linen Scrap | Cotton Scrap | Padded Leather Scrap | Shadeshroom | Last Breath |  Witherweed |>> 2g/stack <<\"",
+      "address": "0x26b74ebb8dc",
+      "region_base": "0x26b74b60000",
+      "timestamp": "2026-06-21T18:14:15.413053"
+    },
+    {
+      "channel": "auction",
+      "text": "Soleus auctions, \"WTS [Cinder Blood] for 1 gold pst\"",
+      "raw": "<color=#009C00>Soleus auctions, \"WTS <link=\"item|f6d6456c6af1fabdb405a8f5|4511826\"><color=green><b><u>[Cinder Blood]</u></b></color></link> for 1 gold pst\"</color>",
+      "address": "0x26b7531cd30",
+      "region_base": "0x26b74f52000",
+      "timestamp": "2026-06-21T18:14:15.559087"
+    },
+    {
+      "channel": "auction",
+      "text": "Pisces auctions, \"wtb chipped jasper\"",
+      "raw": "Pisces auctions, \"wtb chipped jasper\"",
+      "address": "0x26b75684792",
+      "region_base": "0x26b7554d000",
+      "timestamp": "2026-06-21T18:14:15.683907"
+    },
+    {
+      "channel": "auction",
+      "text": "Joanark auctions, \"wts one padded leather\"",
+      "raw": "<color=#009C00>Joanark auctions, \"wts one padded leather\"</color>",
+      "address": "0x26b759b4ae2",
+      "region_base": "0x26b758ca000",
+      "timestamp": "2026-06-21T18:14:15.779811"
+    },
+    {
+      "channel": "auction",
+      "text": "Krosengob auctions, \"WTS: 5 stacks of [Wood], 5s each stack.\"",
+      "raw": "Krosengob auctions, \"WTS: 5 stacks of <link=\"item|43e9d5b85dbdc81fa268da3a|7003616\"><color=green><b><u>[Wood]</u></b></color></link>, 5s each stack.\"",
+      "address": "0x26c3437abf8",
+      "region_base": "0x26c34317000",
+      "timestamp": "2026-06-21T18:15:07.038273"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb wisdome gear!\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wtb wisdome gear!\"</color>",
+      "address": "0x26c3459627e",
+      "region_base": "0x26c3449f000",
+      "timestamp": "2026-06-21T18:15:07.186228"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wts fire wood 10s per stack\"",
+      "raw": "Gazlo auctions, \"wts fire wood 10s per stack\"",
+      "address": "0x26c34bf8aa0",
+      "region_base": "0x26c3449f000",
+      "timestamp": "2026-06-21T18:15:07.195234"
+    },
+    {
+      "channel": "auction",
+      "text": "Mugre says out of character, \"WTS*\"",
+      "raw": "<color=#009C00>Mugre says out of character, \"WTS*\"</color>",
+      "address": "0x26c3460e0fe",
+      "region_base": "0x26c3449f000",
+      "timestamp": "2026-06-21T18:15:07.200246"
+    },
+    {
+      "channel": "auction",
+      "text": "Plagueious auctions, \"wtb caster gear\"",
+      "raw": "<color=#009C00>Plagueious auctions, \"wtb caster gear\"</color>",
+      "address": "0x26c3d18e188",
+      "region_base": "0x26c3cd40000",
+      "timestamp": "2026-06-21T18:15:10.020631"
+    },
+    {
+      "channel": "auction",
+      "text": "Pisces auctions, \"wtb chipped jasper\"",
+      "raw": "<color=#009C00>Pisces auctions, \"wtb chipped jasper\"</color>",
+      "address": "0x26c3d1ea540",
+      "region_base": "0x26c3cd40000",
+      "timestamp": "2026-06-21T18:15:10.021215"
+    },
+    {
+      "channel": "auction",
+      "text": "Joanark auctions, \"wts one stack copper ore\"",
+      "raw": "Joanark auctions, \"wts one stack copper ore\"",
+      "address": "0x26c3d488aa4",
+      "region_base": "0x26c3cd40000",
+      "timestamp": "2026-06-21T18:15:10.025262"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb [Inlaid Lapis Lazuli Gold Earring]\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wtb <link=\"item|cfabb333b7f2d1f8a6b222d7|6837592\"><color=green><b><u>[Inlaid Lapis Lazuli Gold Earring]</u></b></color></link>\"</color>",
+      "address": "0x26c449cd03e",
+      "region_base": "0x26c44940000",
+      "timestamp": "2026-06-21T18:15:13.708526"
+    },
+    {
+      "channel": "auction",
+      "text": "Pen auctions, \"WTB: >> 2g/stack > 2g/stack <<\"",
+      "raw": "<color=#009C00>Pen auctions, \"WTB: >> 2g/stack << | Linen Scrap | Cotton Scrap | Padded Leather Scrap | Shadeshroom | Last Breath |  Witherweed |>> 2g/stack <<\"</color>",
+      "address": "0x26c44bb5d2a",
+      "region_base": "0x26c44940000",
+      "timestamp": "2026-06-21T18:15:13.711553"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wts fire wood 10s each stack\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wts fire wood 10s each stack\"</color>",
+      "address": "0x26c44d1292e",
+      "region_base": "0x26c44be1000",
+      "timestamp": "2026-06-21T18:15:13.853605"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wts fire wood 10s per stack\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wts fire wood 10s per stack\"</color>",
+      "address": "0x26c451e35be",
+      "region_base": "0x26c44be1000",
+      "timestamp": "2026-06-21T18:15:13.860540"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wts fire wood 10s per stack and [Ancient Amber]\"",
+      "raw": "Gazlo auctions, \"wts fire wood 10s per stack and <link=\"item|0259ca3562b4509997024c73|6999827\"><color=green><b><u>[Ancient Amber]</u></b></color></link>\"",
+      "address": "0x26c452786b0",
+      "region_base": "0x26c44be1000",
+      "timestamp": "2026-06-21T18:15:13.861344"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb wisdom gear\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wtb wisdom gear\"</color>",
+      "address": "0x26c99e156fe",
+      "region_base": "0x26c99dd0000",
+      "timestamp": "2026-06-21T18:15:24.347507"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb wisdom gear\"",
+      "raw": "Gazlo auctions, \"wtb wisdom gear\"",
+      "address": "0x26c99e3daa0",
+      "region_base": "0x26c99dd0000",
+      "timestamp": "2026-06-21T18:15:24.347810"
+    },
+    {
+      "channel": "auction",
+      "text": "Krosengob auctions, \"t/rade\"",
+      "raw": "<color=#009C00>Krosengob auctions, \"t/rade\"</color>",
+      "address": "0x26c99fa1af6",
+      "region_base": "0x26c99dd0000",
+      "timestamp": "2026-06-21T18:15:24.350047"
+    },
+    {
+      "channel": "auction",
+      "text": "Krosengob auctions, \"t/rade\"",
+      "raw": "Krosengob auctions, \"t/rade\"",
+      "address": "0x26c9a19c088",
+      "region_base": "0x26c99dd0000",
+      "timestamp": "2026-06-21T18:15:24.353047"
+    },
+    {
+      "channel": "auction",
+      "text": "Plagueious auctions, \"wtb caster gear\"",
+      "raw": "Plagueious auctions, \"wtb caster gear\"",
+      "address": "0x26c9a5403aa",
+      "region_base": "0x26c9a52e000",
+      "timestamp": "2026-06-21T18:15:24.492366"
+    },
+    {
+      "channel": "auction",
+      "text": "Shimmie says out of character, \"WTB Shaman Gear PST\"",
+      "raw": "Shimmie says out of character, \"WTB Shaman Gear PST\"",
+      "address": "0x26c9a6a7b94",
+      "region_base": "0x26c9a52e000",
+      "timestamp": "2026-06-21T18:15:24.502441"
+    },
+    {
+      "channel": "auction",
+      "text": "Joanark auctions, \"wts one stack copper ore\"",
+      "raw": "<color=#009C00>Joanark auctions, \"wts one stack copper ore\"</color>",
+      "address": "0x26c9a787eb2",
+      "region_base": "0x26c9a6f8000",
+      "timestamp": "2026-06-21T18:15:24.533844"
+    },
+    {
+      "channel": "auction",
+      "text": "Shimmie says out of character, \"WTB Shaman Gear PST\"",
+      "raw": "<color=#009C00>Shimmie says out of character, \"WTB Shaman Gear PST\"</color>",
+      "address": "0x26c9a9701f2",
+      "region_base": "0x26c9a7fa000",
+      "timestamp": "2026-06-21T18:15:24.579920"
+    },
+    {
+      "channel": "auction",
+      "text": "Kobayashi auctions, \"[Spectral Essence] free if you need it\"",
+      "raw": "<color=#009C00>Kobayashi auctions, \"<link=\"item|317eef844a51417b815bc324|2207448\"><color=green><b><u>[Spectral Essence]</u></b></color></link> free if you need it\"</color>",
+      "address": "0x26c9aae5946",
+      "region_base": "0x26c9aa4f000",
+      "timestamp": "2026-06-21T18:15:24.626218"
+    },
+    {
+      "channel": "auction",
+      "text": "Strincko auctions, \"wts [Cloth Satchel] 5s each\"",
+      "raw": "<color=#009C00>Strincko auctions, \"wts <link=\"item|d2a5878e96196b2ff033ea78|7007043\"><color=green><b><u>[Cloth Satchel]</u></b></color></link> 5s each\"</color>",
+      "address": "0x26c9ab68724",
+      "region_base": "0x26c9ab52000",
+      "timestamp": "2026-06-21T18:15:24.649470"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb wisdome gear!\"",
+      "raw": "Gazlo auctions, \"wtb wisdome gear!\"",
+      "address": "0x26c9aceaf70",
+      "region_base": "0x26c9ac0b000",
+      "timestamp": "2026-06-21T18:15:24.683712"
+    },
+    {
+      "channel": "auction",
+      "text": "Grundy auctions, \"wtb [Imperfect Sapphire]\"",
+      "raw": "Grundy auctions, \"wtb <link=\"item|694bcb90ff9c7de8fb11649a|6915332\"><color=green><b><u>[Imperfect Sapphire]</u></b></color></link>\"",
+      "address": "0x26c9ad063b2",
+      "region_base": "0x26c9ac0b000",
+      "timestamp": "2026-06-21T18:15:24.683951"
+    },
+    {
+      "channel": "auction",
+      "text": "Pen auctions, \"WTB: Elder Wood 50s/stack, Ironbark Wood 35s/stack, Iron 25s/stack, Thorn Sturgeon 5s/each.\"",
+      "raw": "<color=#009C00>Pen auctions, \"WTB: Elder Wood 50s/stack, Ironbark Wood  35s/stack, Iron 25s/stack, Thorn Sturgeon 5s/each.\"</color>",
+      "address": "0x26c9ad8a9ba",
+      "region_base": "0x26c9ac0b000",
+      "timestamp": "2026-06-21T18:15:24.684679"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTS: steel 1hs. dag (9/22 35s), ssw (10/24 40s), lsw (15/36 60s), scy (11/26 60s), scim (14/34 60s), axe (17/40 60s), mace (16/38 60s), tri (12/30 80s), spear (13/32 80s), warham (12/28 80s",
+      "raw": "Keg auctions, \"WTS: steel 1hs. dag (9/22 35s), ssw (10/24 40s), lsw (15/36 60s), scy (11/26 60s), scim (14/34 60s), axe (17/40 60s), mace (16/38 60s), tri (12/30 80s), spear (13/32 80s), warham (12/28 80s",
+      "address": "0x26c9ddf339c",
+      "region_base": "0x26c9ddc3000",
+      "timestamp": "2026-06-21T18:15:26.651893"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb widom gear\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wtb widom gear\"</color>",
+      "address": "0x26c9debf5de",
+      "region_base": "0x26c9ddc3000",
+      "timestamp": "2026-06-21T18:15:26.653165"
+    },
+    {
+      "channel": "auction",
+      "text": "Keg auctions, \"WTS: steel 1hs. dag (9/22 35s), ssw (10/24 40s), lsw (15/36 60s), scy (11/26 60s), scim (14/34 60s), axe (17/40 60s), mace (16/38 60s), tri (12/30 80s), spear (13/32 80s), warham (12/28 80s)\"",
+      "raw": "Keg auctions, \"WTS: steel 1hs. dag (9/22 35s), ssw (10/24 40s), lsw (15/36 60s), scy (11/26 60s), scim (14/34 60s), axe (17/40 60s), mace (16/38 60s), tri (12/30 80s), spear (13/32 80s), warham (12/28 80s)\"",
+      "address": "0x26c9ddf33b2",
+      "region_base": "0x26c9ddc3000",
+      "timestamp": "2026-06-21T18:15:26.655980"
+    },
+    {
+      "channel": "auction",
+      "text": "Kobayashi auctions, \"[Spectral Essence] free if you need it\"",
+      "raw": "Kobayashi auctions, \"<link=\"item|317eef844a51417b815bc324|2207448\"><color=green><b><u>[Spectral Essence]</u></b></color></link> free if you need it\"",
+      "address": "0x26c9e355958",
+      "region_base": "0x26c9e2da000",
+      "timestamp": "2026-06-21T18:15:26.749606"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wts fire wood 10s per stack and [Ancient Amber]\"",
+      "raw": "<color=#009C00>Gazlo auctions, \"wts fire wood 10s per stack and <link=\"item|0259ca3562b4509997024c73|6999827\"><color=green><b><u>[Ancient Amber]</u></b></color></link>\"</color>",
+      "address": "0x26c9e35ec3e",
+      "region_base": "0x26c9e2da000",
+      "timestamp": "2026-06-21T18:15:26.749766"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wtb [Inlaid Lapis Lazuli Gold Earring]\"",
+      "raw": "Gazlo auctions, \"wtb <link=\"item|cfabb333b7f2d1f8a6b222d7|6837592\"><color=green><b><u>[Inlaid Lapis Lazuli Gold Earring]</u></b></color></link>\"",
+      "address": "0x26ca67457a0",
+      "region_base": "0x26ca66f7000",
+      "timestamp": "2026-06-21T18:15:30.429600"
+    },
+    {
+      "channel": "auction",
+      "text": "Grundy auctions, \"wtb imperfect sapphires , pst\"",
+      "raw": "Grundy auctions, \"wtb imperfect sapphires , pst\"",
+      "address": "0x26ca67ca2a2",
+      "region_base": "0x26ca66f7000",
+      "timestamp": "2026-06-21T18:15:30.430296"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions, \"wts fire wood 10s each stack\"",
+      "raw": "Gazlo auctions, \"wts fire wood 10s each stack\"",
+      "address": "0x26ca70708a0",
+      "region_base": "0x26ca7004000",
+      "timestamp": "2026-06-21T18:15:30.631255"
+    },
+    {
+      "channel": "auction",
+      "text": "Joanark auctions, \"price check on stack of copper ore\"",
+      "raw": "<color=#009C00>Joanark auctions, \"price check on stack of copper ore\"</color>",
+      "address": "0x26ca7983342",
+      "region_base": "0x26ca790e000",
+      "timestamp": "2026-06-21T18:15:30.812265"
+    },
+    {
+      "channel": "auction",
+      "text": "Grundy auctions, \"wtb [Imperfect Sapphire]\"",
+      "raw": "<color=#009C00>Grundy auctions, \"wtb <link=\"item|694bcb90ff9c7de8fb11649a|6915332\"><color=green><b><u>[Imperfect Sapphire]</u></b></color></link>\"</color>",
+      "address": "0x26ca7a96580",
+      "region_base": "0x26ca79f0000",
+      "timestamp": "2026-06-21T18:15:30.848114"
+    },
+    {
+      "channel": "auction",
+      "text": "Grundy auctions, \"wtb imperfect sapphires , pst\"",
+      "raw": "<color=#009C00>Grundy auctions, \"wtb imperfect sapphires , pst\"</color>",
+      "address": "0x26ca7b03460",
+      "region_base": "0x26ca79f0000",
+      "timestamp": "2026-06-21T18:15:30.848916"
+    },
+    {
+      "channel": "auction",
+      "text": "Joanark auctions, \"price check on stack of copper ore\"",
+      "raw": "Joanark auctions, \"price check on stack of copper ore\"",
+      "address": "0x26ca7bae534",
+      "region_base": "0x26ca79f0000",
+      "timestamp": "2026-06-21T18:15:30.849925"
+    },
+    {
+      "channel": "auction",
+      "text": "Strincko auctions, \"wts [Cloth Satchel] 5s each\"",
+      "raw": "Strincko auctions, \"wts <link=\"item|d2a5878e96196b2ff033ea78|7007043\"><color=green><b><u>[Cloth Satchel]</u></b></color></link> 5s each\"",
+      "address": "0x26ca88703b6",
+      "region_base": "0x26ca884e000",
+      "timestamp": "2026-06-21T18:15:31.190345"
+    },
+    {
+      "channel": "auction",
+      "text": "Kobayashi auctions, \"[Spectral Essence] free if you need it, vendor soon.\"",
+      "raw": "Kobayashi auctions, \"<link=\"item|317eef844a51417b815bc324|2207448\"><color=green><b><u>[Spectral Essence]</u></b></color></link> free if you need it, vendor soon.\"",
+      "address": "0x26ca899e5a8",
+      "region_base": "0x26ca88a1000",
+      "timestamp": "2026-06-21T18:15:31.223128"
+    },
+    {
+      "channel": "auction",
+      "text": "Gazlo auctions,",
+      "raw": "Gazlo auctions,",
+      "address": "0x26ca8ad2f2c",
+      "region_base": "0x26ca8acb000",
+      "timestamp": "2026-06-21T18:15:31.258991"
+    },
+    {
+      "channel": "auction",
+      "text": "Kobayashi auctions, \"[Spectral Essence] free if you need it, vendor soon.\"",
+      "raw": "<color=#009C00>Kobayashi auctions, \"<link=\"item|317eef844a51417b815bc324|2207448\"><color=green><b><u>[Spectral Essence]</u></b></color></link> free if you need it, vendor soon.\"</color>",
+      "address": "0x26ca8baa906",
+      "region_base": "0x26ca8b7b000",
+      "timestamp": "2026-06-21T18:15:31.277989"
+    },
+    {
+      "channel": "auction",
+      "text": "Pen auctions, \"WTB: Elder Wood 50s/stack, Ironbark Wood 35s/stack, Iron 25s/stack, Thorn Sturgeon 5s/each.\"",
+      "raw": "Pen auctions, \"WTB: Elder Wood 50s/stack, Ironbark Wood  35s/stack, Iron 25s/stack, Thorn Sturgeon 5s/each.\"",
+      "address": "0x26ca90e161c",
+      "region_base": "0x26ca9002000",
+      "timestamp": "2026-06-21T18:15:31.397282"
+    },
+    {
+      "channel": "auction",
+      "text": "Pen auctions, \"WTB: >> 1g/each >1g/each <<\"",
+      "raw": "<color=#009C00>Pen auctions, \"WTB: >> 1g/each << | Crystallized Salt | Duneleaf & Magebloom Stacks | Exquisite Pelts | >>1g/each <<\"</color>",
+      "address": "0x26cabf2bcba",
+      "region_base": "0x26cabf29000",
+      "timestamp": "2026-06-21T18:15:32.594924"
+    },
+    {
+      "channel": "auction",
+      "text": "Soleus auctions, \"WTS [Cinder Blood] for 1 gold pst\"",
+      "raw": "Soleus auctions, \"WTS <link=\"item|f6d6456c6af1fabdb405a8f5|4511826\"><color=green><b><u>[Cinder Blood]</u></b></color></link> for 1 gold pst\"",
+      "address": "0x26cabf2bde2",
+      "region_base": "0x26cabf29000",
+      "timestamp": "2026-06-21T18:15:32.595020"
+    },
+    {
+      "channel": "auction",
+      "text": "Pen auctions, \"WTB: >> 1g/each >1g/each <<\"",
+      "raw": "Pen auctions, \"WTB: >> 1g/each << | Crystallized Salt | Duneleaf & Magebloom Stacks | Exquisite Pelts | >>1g/each <<\"",
+      "address": "0x26caf5e545c",
+      "region_base": "0x26caf5e4000",
+      "timestamp": "2026-06-21T18:15:33.432419"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "session_id": "6A38684C",
+  "generated": "2026-06-21T22:40:12.660361+00:00",
+  "count": 5,
+  "messages": [
+    "[MNMREX_6A38684C_000]",
+    "[MNMREX_6A38684C_001]",
+    "[MNMREX_6A38684C_002]",
+    "[MNMREX_6A38684C_003]",
+    "[MNMREX_6A38684C_004]"
+  ],
+  "instructions": [
+    "In-game, send these messages via /say, /emote, or party chat:",
+    "Wait 1-2 seconds between each message for reliable detection.",
+    "After sending all messages, run: python -m client_re.controlled_discovery --scan"
+  ]
+}

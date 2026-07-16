@@ -1,0 +1,33 @@
+/* Market match review — layout mirrors wiki-review, lighter weight. */
+.mr-main { padding: 1rem 1.25rem; }
+.mr-api-status { font-size: .8rem; margin: .2rem 0 0; }
+.mr-api-off { color: #c98; }
+.mr-api-on { color: #6c6; }
+.hidden { display: none !important; }
+
+.mr-root { display: grid; grid-template-columns: 320px 1fr; gap: 1.25rem; align-items: start; }
+.mr-sidebar { position: sticky; top: .5rem; }
+.mr-filters { display: flex; justify-content: space-between; align-items: center; margin-bottom: .5rem; }
+.mr-list { list-style: none; margin: 0; padding: 0; max-height: 80vh; overflow-y: auto; border: 1px solid #2a2a38; border-radius: 8px; }
+.mr-list li { padding: .5rem .7rem; cursor: pointer; border-bottom: 1px solid #20202c; display: flex; justify-content: space-between; gap: .5rem; }
+.mr-list li:hover { background: #1c1c28; }
+.mr-list li.active { background: #243; }
+.mr-list li.resolved { opacity: .4; text-decoration: line-through; }
+.mr-list .mr-seen { color: #889; font-size: .75rem; flex: 0 0 auto; }
+
+.mr-detail { border: 1px solid #2a2a38; border-radius: 8px; padding: 1rem 1.25rem; }
+.mr-detail-head h2 { margin: 0; font-size: 1.4rem; }
+.mr-suggestions { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 1rem; }
+.mr-btn { background: #20202c; color: #ddd; border: 1px solid #3a3a4a; border-radius: 6px; padding: .4rem .7rem; cursor: pointer; font-size: .9rem; }
+.mr-btn:hover { background: #2c2c3c; }
+.mr-btn.primary { background: #2a5; color: #021; border-color: #2a5; }
+.mr-btn.mr-skip { background: #20202c; color: #c98; border-color: #553; }
+.mr-suggest { background: #1a2a3a; border-color: #356; color: #cde; }
+.mr-suggest:hover { background: #24405c; }
+
+.mr-manual { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.mr-manual input { flex: 1 1 240px; background: #15151f; border: 1px solid #3a3a4a; border-radius: 6px; color: #eee; padding: .4rem .6rem; }
+.mr-examples ul { margin: .3rem 0; padding-left: 1.1rem; }
+.mr-examples li { color: #99a; font-size: .85rem; margin: .15rem 0; }
+.mr-log { margin-top: .75rem; padding: .5rem .7rem; border-radius: 6px; background: #15151f; font-size: .85rem; white-space: pre-wrap; }
+.mr-log.ok { color: #7d7; } .mr-log.err { color: #e88; }

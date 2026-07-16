@@ -1,0 +1,2213 @@
+{
+  "zone": "Keeper's Bight",
+  "point_count": 1125,
+  "landmark_count": 220,
+  "bbox": {
+    "min_x": -984.203,
+    "min_z": -736.81,
+    "max_x": 908.657,
+    "max_z": 1709.04
+  },
+  "landmarks": [
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x14)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 14,
+      "x": -443.82,
+      "z": -639.46,
+      "y": 22.06
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": -686.63,
+      "z": 66.43,
+      "y": 30.68
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x9)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 9,
+      "x": -287.4,
+      "z": 231.35,
+      "y": 84.16
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": -646.07,
+      "z": -73.55,
+      "y": -4.81
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x8)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 8,
+      "x": -209.19,
+      "z": -226.33,
+      "y": 65.03
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x8)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 8,
+      "x": 314.82,
+      "z": -239.81,
+      "y": 89.58
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": -637.6,
+      "z": -78.72,
+      "y": -5.15
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": -690.26,
+      "z": 168.37,
+      "y": 18.27
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": -574.31,
+      "z": 48.09,
+      "y": 30.87
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x7)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 7,
+      "x": -20.07,
+      "z": -190.42,
+      "y": 66.57
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x7)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 7,
+      "x": 4.06,
+      "z": 190.9,
+      "y": 89.62
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x7)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 7,
+      "x": 144.39,
+      "z": -526.08,
+      "y": 81.28
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -618.81,
+      "z": 192.23,
+      "y": 15.38
+    },
+    {
+      "name": "a poacher bruiser",
+      "label": "a poacher bruiser (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -96.65,
+      "z": -630.62,
+      "y": 51.06
+    },
+    {
+      "name": "a poacher pathfinder",
+      "label": "a poacher pathfinder (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -13.39,
+      "z": -635.46,
+      "y": 62.69
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x6)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 6,
+      "x": 8.17,
+      "z": -270.16,
+      "y": 80.66
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x6)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 6,
+      "x": 82.14,
+      "z": -312.65,
+      "y": 82.32
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": -626.82,
+      "z": 171.51,
+      "y": 13.4
+    },
+    {
+      "name": "a Blacktide guard",
+      "label": "a Blacktide guard (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": -622.9,
+      "z": 309.09,
+      "y": 14.77
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 483.02,
+      "z": -484.71,
+      "y": 111.17
+    },
+    {
+      "name": "a waning spirit",
+      "label": "a waning spirit (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 331.3,
+      "z": -468.49,
+      "y": 102.59
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": -869.15,
+      "z": 55.76,
+      "y": 9.5
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": -465.52,
+      "z": -287.42,
+      "y": 32.22
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": -124.93,
+      "z": -274.87,
+      "y": 65.77
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": 8.88,
+      "z": -116.81,
+      "y": 53.6
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": 72.49,
+      "z": -504.08,
+      "y": 72.19
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x5)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 5,
+      "x": -363.28,
+      "z": -662.11,
+      "y": 22.33
+    },
+    {
+      "name": "a Blacktide guard",
+      "label": "a Blacktide guard (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -605.96,
+      "z": 231.8,
+      "y": 14.53
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 333.28,
+      "z": 2.07,
+      "y": 108.13
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 348.75,
+      "z": 134.25,
+      "y": 107.88
+    },
+    {
+      "name": "a poacher bruiser",
+      "label": "a poacher bruiser (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 0.13,
+      "z": -630.88,
+      "y": 62.71
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 764.96,
+      "z": -40.59,
+      "y": 116.05
+    },
+    {
+      "name": "a wood elf scout",
+      "label": "a wood elf scout (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 726.43,
+      "z": -189.94,
+      "y": 122.61
+    },
+    {
+      "name": "Fine Wood Pile",
+      "label": "Fine Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -91.91,
+      "z": -642.48,
+      "y": 52.68
+    },
+    {
+      "name": "Fine Wood Pile",
+      "label": "Fine Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 24.2,
+      "z": -599.69,
+      "y": 62.69
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -470.77,
+      "z": 218.56,
+      "y": 33.24
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -457.56,
+      "z": -3.73,
+      "y": 34.18
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -371.44,
+      "z": -56.77,
+      "y": 62.08
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -359.64,
+      "z": -185.72,
+      "y": 54.27
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -272.47,
+      "z": 193.46,
+      "y": 81.85
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -547.06,
+      "z": -527.18,
+      "y": 22.2
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -247.77,
+      "z": -564.93,
+      "y": 22.35
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 22.69,
+      "z": -461.44,
+      "y": 68.8
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": -325.2,
+      "z": -652.52,
+      "y": 22.01
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 392.41,
+      "z": -146.86,
+      "y": 111.66
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -664.96,
+      "z": 26.56,
+      "y": 32.95
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -690.88,
+      "z": 215.1,
+      "y": 10.15
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -576.03,
+      "z": 46.47,
+      "y": 30.04
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -686.99,
+      "z": 222.03,
+      "y": 9.77
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -813.03,
+      "z": 71.99,
+      "y": 11.68
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -618.08,
+      "z": 261.12,
+      "y": 13.39
+    },
+    {
+      "name": "a Sangrel striker",
+      "label": "a Sangrel striker (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -339.99,
+      "z": -656.73,
+      "y": 22.02
+    },
+    {
+      "name": "a bear cub",
+      "label": "a bear cub (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -83.9,
+      "z": -111.6,
+      "y": 36.94
+    },
+    {
+      "name": "a bight asp",
+      "label": "a bight asp (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 715.51,
+      "z": 14.76,
+      "y": 110.82
+    },
+    {
+      "name": "a cave bear",
+      "label": "a cave bear (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -159.01,
+      "z": -148.99,
+      "y": 48.16
+    },
+    {
+      "name": "a forest stalker",
+      "label": "a forest stalker (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -389.8,
+      "z": -135.12,
+      "y": 50.83
+    },
+    {
+      "name": "a marsh adder",
+      "label": "a marsh adder (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 851.65,
+      "z": 58.62,
+      "y": 112.97
+    },
+    {
+      "name": "a marsh adder",
+      "label": "a marsh adder (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 879.44,
+      "z": -12.88,
+      "y": 112.62
+    },
+    {
+      "name": "a poacher herbalist",
+      "label": "a poacher herbalist (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -7.2,
+      "z": -642.29,
+      "y": 62.7
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 238.53,
+      "z": -309.47,
+      "y": 86.09
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 182.02,
+      "z": -267.08,
+      "y": 85.91
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 516.27,
+      "z": -466.96,
+      "y": 110.27
+    },
+    {
+      "name": "a wood elf warden",
+      "label": "a wood elf warden (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 731.29,
+      "z": -182.55,
+      "y": 123.08
+    },
+    {
+      "name": "an elder black bear",
+      "label": "an elder black bear (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 113.81,
+      "z": -467.89,
+      "y": 80.7
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -630.28,
+      "z": -60.05,
+      "y": -5.21
+    },
+    {
+      "name": "Fine Wood Pile",
+      "label": "Fine Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -614.62,
+      "z": 222.32,
+      "y": 14.46
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 315.23,
+      "z": -157.34,
+      "y": 94.66
+    },
+    {
+      "name": "Whispering Sage",
+      "label": "Whispering Sage (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -610.77,
+      "z": 284.12,
+      "y": 14.47
+    },
+    {
+      "name": "Whisperpine Wood Pile",
+      "label": "Whisperpine Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 5.04,
+      "z": -586.73,
+      "y": 62.79
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -685.5,
+      "z": -127.1,
+      "y": 9.68
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -438.35,
+      "z": -149.44,
+      "y": 38.18
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -428.57,
+      "z": 304.3,
+      "y": 33.46
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -344.66,
+      "z": -322.61,
+      "y": 30.2
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": -115.56,
+      "z": -103.98,
+      "y": 53.68
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 99.6,
+      "z": 149.95,
+      "y": 89.6
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 169.77,
+      "z": -632.49,
+      "y": 95.98
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 408.63,
+      "z": -490.06,
+      "y": 102.67
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 635.11,
+      "z": -547.46,
+      "y": 113.5
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x3)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 3,
+      "x": 753.28,
+      "z": 108.11,
+      "y": 115.65
+    },
+    {
+      "name": "a Blacktide bowman",
+      "label": "a Blacktide bowman (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -615.54,
+      "z": 322.65,
+      "y": 15.55
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -754.01,
+      "z": 177.42,
+      "y": 15.29
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -654.54,
+      "z": 60.99,
+      "y": 34.44
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 481.54,
+      "z": 57.13,
+      "y": 109.22
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 566.32,
+      "z": 68.36,
+      "y": 107.35
+    },
+    {
+      "name": "a Sangrel shadowblade",
+      "label": "a Sangrel shadowblade (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -238.19,
+      "z": -593.46,
+      "y": 23.47
+    },
+    {
+      "name": "a Sangrel striker",
+      "label": "a Sangrel striker (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -437.48,
+      "z": -648.63,
+      "y": 22.09
+    },
+    {
+      "name": "a bight asp",
+      "label": "a bight asp (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 518.02,
+      "z": -425.07,
+      "y": 120.71
+    },
+    {
+      "name": "a black bear",
+      "label": "a black bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 459.05,
+      "z": -476.7,
+      "y": 113.61
+    },
+    {
+      "name": "a boulder viper",
+      "label": "a boulder viper (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -865.47,
+      "z": -312.12,
+      "y": 19.0
+    },
+    {
+      "name": "a boulder viper",
+      "label": "a boulder viper (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -695.7,
+      "z": -370.42,
+      "y": 9.68
+    },
+    {
+      "name": "a cave bear",
+      "label": "a cave bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -72.57,
+      "z": -139.28,
+      "y": 36.4
+    },
+    {
+      "name": "a cave bear",
+      "label": "a cave bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -69.37,
+      "z": -253.16,
+      "y": 30.67
+    },
+    {
+      "name": "a chasm drake",
+      "label": "a chasm drake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -743.27,
+      "z": -82.8,
+      "y": 9.53
+    },
+    {
+      "name": "a farmhand",
+      "label": "a farmhand (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 61.87,
+      "z": 186.56,
+      "y": 89.58
+    },
+    {
+      "name": "a farmhand",
+      "label": "a farmhand (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 140.33,
+      "z": 127.18,
+      "y": 89.58
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 169.48,
+      "z": -473.01,
+      "y": 84.74
+    },
+    {
+      "name": "a forest stalker",
+      "label": "a forest stalker (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -439.06,
+      "z": 242.46,
+      "y": 33.42
+    },
+    {
+      "name": "a forest stalker",
+      "label": "a forest stalker (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -265.94,
+      "z": -167.36,
+      "y": 61.78
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -298.8,
+      "z": 1380.3,
+      "y": 121.28
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 149.16,
+      "z": -690.27,
+      "y": 106.36
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 477.62,
+      "z": -568.61,
+      "y": 105.06
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 617.62,
+      "z": -409.26,
+      "y": 117.59
+    },
+    {
+      "name": "a waning spirit",
+      "label": "a waning spirit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 392.01,
+      "z": -404.25,
+      "y": 102.62
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 202.97,
+      "z": -625.56,
+      "y": 102.2
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 670.95,
+      "z": -105.3,
+      "y": 122.59
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 743.85,
+      "z": -38.97,
+      "y": 115.27
+    },
+    {
+      "name": "an aggressive black bear",
+      "label": "an aggressive black bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 503.5,
+      "z": -444.07,
+      "y": 105.84
+    },
+    {
+      "name": "Coal Vein",
+      "label": "Coal Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -562.5,
+      "z": 14.25,
+      "y": 29.37
+    },
+    {
+      "name": "Copper Vein",
+      "label": "Copper Vein (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -826.7,
+      "z": -459.05,
+      "y": 9.58
+    },
+    {
+      "name": "Ironroot",
+      "label": "Ironroot (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -832.1,
+      "z": -186.78,
+      "y": 44.59
+    },
+    {
+      "name": "Ironroot",
+      "label": "Ironroot (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -866.52,
+      "z": 144.46,
+      "y": 52.71
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -416.72,
+      "z": 165.61,
+      "y": 33.42
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -192.66,
+      "z": -275.11,
+      "y": 61.93
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -556.83,
+      "z": -509.45,
+      "y": 22.01
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -359.97,
+      "z": -681.14,
+      "y": 23.69
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 304.82,
+      "z": -371.65,
+      "y": 102.17
+    },
+    {
+      "name": "Sylvine",
+      "label": "Sylvine (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -142.03,
+      "z": 1571.45,
+      "y": 120.18
+    },
+    {
+      "name": "Whisperpine Wood Pile",
+      "label": "Whisperpine Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -918.18,
+      "z": 329.42,
+      "y": 12.2
+    },
+    {
+      "name": "Whisperpine Wood Pile",
+      "label": "Whisperpine Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -619.9,
+      "z": 230.25,
+      "y": 13.62
+    },
+    {
+      "name": "Whisperpine Wood Pile",
+      "label": "Whisperpine Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -90.64,
+      "z": -638.14,
+      "y": 51.69
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -911.97,
+      "z": -147.22,
+      "y": 10.0
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -901.05,
+      "z": 131.44,
+      "y": 15.76
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -763.02,
+      "z": -107.85,
+      "y": 9.43
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -580.45,
+      "z": -129.25,
+      "y": 26.33
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -413.27,
+      "z": 206.81,
+      "y": 33.42
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -234.2,
+      "z": -71.59,
+      "y": 61.57
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -259.2,
+      "z": 108.93,
+      "y": 83.07
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -229.11,
+      "z": -399.39,
+      "y": 49.73
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -92.14,
+      "z": -330.02,
+      "y": 77.76
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 97.85,
+      "z": -228.21,
+      "y": 72.9
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -663.59,
+      "z": -625.39,
+      "y": 21.66
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 255.54,
+      "z": -446.59,
+      "y": 84.62
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 376.58,
+      "z": -321.43,
+      "y": 93.17
+    },
+    {
+      "name": "a Blacktide brute",
+      "label": "a Blacktide brute (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -745.1,
+      "z": 245.16,
+      "y": 5.57
+    },
+    {
+      "name": "a Blacktide cleric",
+      "label": "a Blacktide cleric (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -640.29,
+      "z": 280.55,
+      "y": 10.6
+    },
+    {
+      "name": "a Blacktide guard",
+      "label": "a Blacktide guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -913.6,
+      "z": 326.84,
+      "y": 11.84
+    },
+    {
+      "name": "a Blacktide raider",
+      "label": "a Blacktide raider (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -635.3,
+      "z": -68.98,
+      "y": -5.15
+    },
+    {
+      "name": "a Blacktide tracker",
+      "label": "a Blacktide tracker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -609.27,
+      "z": 266.08,
+      "y": 13.79
+    },
+    {
+      "name": "a Bloodchain overseer",
+      "label": "a Bloodchain overseer (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -639.65,
+      "z": 72.67,
+      "y": 35.97
+    },
+    {
+      "name": "a Red Mantle escort",
+      "label": "a Red Mantle escort (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -446.44,
+      "z": -459.82,
+      "y": 52.27
+    },
+    {
+      "name": "a Red Mantle guard",
+      "label": "a Red Mantle guard (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 291.94,
+      "z": -81.83,
+      "y": 98.53
+    },
+    {
+      "name": "a Sangrel shadowblade",
+      "label": "a Sangrel shadowblade (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -432.31,
+      "z": -621.29,
+      "y": 22.05
+    },
+    {
+      "name": "a Sangrel striker",
+      "label": "a Sangrel striker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -229.23,
+      "z": -593.73,
+      "y": 23.51
+    },
+    {
+      "name": "a Timberwolf lumberjack",
+      "label": "a Timberwolf lumberjack (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -316.12,
+      "z": 230.86,
+      "y": 84.15
+    },
+    {
+      "name": "a Timberwolf lumberjack",
+      "label": "a Timberwolf lumberjack (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -178.16,
+      "z": -107.76,
+      "y": 61.1
+    },
+    {
+      "name": "a bight asp",
+      "label": "a bight asp (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 842.26,
+      "z": -107.72,
+      "y": 123.08
+    },
+    {
+      "name": "a black bear",
+      "label": "a black bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 551.07,
+      "z": -508.45,
+      "y": 110.56
+    },
+    {
+      "name": "a black bear",
+      "label": "a black bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 670.3,
+      "z": -101.34,
+      "y": 120.95
+    },
+    {
+      "name": "a black bear",
+      "label": "a black bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 768.3,
+      "z": -28.41,
+      "y": 113.64
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -183.53,
+      "z": 163.48,
+      "y": 84.59
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -85.96,
+      "z": -63.46,
+      "y": 49.89
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 149.56,
+      "z": -285.83,
+      "y": 85.36
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 71.91,
+      "z": -354.31,
+      "y": 86.55
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 156.79,
+      "z": -509.41,
+      "y": 85.16
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 220.33,
+      "z": -650.6,
+      "y": 101.97
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 242.92,
+      "z": -190.43,
+      "y": 86.59
+    },
+    {
+      "name": "a black serpent",
+      "label": "a black serpent (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 805.91,
+      "z": 155.41,
+      "y": 124.63
+    },
+    {
+      "name": "a boulder viper",
+      "label": "a boulder viper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -772.53,
+      "z": -79.05,
+      "y": 9.45
+    },
+    {
+      "name": "a boulder viper",
+      "label": "a boulder viper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -546.82,
+      "z": -571.72,
+      "y": 26.06
+    },
+    {
+      "name": "a canyon stalker",
+      "label": "a canyon stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -905.37,
+      "z": -296.82,
+      "y": 10.57
+    },
+    {
+      "name": "a canyon stalker",
+      "label": "a canyon stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -722.61,
+      "z": -88.2,
+      "y": 9.58
+    },
+    {
+      "name": "a canyon stalker",
+      "label": "a canyon stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -632.69,
+      "z": -123.87,
+      "y": 11.35
+    },
+    {
+      "name": "a canyon stalker",
+      "label": "a canyon stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -557.97,
+      "z": -554.15,
+      "y": 25.02
+    },
+    {
+      "name": "a chasm drake",
+      "label": "a chasm drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -534.27,
+      "z": -149.94,
+      "y": 33.53
+    },
+    {
+      "name": "a chasm drake",
+      "label": "a chasm drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -867.35,
+      "z": -315.08,
+      "y": 13.89
+    },
+    {
+      "name": "a den matriarch",
+      "label": "a den matriarch (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -84.21,
+      "z": -113.05,
+      "y": 36.94
+    },
+    {
+      "name": "a forest drake",
+      "label": "a forest drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -444.29,
+      "z": 152.32,
+      "y": 33.42
+    },
+    {
+      "name": "a forest drake",
+      "label": "a forest drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -426.13,
+      "z": -182.11,
+      "y": 38.39
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -180.42,
+      "z": -405.45,
+      "y": 57.0
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -163.82,
+      "z": -88.74,
+      "y": 57.61
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 12.16,
+      "z": -461.55,
+      "y": 68.14
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 517.21,
+      "z": -681.64,
+      "y": 103.05
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 157.08,
+      "z": -377.31,
+      "y": 86.58
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 331.78,
+      "z": -254.96,
+      "y": 94.09
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 617.84,
+      "z": 118.65,
+      "y": 107.08
+    },
+    {
+      "name": "a forest drakeling",
+      "label": "a forest drakeling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 748.33,
+      "z": 188.72,
+      "y": 116.46
+    },
+    {
+      "name": "a forest stalker",
+      "label": "a forest stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -500.52,
+      "z": -451.84,
+      "y": 21.51
+    },
+    {
+      "name": "a forest stalker",
+      "label": "a forest stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -367.92,
+      "z": 69.51,
+      "y": 33.75
+    },
+    {
+      "name": "a forest stalker",
+      "label": "a forest stalker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -391.0,
+      "z": 128.74,
+      "y": 33.42
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -459.3,
+      "z": 249.44,
+      "y": 33.42
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -356.87,
+      "z": -35.7,
+      "y": 61.25
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -346.64,
+      "z": 1468.07,
+      "y": 131.09
+    },
+    {
+      "name": "a poacher pathfinder",
+      "label": "a poacher pathfinder (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -107.33,
+      "z": -168.26,
+      "y": 41.94
+    },
+    {
+      "name": "a poacher pathfinder",
+      "label": "a poacher pathfinder (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -95.68,
+      "z": -633.96,
+      "y": 50.63
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -277.78,
+      "z": -399.31,
+      "y": 31.27
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -17.45,
+      "z": -212.69,
+      "y": 73.38
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -165.75,
+      "z": -78.68,
+      "y": 57.96
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -168.76,
+      "z": -496.8,
+      "y": 38.33
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 118.74,
+      "z": -317.35,
+      "y": 84.63
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 106.77,
+      "z": -482.63,
+      "y": 79.19
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 270.5,
+      "z": -187.71,
+      "y": 88.99
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 387.23,
+      "z": -654.71,
+      "y": 102.81
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 314.39,
+      "z": -230.9,
+      "y": 91.58
+    },
+    {
+      "name": "a shadow wolf",
+      "label": "a shadow wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 679.87,
+      "z": 137.58,
+      "y": 113.03
+    },
+    {
+      "name": "a shady farmer",
+      "label": "a shady farmer (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -336.92,
+      "z": 299.59,
+      "y": 84.17
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 451.73,
+      "z": -217.56,
+      "y": 113.01
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 495.82,
+      "z": -282.15,
+      "y": 113.54
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 664.16,
+      "z": -36.18,
+      "y": 113.32
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 684.16,
+      "z": -500.37,
+      "y": 115.73
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 842.71,
+      "z": -164.52,
+      "y": 123.08
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -310.17,
+      "z": 219.68,
+      "y": 82.68
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -207.72,
+      "z": -473.38,
+      "y": 34.37
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -250.09,
+      "z": -531.57,
+      "y": 22.59
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 18.01,
+      "z": -359.72,
+      "y": 88.54
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 32.01,
+      "z": -420.84,
+      "y": 79.19
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 106.87,
+      "z": -274.98,
+      "y": 82.51
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 322.88,
+      "z": -613.64,
+      "y": 102.43
+    },
+    {
+      "name": "a wasp drone",
+      "label": "a wasp drone (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 382.14,
+      "z": -205.3,
+      "y": 103.59
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 434.65,
+      "z": -473.23,
+      "y": 122.81
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 509.72,
+      "z": -549.89,
+      "y": 105.7
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 639.62,
+      "z": -0.45,
+      "y": 109.72
+    },
+    {
+      "name": "a wasp scout",
+      "label": "a wasp scout (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 773.15,
+      "z": -169.17,
+      "y": 123.08
+    },
+    {
+      "name": "a wasp worker",
+      "label": "a wasp worker (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 769.04,
+      "z": -60.95,
+      "y": 118.74
+    },
+    {
+      "name": "a wood elf preserver",
+      "label": "a wood elf preserver (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 706.74,
+      "z": -208.74,
+      "y": 125.42
+    },
+    {
+      "name": "an elder black bear",
+      "label": "an elder black bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -78.87,
+      "z": -400.26,
+      "y": 72.29
+    },
+    {
+      "name": "an elder black bear",
+      "label": "an elder black bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 134.36,
+      "z": -696.63,
+      "y": 101.08
+    },
+    {
+      "name": "an elder black bear",
+      "label": "an elder black bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 648.42,
+      "z": 105.16,
+      "y": 108.42
+    },
+    {
+      "name": "an emerald grass viper",
+      "label": "an emerald grass viper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -409.99,
+      "z": 1325.33,
+      "y": 133.97
+    },
+    {
+      "name": "an enslaved dwarf",
+      "label": "an enslaved dwarf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -596.58,
+      "z": 18.96,
+      "y": 32.83
+    },
+    {
+      "name": "an enslaved dwarf",
+      "label": "an enslaved dwarf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -687.87,
+      "z": 261.9,
+      "y": 5.8
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "script_json": {
+    "error": "script.json not found",
+    "candidates": [
+      "C:\\Users\\84dan\\Projects\\mnm-item-db\\client_re\\dumps\\il2cpp\\script.json",
+      "C:\\Users\\84dan\\Projects\\mnm-item-db\\client_re\\dumps\\Il2CppDumper\\script.json",
+      "C:\\Users\\84dan\\Projects\\mnm-item-db\\client_re\\dumps\\c01ns\\script.json"
+    ]
+  },
+  "dump_cs": {
+    "error": "dump.cs not found"
+  }
+}

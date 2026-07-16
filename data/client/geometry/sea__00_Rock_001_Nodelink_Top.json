@@ -1,0 +1,16 @@
+{
+  "zone": "sea__00_Rock_001_Nodelink_Top",
+  "vertices": 639843,
+  "triangles": 644132,
+  "offmap_tris_dropped": 39182,
+  "bbox": {
+    "min_x": -74800.00384560051,
+    "max_x": 127659.97682207501,
+    "min_y": -449061.05180775974,
+    "max_y": 248747.70646701424,
+    "min_z": -76570.03909215816,
+    "max_z": 59138.623257280706
+  },
+  "mesh_file": "sea__00_Rock_001_Nodelink_Top.mesh",
+  "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space"
+}

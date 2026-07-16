@@ -1,0 +1,16 @@
+{
+  "zone": "sea__04_Point Light Steady",
+  "vertices": 14210,
+  "triangles": 7126,
+  "offmap_tris_dropped": 810,
+  "bbox": {
+    "min_x": -609.2194804998692,
+    "max_x": 1972.3012563898951,
+    "min_y": -140.17754585762117,
+    "max_y": 1843.1961581048122,
+    "min_z": -1266.2352701679977,
+    "max_z": 438.6466176926011
+  },
+  "mesh_file": "sea__04_Point_Light_Steady.mesh",
+  "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space"
+}

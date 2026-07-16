@@ -1,0 +1,16 @@
+{
+  "zone": "sea__05_BoundryGeo",
+  "vertices": 1152,
+  "triangles": 576,
+  "offmap_tris_dropped": 48,
+  "bbox": {
+    "min_x": -2210.0320338579654,
+    "max_x": 2873.10262117604,
+    "min_y": -436.4266742690113,
+    "max_y": 1843.1963981721447,
+    "min_z": -3401.5407441778466,
+    "max_z": 1756.7023127761868
+  },
+  "mesh_file": "sea__05_BoundryGeo.mesh",
+  "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space"
+}

@@ -30,7 +30,27 @@ ITEMS_PATH = DATA / "items.json"
 MOBS_PATH = DATA / "monsters.json"
 LEDGER_DROPS_PATH = DATA / "ledger-drops.json"
 CROWD_DROPS_PATH = DATA / "crowd-drops.json"
+# Empirical drops mined from captured in-game chat loot lines (Frida hook).
+# Same schema as crowd-drops.json; merged through the via_crowd channel.
+# Optional: load_json() returns [] when the file is absent, so this is a no-op
+# for setups that have not run client_re/mine_chat_items.py.
+CHAT_DROPS_PATH = DATA / "client" / "chat-drops.json"
+# Vendor/merchant tables captured from the live client (client_re/vendor_capture.py).
+# Optional: load_json() returns [] when absent. Feeds the vendors / vendor_items
+# tables, which a later wiki-migration step reviews before pushing.
+VENDOR_TABLES_PATH = DATA / "client" / "vendor_tables.json"
+# Crafting recipes captured from the live client (client_re/craft_capture.py).
+# Optional; feeds recipes / recipe_ingredients tables for wiki-migration review.
+RECIPE_TABLES_PATH = DATA / "client" / "recipe_tables.json"
 GAME_DB = DATA / "game.db"
+
+# Coin ladder (EQ-style base-10). MnM phrases use platinum/gold/silver/copper;
+# we keep the raw components too, so price_copper can be recomputed if this is wrong.
+COIN_VALUE = {"platinum": 1000, "gold": 100, "silver": 10, "copper": 1}
+
+
+def price_to_copper(coins: dict) -> int:
+    return sum(COIN_VALUE.get(k, 0) * int(v) for k, v in (coins or {}).items())
 
 
 def norm_key(title: str) -> str:
@@ -228,7 +248,133 @@ def build_zones(mobs: list[dict], drops: list[dict]) -> list[dict]:
     return out
 
 
-def write_game_db(items: list[dict], mobs: list[dict], drops: list[dict]) -> None:
+def build_vendors(
+    vendor_tables: dict, item_canon: dict[str, str]
+) -> tuple[list[dict], list[dict], dict]:
+    """Flatten captured vendor_tables.json into vendor + vendor_item records,
+    resolving each item name to a catalog title. Returns (vendors, items, stats)."""
+    vendors: list[dict] = []
+    vendor_items: list[dict] = []
+    matched = unmatched = 0
+    unmatched_names: set[str] = set()
+
+    for key, v in (vendor_tables or {}).items():
+        items_map = v.get("items") or {}
+        vendors.append({
+            "vendor_key": str(key),
+            "name": v.get("name"),
+            "entity_id": v.get("entityId"),
+            "merchant_id": v.get("merchantId"),
+            "greeting": v.get("greeting"),
+            "item_count": len(items_map),
+        })
+        for slug, it in items_map.items():
+            disp = it.get("name")
+            title = resolve_item(disp, item_canon) if disp else None
+            if title:
+                matched += 1
+            else:
+                unmatched += 1
+                if disp:
+                    unmatched_names.add(disp)
+            coins = it.get("price") or {}
+            vendor_items.append({
+                "vendor_key": str(key),
+                "vendor_name": v.get("name"),
+                "item_slug": slug,
+                "item_name": disp,
+                "item_title": title,
+                "qty": it.get("qty"),
+                "side": it.get("side") or "sell",
+                "platinum": int(coins.get("platinum", 0)),
+                "gold": int(coins.get("gold", 0)),
+                "silver": int(coins.get("silver", 0)),
+                "copper": int(coins.get("copper", 0)),
+                "price_copper": price_to_copper(coins),
+                "price_raw": it.get("price_raw"),
+                "matched": 1 if title else 0,
+            })
+    stats = {
+        "vendors": len(vendors),
+        "items": len(vendor_items),
+        "matched": matched,
+        "unmatched": unmatched,
+        "unmatched_names": sorted(unmatched_names),
+    }
+    return vendors, vendor_items, stats
+
+
+# Tradeskill code -> proper name. The captured tradeskill_name is the bench/station
+# label (e.g. "Loom", "Stove") and is absent until that bench is opened post-fix;
+# this fallback fills gaps with the canonical skill name.
+TRADESKILL_FALLBACK = {
+    "ltr": "Leatherworking", "tai": "Tailoring", "jwl": "Jewelcrafting",
+    "cok": "Cooking", "smt": "Smithing", "alc": "Alchemy", "fle": "Fletching",
+    "bre": "Brewing", "tnk": "Tinkering", "pot": "Pottery", "car": "Carpentry",
+}
+
+
+def build_recipes(
+    recipe_tables: dict, item_canon: dict[str, str]
+) -> tuple[list[dict], list[dict], dict]:
+    """Flatten captured recipe_tables.json into recipe + recipe_ingredient records,
+    resolving result/ingredient names to catalog titles. Returns (recipes, ings, stats)."""
+    recipes: list[dict] = []
+    ingredients: list[dict] = []
+    stations = (recipe_tables or {}).get("stations") or {}
+    matched = unmatched = 0
+    unmatched_names: set[str] = set()
+
+    for key, r in ((recipe_tables or {}).get("recipes") or {}).items():
+        result = r.get("result") or {}
+        rname = result.get("name")
+        rtitle = resolve_item(rname, item_canon) if rname else None
+        recipes.append({
+            "recipe_key": str(key),
+            "tradeskill": r.get("tradeskill"),
+            "tradeskill_name": (r.get("tradeskill_name") or stations.get(r.get("tradeskill"))
+                                or TRADESKILL_FALLBACK.get(r.get("tradeskill"))),
+            "skill_req": r.get("skill_req"),
+            "result_slug": result.get("slug"),
+            "result_name": rname,
+            "result_title": rtitle,
+        })
+        for ing in r.get("ingredients") or []:
+            iname = ing.get("name")
+            ititle = resolve_item(iname, item_canon) if iname else None
+            if ititle:
+                matched += 1
+            else:
+                unmatched += 1
+                if iname:
+                    unmatched_names.add(iname)
+            ingredients.append({
+                "recipe_key": str(key),
+                "result_slug": result.get("slug"),
+                "ingredient_slug": ing.get("slug"),
+                "ingredient_name": iname,
+                "ingredient_title": ititle,
+                "qty": ing.get("qty"),
+            })
+    stats = {
+        "recipes": len(recipes),
+        "ingredients": len(ingredients),
+        "matched": matched,
+        "unmatched": unmatched,
+        "unmatched_names": sorted(unmatched_names),
+    }
+    return recipes, ingredients, stats
+
+
+def write_game_db(
+    items: list[dict],
+    mobs: list[dict],
+    drops: list[dict],
+    vendors: list[dict] | None = None,
+    vendor_items: list[dict] | None = None,
+    recipes: list[dict] | None = None,
+    recipe_ingredients: list[dict] | None = None,
+) -> None:
     if GAME_DB.exists():
         GAME_DB.unlink()
     conn = sqlite3.connect(GAME_DB)
@@ -344,6 +490,96 @@ def write_game_db(items: list[dict], mobs: list[dict], drops: list[dict]) -> Non
             "INSERT OR IGNORE INTO zones (name, mob_count, drop_count) VALUES (?,?,?)",
             (z["name"], z["mob_count"], z["drop_count"]),
         )
+
+    # Vendor tables (captured from the live client). Prices kept as both raw coin
+    # components and a normalized price_copper; item_title is the resolved catalog
+    # title (NULL when the vendor's display name has no catalog match yet).
+    conn.execute("""
+        CREATE TABLE vendors (
+            vendor_key TEXT PRIMARY KEY,
+            name TEXT,
+            entity_id INTEGER,
+            merchant_id INTEGER,
+            greeting TEXT,
+            item_count INTEGER
+        )
+    """)
+    conn.execute("""
+        CREATE TABLE vendor_items (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            vendor_key TEXT NOT NULL,
+            vendor_name TEXT,
+            item_slug TEXT NOT NULL,
+            item_name TEXT,
+            item_title TEXT,
+            qty INTEGER,
+            side TEXT,
+            platinum INTEGER,
+            gold INTEGER,
+            silver INTEGER,
+            copper INTEGER,
+            price_copper INTEGER,
+            price_raw TEXT,
+            matched INTEGER,
+            UNIQUE(vendor_key, item_slug, side)
+        )
+    """)
+    for v in (vendors or []):
+        conn.execute(
+            "INSERT OR IGNORE INTO vendors (vendor_key, name, entity_id, merchant_id, greeting, item_count) VALUES (?,?,?,?,?,?)",
+            (v["vendor_key"], v.get("name"), v.get("entity_id"), v.get("merchant_id"),
+             v.get("greeting"), v.get("item_count")),
+        )
+    for vi in (vendor_items or []):
+        conn.execute(
+            """INSERT OR IGNORE INTO vendor_items
+               (vendor_key, vendor_name, item_slug, item_name, item_title, qty, side,
+                platinum, gold, silver, copper, price_copper, price_raw, matched)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+            (vi["vendor_key"], vi.get("vendor_name"), vi["item_slug"], vi.get("item_name"),
+             vi.get("item_title"), vi.get("qty"), vi.get("side"), vi["platinum"], vi["gold"],
+             vi["silver"], vi["copper"], vi["price_copper"], vi.get("price_raw"), vi["matched"]),
+        )
+
+    # Crafting recipes (captured). result_title/ingredient_title resolve to catalog
+    # titles (NULL when no match yet -> wiki-migration candidates). qty may be NULL.
+    conn.execute("""
+        CREATE TABLE recipes (
+            recipe_key TEXT PRIMARY KEY,
+            tradeskill TEXT,
+            tradeskill_name TEXT,
+            skill_req INTEGER,
+            result_slug TEXT,
+            result_name TEXT,
+            result_title TEXT
+        )
+    """)
+    conn.execute("""
+        CREATE TABLE recipe_ingredients (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            recipe_key TEXT NOT NULL,
+            result_slug TEXT,
+            ingredient_slug TEXT,
+            ingredient_name TEXT,
+            ingredient_title TEXT,
+            qty INTEGER,
+            UNIQUE(recipe_key, ingredient_slug)
+        )
+    """)
+    for r in (recipes or []):
+        conn.execute(
+            "INSERT OR IGNORE INTO recipes (recipe_key, tradeskill, tradeskill_name, skill_req, result_slug, result_name, result_title) VALUES (?,?,?,?,?,?,?)",
+            (r["recipe_key"], r.get("tradeskill"), r.get("tradeskill_name"), r.get("skill_req"),
+             r.get("result_slug"), r.get("result_name"), r.get("result_title")),
+        )
+    for ri in (recipe_ingredients or []):
+        conn.execute(
+            """INSERT OR IGNORE INTO recipe_ingredients
+               (recipe_key, result_slug, ingredient_slug, ingredient_name, ingredient_title, qty)
+               VALUES (?,?,?,?,?,?)""",
+            (ri["recipe_key"], ri.get("result_slug"), ri.get("ingredient_slug"),
+             ri.get("ingredient_name"), ri.get("ingredient_title"), ri.get("qty")),
+        )
     conn.commit()
     conn.close()
 
@@ -362,9 +598,27 @@ def main() -> int:
 
     ledger_drops = load_json(LEDGER_DROPS_PATH)
     crowd_drops = load_json(CROWD_DROPS_PATH)
+    # Chat-mined drops share the crowd schema; fold them into the crowd channel.
+    chat_drops = load_json(CHAT_DROPS_PATH)
+    if chat_drops:
+        crowd_drops = (crowd_drops or []) + chat_drops
     drops = build_drops(items, mobs, ledger_drops, crowd_drops)
     zones = build_zones(mobs, drops)
-    write_game_db(items, mobs, drops)
+
+    # Vendor tables (captured) -> vendors / vendor_items, joined to catalog by name.
+    vendor_tables = {}
+    if VENDOR_TABLES_PATH.is_file():
+        vendor_tables = json.loads(VENDOR_TABLES_PATH.read_text(encoding="utf-8"))
+    item_canon, _ = canonical_titles(items, mobs)
+    vendors, vendor_items, vendor_stats = build_vendors(vendor_tables, item_canon)
+
+    # Crafting recipes (captured) -> recipes / recipe_ingredients, joined by name.
+    recipe_tables = {}
+    if RECIPE_TABLES_PATH.is_file():
+        recipe_tables = json.loads(RECIPE_TABLES_PATH.read_text(encoding="utf-8"))
+    recipes, recipe_ingredients, recipe_stats = build_recipes(recipe_tables, item_canon)
+
+    write_game_db(items, mobs, drops, vendors, vendor_items, recipes, recipe_ingredients)
 
     (DATA / "drops.json").write_text(
         json.dumps(drops, indent=2, ensure_ascii=False), encoding="utf-8"
@@ -405,6 +659,22 @@ def main() -> int:
     print(
         f"Zones indexed: {len(zones)} (canonical: {audit['canonical']}, with mobs: {audit['zones_with_mobs']})"
     )
+    if vendor_stats["vendors"]:
+        print(
+            f"Vendors: {vendor_stats['vendors']} vendors, {vendor_stats['items']} item listings "
+            f"({vendor_stats['matched']} matched to catalog, {vendor_stats['unmatched']} unmatched)"
+        )
+        if vendor_stats["unmatched_names"]:
+            sample = ", ".join(vendor_stats["unmatched_names"][:8])
+            print(f"  unmatched names (catalog gaps): {len(vendor_stats['unmatched_names'])} — e.g. {sample}")
+    if recipe_stats["recipes"]:
+        print(
+            f"Recipes: {recipe_stats['recipes']} recipes, {recipe_stats['ingredients']} ingredient links "
+            f"({recipe_stats['matched']} matched to catalog, {recipe_stats['unmatched']} unmatched)"
+        )
+        if recipe_stats["unmatched_names"]:
+            sample = ", ".join(recipe_stats["unmatched_names"][:8])
+            print(f"  unmatched ingredient names (catalog gaps): {len(recipe_stats['unmatched_names'])} — e.g. {sample}")
     print(f"  {GAME_DB.name}")
     print("  drops.json")
     print("  zones-audit.txt")

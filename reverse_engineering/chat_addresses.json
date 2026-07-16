@@ -1,0 +1,198 @@
+{
+  "gameassembly_base": "0x7ffd9dd10000",
+  "gameassembly_size": 101588992,
+  "messages": [
+    {
+      "text": "K J K ! !# \"# $!) !$*\"##+/+$5*0)*6++6^05__RRKR LD LMJKRLNRSTMZZTMCNSAFVRNRVUNWTSXWTZYVUVYZZXW\\a\\WYXOP_Z]Y\\^_6][]67Z1",
+      "channel": "unknown",
+      "runtime_address": "0x2828d384b80",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x2828d1c0000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "You have entered Night Harbor.",
+      "channel": "system",
+      "runtime_address": "0x282a4a58782",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x282a4160000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "You have entered",
+      "channel": "system",
+      "runtime_address": "0x282a50ff394",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x282a4160000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "You have entered Night Harbor.",
+      "channel": "system",
+      "runtime_address": "0x282eb671af4",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x282eb1a0000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Panic says, \"Hail, Karpal.\"",
+      "channel": "say",
+      "runtime_address": "0x282f6f595c0",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x282f6551000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Stayhigh auctions, \"WTB [Polished Iron Boots]\"",
+      "channel": "auction",
+      "runtime_address": "0x28356672c56",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28356540000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Perplexer says, \"just need speed\"",
+      "channel": "say",
+      "runtime_address": "0x2835664c268",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28356540000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Bogusburrito says, \"Can anyone summon me 20 wool banadages?\"",
+      "channel": "say",
+      "runtime_address": "0x283566c079c",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28356540000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Snuuz says, \"ty\"",
+      "channel": "say",
+      "runtime_address": "0x28356723a20",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28356540000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Daru says out of character, \"where is the guy that sells maggots?\"",
+      "channel": "ooc",
+      "runtime_address": "0x28356697c76",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28356540000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Josiah says, \"Hail, Fearow.\"",
+      "channel": "say",
+      "runtime_address": "0x283573478c2",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x283570a4000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Golum auctions, \"WTS [Bronze Plate Breastplate] 10 silver,",
+      "channel": "auction",
+      "runtime_address": "0x283587022de",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x283586f7000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Golum auctions, \"WTS [Bronze Plate Breastplate] 10 silver, [Scar",
+      "channel": "auction",
+      "runtime_address": "0x283587022f4",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x283586f7000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Josiah says, \"Hail, Fearow.\"",
+      "channel": "say",
+      "runtime_address": "0x283587d7430",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x2835874f000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Bogusburrito shouts, \"can anyone summon 20x Wool Banadages or better\"",
+      "channel": "shout",
+      "runtime_address": "0x28358cf27be",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28358cd4000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Maluk says out of character, \"yes and we're all being injected constantly\"",
+      "channel": "ooc",
+      "runtime_address": "0x28358f02bda",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28358efb000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Fruntog says, \"Hail, Harrowed.\"",
+      "channel": "say",
+      "runtime_address": "0x2835901be52",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x2835900a000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Entrari says out of character, \"WTB Sandworn bandit's Bracer\"",
+      "channel": "ooc",
+      "runtime_address": "0x283591f0072",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x283591df000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Entrari says, \"Hail, Goofyhobo.\"",
+      "channel": "say",
+      "runtime_address": "0x28382013162",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28381f90000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Perplexer says, \"just need speed\"",
+      "channel": "say",
+      "runtime_address": "0x2838230c1f6",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28382209000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Diety says, \"Someone please cure me of my slowness\"",
+      "channel": "say",
+      "runtime_address": "0x2838230cad0",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x28382209000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Golum auctions, \"WTS [Obadiah's Marchers] 20 silver\"",
+      "channel": "auction",
+      "runtime_address": "0x283826e33e0",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x2838267e000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Panic says out of character, \"what is [Phantom Residue] used for?\"",
+      "channel": "ooc",
+      "runtime_address": "0x283827c6bfa",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x283827c2000",
+      "in_gameassembly": false
+    },
+    {
+      "text": "Maluk says out of character, \"yes and we're all being injected constantly\"",
+      "channel": "ooc",
+      "runtime_address": "0x28382b6ff28",
+      "offset_from_base": "NOT IN GAMEASSEMBLY",
+      "region_base": "0x283827c2000",
+      "in_gameassembly": false
+    }
+  ]
+}

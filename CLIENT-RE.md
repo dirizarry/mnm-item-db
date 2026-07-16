@@ -1,18 +1,14 @@
 # Client RE status
 
-Last run: 2026-06-21T00:42:03.624595+00:00
+Last run: 2026-06-21T23:15:40.619357+00:00
 
 ## Outputs
 
-- **fingerprint**: `data\client\build-fingerprint.json`
-- **mnmlib_types**: `client_re\mnmlib\types.json`
-- **signatures**: `data\client\signatures-d57400cb5e626ad0.json`
+- **chat_capture**: `data\client\guild_auction.json`
 
 ## Summary
 
-- Fingerprint: 235 manifest entries, Unity 6000.0.59f2
-- mnmlib: 390 combat types, 18 priority hits
-- Signatures resolved: 4 patterns OK
+- Chat capture: 110 messages
 
 ## Next steps (manual)
 

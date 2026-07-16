@@ -1,0 +1,493 @@
+{
+  "zone": "Scarwood",
+  "point_count": 509,
+  "landmark_count": 48,
+  "bbox": {
+    "min_x": -598.576,
+    "min_z": -570.65,
+    "max_x": 722.568,
+    "max_z": 1709.04
+  },
+  "landmarks": [
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x100)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 100,
+      "x": -47.81,
+      "z": 130.69,
+      "y": 185.28
+    },
+    {
+      "name": "a silent bandit",
+      "label": "a silent bandit (x29)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 29,
+      "x": -46.89,
+      "z": 130.24,
+      "y": 185.2
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x23)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 23,
+      "x": -45.15,
+      "z": 135.34,
+      "y": 184.29
+    },
+    {
+      "name": "a trail bandit",
+      "label": "a trail bandit (x20)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 20,
+      "x": -52.0,
+      "z": 134.19,
+      "y": 185.71
+    },
+    {
+      "name": "a green drake",
+      "label": "a green drake (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -254.54,
+      "z": -269.04,
+      "y": 128.48
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": -388.23,
+      "z": -203.65,
+      "y": 123.89
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 28.75,
+      "z": 291.53,
+      "y": 182.85
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 341.98,
+      "z": 80.9,
+      "y": 182.65
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -230.0,
+      "z": 910.46,
+      "y": 119.79
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -307.76,
+      "z": 232.45,
+      "y": 120.83
+    },
+    {
+      "name": "Tom",
+      "label": "Tom (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 719.14,
+      "z": 31.78,
+      "y": 222.26
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 39.52,
+      "z": 213.6,
+      "y": 183.01
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 48.87,
+      "z": 430.05,
+      "y": 174.56
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 28.32,
+      "z": 183.24,
+      "y": 182.95
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 91.0,
+      "z": 196.41,
+      "y": 183.14
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -326.62,
+      "z": 1415.52,
+      "y": 129.75
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -404.66,
+      "z": -246.37,
+      "y": 124.69
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -275.98,
+      "z": -260.86,
+      "y": 128.41
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -367.46,
+      "z": -172.01,
+      "y": 129.47
+    },
+    {
+      "name": "a silent bandit",
+      "label": "a silent bandit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 343.85,
+      "z": 79.93,
+      "y": 182.73
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 248.27,
+      "z": 1119.11,
+      "y": 172.33
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -240.95,
+      "z": 180.64,
+      "y": 124.97
+    },
+    {
+      "name": "an emerald grass viper",
+      "label": "an emerald grass viper (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -410.91,
+      "z": -224.54,
+      "y": 122.69
+    },
+    {
+      "name": "Campfire",
+      "label": "Campfire (x2)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 2,
+      "x": -62.64,
+      "z": 130.86,
+      "y": 187.12
+    },
+    {
+      "name": "Katy",
+      "label": "Katy (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": -56.24,
+      "z": 131.29,
+      "y": 186.45
+    },
+    {
+      "name": "Streetmoney",
+      "label": "Streetmoney (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": -87.15,
+      "z": 134.94,
+      "y": 197.31
+    },
+    {
+      "name": "Sylvine",
+      "label": "Sylvine (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": -142.03,
+      "z": 1571.45,
+      "y": 120.18
+    },
+    {
+      "name": "Thorne Grinholdt",
+      "label": "Thorne Grinholdt (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -67.31,
+      "z": 169.71,
+      "y": 185.45
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 10.39,
+      "z": 304.42,
+      "y": 182.82
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 50.01,
+      "z": -15.83,
+      "y": 174.86
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2.92,
+      "z": 345.75,
+      "y": 180.99
+    },
+    {
+      "name": "a bulky bandit",
+      "label": "a bulky bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 150.32,
+      "z": 179.98,
+      "y": 183.18
+    },
+    {
+      "name": "a corrupted hill giant",
+      "label": "a corrupted hill giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 536.13,
+      "z": 592.51,
+      "y": 203.17
+    },
+    {
+      "name": "a green drake",
+      "label": "a green drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 255.39,
+      "z": 807.4,
+      "y": 183.04
+    },
+    {
+      "name": "a green drake",
+      "label": "a green drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 541.56,
+      "z": 929.26,
+      "y": 192.05
+    },
+    {
+      "name": "a green drake",
+      "label": "a green drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 364.99,
+      "z": 432.54,
+      "y": 212.59
+    },
+    {
+      "name": "a green drake",
+      "label": "a green drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -391.43,
+      "z": -230.31,
+      "y": 123.07
+    },
+    {
+      "name": "a green drake",
+      "label": "a green drake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -349.1,
+      "z": -279.44,
+      "y": 126.87
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -120.46,
+      "z": 1419.85,
+      "y": 120.53
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -504.99,
+      "z": 1195.58,
+      "y": 121.17
+    },
+    {
+      "name": "a grizzly bear",
+      "label": "a grizzly bear (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 290.43,
+      "z": 1079.71,
+      "y": 173.25
+    },
+    {
+      "name": "a hill giant",
+      "label": "a hill giant (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -556.36,
+      "z": 1272.51,
+      "y": 120.83
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -353.25,
+      "z": 935.03,
+      "y": 132.53
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2.31,
+      "z": -264.77,
+      "y": 159.82
+    },
+    {
+      "name": "a timber wolf",
+      "label": "a timber wolf (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -97.24,
+      "z": -252.73,
+      "y": 124.25
+    },
+    {
+      "name": "an emerald grass viper",
+      "label": "an emerald grass viper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -422.53,
+      "z": 1339.74,
+      "y": 138.2
+    },
+    {
+      "name": "an emerald grass viper",
+      "label": "an emerald grass viper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 19.29,
+      "z": -279.51,
+      "y": 164.34
+    },
+    {
+      "name": "an emerald grass viper",
+      "label": "an emerald grass viper (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -342.94,
+      "z": -274.12,
+      "y": 126.98
+    }
+  ]
+}

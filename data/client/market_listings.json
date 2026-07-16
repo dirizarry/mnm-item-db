@@ -1,0 +1,250 @@
+[
+  {
+    "item": "Wood",
+    "raw_name": "Wood",
+    "type": "WTS",
+    "price": {
+      "amount": 5.0,
+      "unit": "silver",
+      "per_stack": true,
+      "raw": "5s"
+    },
+    "seller": "Krosengob",
+    "ts": "2026-06-21T18:12:51.643609",
+    "via": "matched"
+  },
+  {
+    "item": "Cinder Beetle Blood",
+    "raw_name": "Cinder Blood",
+    "type": "WTS",
+    "price": {
+      "amount": 1.0,
+      "unit": "gold",
+      "per_stack": false,
+      "raw": "1 gold"
+    },
+    "seller": "Soleus",
+    "ts": "2026-06-21T18:14:15.559087",
+    "via": "matched"
+  },
+  {
+    "item": "Chipped Jasper",
+    "raw_name": "chipped jasper",
+    "type": "WTB",
+    "price": null,
+    "seller": "Pisces",
+    "ts": "2026-06-21T18:14:15.683907",
+    "via": "matched"
+  },
+  {
+    "item": "Wood",
+    "raw_name": "Wood",
+    "type": "WTS",
+    "price": {
+      "amount": 5.0,
+      "unit": "silver",
+      "per_stack": true,
+      "raw": "5s"
+    },
+    "seller": "Krosengob",
+    "ts": "2026-06-21T18:15:07.038273",
+    "via": "matched"
+  },
+  {
+    "item": "Chipped Jasper",
+    "raw_name": "chipped jasper",
+    "type": "WTB",
+    "price": null,
+    "seller": "Pisces",
+    "ts": "2026-06-21T18:15:10.021215",
+    "via": "matched"
+  },
+  {
+    "item": "Copper Ore",
+    "raw_name": "copper ore",
+    "type": "WTS",
+    "price": null,
+    "seller": "Joanark",
+    "ts": "2026-06-21T18:15:10.025262",
+    "via": "matched"
+  },
+  {
+    "item": "Ancient Amber",
+    "raw_name": "Ancient Amber",
+    "type": "WTS",
+    "price": {
+      "amount": 10.0,
+      "unit": "silver",
+      "per_stack": true,
+      "raw": "10s"
+    },
+    "seller": "Gazlo",
+    "ts": "2026-06-21T18:15:13.861344",
+    "via": "matched"
+  },
+  {
+    "item": "Copper Ore",
+    "raw_name": "copper ore",
+    "type": "WTS",
+    "price": null,
+    "seller": "Joanark",
+    "ts": "2026-06-21T18:15:24.533844",
+    "via": "matched"
+  },
+  {
+    "item": "Spectral Essence",
+    "raw_name": "Spectral Essence",
+    "type": "WTS",
+    "price": null,
+    "seller": "Kobayashi",
+    "ts": "2026-06-21T18:15:24.626218",
+    "via": "matched"
+  },
+  {
+    "item": "Cloth Satchel",
+    "raw_name": "Cloth Satchel",
+    "type": "WTS",
+    "price": {
+      "amount": 5.0,
+      "unit": "silver",
+      "per_stack": false,
+      "raw": "5s"
+    },
+    "seller": "Strincko",
+    "ts": "2026-06-21T18:15:24.649470",
+    "via": "matched"
+  },
+  {
+    "item": "Imperfect Sapphire",
+    "raw_name": "Imperfect Sapphire",
+    "type": "WTB",
+    "price": null,
+    "seller": "Grundy",
+    "ts": "2026-06-21T18:15:24.683951",
+    "via": "matched"
+  },
+  {
+    "item": "Ironbark Wood",
+    "raw_name": "Ironbark Wood",
+    "type": "WTB",
+    "price": {
+      "amount": 50.0,
+      "unit": "silver",
+      "per_stack": true,
+      "raw": "50s"
+    },
+    "seller": "Pen",
+    "ts": "2026-06-21T18:15:24.684679",
+    "via": "matched"
+  },
+  {
+    "item": "Spectral Essence",
+    "raw_name": "Spectral Essence",
+    "type": "WTS",
+    "price": null,
+    "seller": "Kobayashi",
+    "ts": "2026-06-21T18:15:26.749606",
+    "via": "matched"
+  },
+  {
+    "item": "Ancient Amber",
+    "raw_name": "Ancient Amber",
+    "type": "WTS",
+    "price": {
+      "amount": 10.0,
+      "unit": "silver",
+      "per_stack": true,
+      "raw": "10s"
+    },
+    "seller": "Gazlo",
+    "ts": "2026-06-21T18:15:26.749766",
+    "via": "matched"
+  },
+  {
+    "item": "Imperfect Sapphire",
+    "raw_name": "imperfect sapphires",
+    "type": "WTB",
+    "price": null,
+    "seller": "Grundy",
+    "ts": "2026-06-21T18:15:30.430296",
+    "via": "alias"
+  },
+  {
+    "item": "Imperfect Sapphire",
+    "raw_name": "Imperfect Sapphire",
+    "type": "WTB",
+    "price": null,
+    "seller": "Grundy",
+    "ts": "2026-06-21T18:15:30.848114",
+    "via": "matched"
+  },
+  {
+    "item": "Imperfect Sapphire",
+    "raw_name": "imperfect sapphires",
+    "type": "WTB",
+    "price": null,
+    "seller": "Grundy",
+    "ts": "2026-06-21T18:15:30.848916",
+    "via": "alias"
+  },
+  {
+    "item": "Cloth Satchel",
+    "raw_name": "Cloth Satchel",
+    "type": "WTS",
+    "price": {
+      "amount": 5.0,
+      "unit": "silver",
+      "per_stack": false,
+      "raw": "5s"
+    },
+    "seller": "Strincko",
+    "ts": "2026-06-21T18:15:31.190345",
+    "via": "matched"
+  },
+  {
+    "item": "Spectral Essence",
+    "raw_name": "Spectral Essence",
+    "type": "WTS",
+    "price": null,
+    "seller": "Kobayashi",
+    "ts": "2026-06-21T18:15:31.223128",
+    "via": "matched"
+  },
+  {
+    "item": "Spectral Essence",
+    "raw_name": "Spectral Essence",
+    "type": "WTS",
+    "price": null,
+    "seller": "Kobayashi",
+    "ts": "2026-06-21T18:15:31.277989",
+    "via": "matched"
+  },
+  {
+    "item": "Ironbark Wood",
+    "raw_name": "Ironbark Wood",
+    "type": "WTB",
+    "price": {
+      "amount": 50.0,
+      "unit": "silver",
+      "per_stack": true,
+      "raw": "50s"
+    },
+    "seller": "Pen",
+    "ts": "2026-06-21T18:15:31.397282",
+    "via": "matched"
+  },
+  {
+    "item": "Cinder Beetle Blood",
+    "raw_name": "Cinder Blood",
+    "type": "WTS",
+    "price": {
+      "amount": 1.0,
+      "unit": "gold",
+      "per_stack": false,
+      "raw": "1 gold"
+    },
+    "seller": "Soleus",
+    "ts": "2026-06-21T18:15:32.595020",
+    "via": "matched"
+  }
+]

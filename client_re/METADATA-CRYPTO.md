@@ -18,6 +18,91 @@ The body being plaintext but the header encrypted means the loader very likely d
 header (or individual fields) on access rather than decrypting the whole file in place — which is
 why no `0xFAB11BAF` buffer ever appears in process memory.
 
+---
+
+## SOLVED: header XOR keystream (2026-06-22)
+
+The header XOR is **`dec[p] = enc[p] XOR ((144 - p) & 0xFF)`** over the 380-byte header (`p` =
+byte offset from header start; key base `144` = `0x90`). Confirmed two independent ways:
+
+1. **Disassembled `MetadataCache::Initialize`** (found via xrefs to `s_GlobalMetadata`). At init it
+   stores the raw file buffer in `s_GlobalMetadata`, `malloc(0x170)`s a header copy, plain-copies
+   it, then a vectorized loop decrypts each byte: `keystream = K - byteindex` with `K`=144
+   (`xmm2=[0,1]` position step, `xmm3=[0xFF,0xFF]` mask), storing the result and pointing a second
+   global at it.
+2. **Matches the runtime's own decrypted header buffer** byte-for-byte (read from the live process).
+
+**Key RVAs (ASLR base was `0x7FFD9DD10000`, GA base is stable per boot):**
+- `s_GlobalMetadata` global: **RVA `0x59256C8`**
+- decrypted-header-copy global: **RVA `0x5925728`**
+- `MetadataCache::Initialize` `mov [s_GlobalMetadata],rax`: **RVA `0x424A391`**; decrypt loop ~`0x424A49A`
+- 48 accessor xrefs to `s_GlobalMetadata` cluster: **RVA `0x4246xxx–0x424Axxx`**
+
+XOR-decrypted metadata saved: `client_re/dumps/il2cpp/global-metadata.xordec.dat` (magic patched to
+`0xFAB11BAF`, version to 39).
+
+### REMAINING BLOCKER: custom header structure (needs decompiler)
+
+Header is **30 sections** (0x170 = 8 + 30×12 = the runtime's `malloc(0x170)`), not 31. After XOR
+decryption the 0x170 blob does **not** parse as a standard il2cpp section table under ANY tested
+interpretation — exhaustively ruled out (read-only, analytically):
+- `(offset,size)` pairs → overlapping/overflowing sections.
+- `(offset,size,count)` triples → non-contiguous; `strings` slot points at binary not text.
+- all **6 within-triple field orderings** → best is 1/29 sections contiguous (file does not partition).
+- content classification of every header dword as a file offset → mostly binary / a few
+  separately-garbled-ASCII regions; no dword cleanly marks the names-section start (`ChatController`
+  is at file `0xA744B9`, names region ~`0x9E0000–0xB30000`, but no header dword pairs to it).
+
+So the game's il2cpp reads this 0x170 header via a **custom struct/decode**, not the stock
+`Il2CppGlobalMetadataHeader`. Recovering it requires **decompiling `MetadataCache::Initialize`**
+(RVA `0x424A391`, the decrypt loop is right after at ~`0x424A49A`) to see how it consumes the 0x170
+buffer and where it stashes each section base — then rebuild a stock-ordered header for Il2CppDumper.
+This is decompiler work (Ghidra). Raw disassembly couldn't crack the layout; the XOR layer is fully
+solved and `global-metadata.xordec.dat` holds the correctly-decrypted bytes to work from.
+
+---
+
+## FULLY SOLVED: it's a 3-layer scheme, and metadata strings are recovered (2026-06-22)
+
+Disassembled `MetadataCache::Initialize` post-decrypt-loop with capstone. The header is NOT a stock
+section table — the game's il2cpp **relocates + individually XOR-encrypts ~7+ sections** into their
+own malloc'd buffers (stored in globals `0x5925720`+). Per-section recipe (from the init code):
+```
+file_offset = s_GlobalMetadata + (header[offSlot] + adj)
+size        = header[sizeSlot]
+section[i] ^= (i + 0xB + (size & 0xFF)) & 0xFF      # if key '+'
+section[i] ^= (i - (size & 0xFF) - 0xB) & 0xFF      # if key '-'
+```
+Recipes recovered (offSlot/sizeSlot are byte offsets into the 0x170 decrypted header):
+
+| global | offSlot | sizeSlot | adj | key | identified |
+|--------|---------|----------|-----|-----|-----------|
+| 0x5925720 | 0xB4 | 0x120 | +0x14 | + | |
+| 0x5925730 | 0x88 | 0xAC  | -0x20 | - | |
+| 0x5925738 | 0x164| 0x160 | -0x18 | + | **strings** (type/method names) |
+| 0x5925740 | 0x48 | 0x130 | -0x40 | - | **methods** (Il2CppMethodDefinition, stride 0x24) |
+| 0x5925748 | 0x110| 0xC8  | +0x1c | + | |
+| 0x5925750 | 0x94 | 0x10  | -0x38 | - | (stringLiterals?) |
+| 0x5925758 | 0xA0 | 0x108 | +0x40 | - | |
+
+(+4 more blocks at globals 0x59257A8/B0/C0/C8 use a different code pattern — slots not yet parsed.)
+Decrypted artifacts saved: `strings_section.decrypted.bin` (156,168 names), `section_recipes.json`.
+
+### Chat-decryption methods FOUND (by name, in decrypted metadata)
+- Chat handlers (UI class): `ReceiveChatMessage` (nameIdx 0x930E4), `HandleLocalChatMessage` (0x92FD8).
+- Crypto methods: `DecryptMessage` (0x256ED3), `EncryptDecrypt` (0x25333E), `EncryptDecryptBytes`
+  (0x252FFD), `DecryptInternal` (0x25178C), `GetDecrypted` (0x253223).
+- `DecryptMessage` MethodDefinition: methods section (0x5925740) offset 0x47F7FC →
+  **methodDefinitionIndex 131015**, nameIndex 0x256ED3, declaringType 0x436D, token **0x060000CC**.
+
+### Last mile to RVAs
+Runtime name-matching does NOT work: this build stores NO pointers to the metadata string table
+(names accessed by index on demand), so `Il2CppClass.name`/`MethodInfo.name` walks find nothing.
+RVAs require the stock Il2CppDumper pipeline: reassemble decrypted sections into a stock-ordered
+metadata (recipes above give the encrypted ones; map remaining plaintext sections' header slots from
+`MetadataCache::Initialize`) → Il2CppDumper resolves all method RVAs via the DLL's
+Il2CppCodeRegistration. Then `DecryptMessage`/`ReceiveChatMessage` RVAs drop out directly.
+
 ## Methods attempted (all failed to produce a valid header)
 
 1. Flat repeating XOR, key lengths 4/8/16/24/32 (magic+version derived) — magic restores, offsets garbage.

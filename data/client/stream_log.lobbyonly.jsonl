@@ -1,0 +1,66 @@
+{"ts": "2026-06-23T18:28:35.381094", "dir": "out", "raw": "[\r\n  null,\r\n  \"131\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:28:35.427637", "dir": "in", "raw": "[null,\"131\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:29:35.383274", "dir": "out", "raw": "[\r\n  null,\r\n  \"133\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:29:35.425606", "dir": "in", "raw": "[null,\"133\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:30:05.391990", "dir": "out", "raw": "[\r\n  null,\r\n  \"134\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:30:05.435547", "dir": "in", "raw": "[null,\"134\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:30:35.401729", "dir": "out", "raw": "[\r\n  null,\r\n  \"135\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:30:35.444503", "dir": "in", "raw": "[null,\"135\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:31:05.413985", "dir": "out", "raw": "[\r\n  null,\r\n  \"136\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:31:05.452179", "dir": "in", "raw": "[null,\"136\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:31:35.418790", "dir": "out", "raw": "[\r\n  null,\r\n  \"137\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:31:35.463531", "dir": "in", "raw": "[null,\"137\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:32:05.430340", "dir": "out", "raw": "[\r\n  null,\r\n  \"138\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:32:05.469976", "dir": "in", "raw": "[null,\"138\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:32:35.442574", "dir": "out", "raw": "[\r\n  null,\r\n  \"139\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:32:35.481831", "dir": "in", "raw": "[null,\"139\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:33:05.447593", "dir": "out", "raw": "[\r\n  null,\r\n  \"140\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:33:05.483990", "dir": "in", "raw": "[null,\"140\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:33:35.466317", "dir": "out", "raw": "[\r\n  null,\r\n  \"141\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:33:35.510494", "dir": "in", "raw": "[null,\"141\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:34:05.469703", "dir": "out", "raw": "[\r\n  null,\r\n  \"142\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:34:05.515806", "dir": "in", "raw": "[null,\"142\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:34:35.467893", "dir": "out", "raw": "[\r\n  null,\r\n  \"143\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:34:35.521375", "dir": "in", "raw": "[null,\"143\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:35:05.477099", "dir": "out", "raw": "[\r\n  null,\r\n  \"144\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:35:05.521711", "dir": "in", "raw": "[null,\"144\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:35:35.480253", "dir": "out", "raw": "[\r\n  null,\r\n  \"145\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:35:35.530564", "dir": "in", "raw": "[null,\"145\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:36:05.490919", "dir": "out", "raw": "[\r\n  null,\r\n  \"146\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:36:05.526401", "dir": "in", "raw": "[null,\"146\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:36:35.522930", "dir": "out", "raw": "[\r\n  null,\r\n  \"147\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:36:35.558536", "dir": "in", "raw": "[null,\"147\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:37:05.531706", "dir": "out", "raw": "[\r\n  null,\r\n  \"148\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:37:05.570573", "dir": "in", "raw": "[null,\"148\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:37:35.546061", "dir": "out", "raw": "[\r\n  null,\r\n  \"149\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:37:35.590460", "dir": "in", "raw": "[null,\"149\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:38:05.552486", "dir": "out", "raw": "[\r\n  null,\r\n  \"150\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:38:05.598466", "dir": "in", "raw": "[null,\"150\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:38:35.560342", "dir": "out", "raw": "[\r\n  null,\r\n  \"151\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:38:35.605671", "dir": "in", "raw": "[null,\"151\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:39:05.567684", "dir": "out", "raw": "[\r\n  null,\r\n  \"152\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:39:05.609592", "dir": "in", "raw": "[null,\"152\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:39:35.572656", "dir": "out", "raw": "[\r\n  null,\r\n  \"153\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:39:35.612885", "dir": "in", "raw": "[null,\"153\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:40:05.579956", "dir": "out", "raw": "[\r\n  null,\r\n  \"154\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:40:05.620171", "dir": "in", "raw": "[null,\"154\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:40:35.582882", "dir": "out", "raw": "[\r\n  null,\r\n  \"155\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:40:35.621150", "dir": "in", "raw": "[null,\"155\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:41:05.604907", "dir": "out", "raw": "[\r\n  null,\r\n  \"156\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:41:05.646278", "dir": "in", "raw": "[null,\"156\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:41:35.622800", "dir": "out", "raw": "[\r\n  null,\r\n  \"157\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:41:35.654236", "dir": "in", "raw": "[null,\"157\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:42:05.616585", "dir": "out", "raw": "[\r\n  null,\r\n  \"158\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:42:05.650282", "dir": "in", "raw": "[null,\"158\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:42:35.632769", "dir": "out", "raw": "[\r\n  null,\r\n  \"159\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:42:35.665088", "dir": "in", "raw": "[null,\"159\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:43:05.639801", "dir": "out", "raw": "[\r\n  null,\r\n  \"160\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:43:05.678658", "dir": "in", "raw": "[null,\"160\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:43:35.649986", "dir": "out", "raw": "[\r\n  null,\r\n  \"161\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:43:35.693218", "dir": "in", "raw": "[null,\"161\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:44:05.649555", "dir": "out", "raw": "[\r\n  null,\r\n  \"162\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:44:05.681829", "dir": "in", "raw": "[null,\"162\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:44:35.650202", "dir": "out", "raw": "[\r\n  null,\r\n  \"163\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:44:35.682432", "dir": "in", "raw": "[null,\"163\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}
+{"ts": "2026-06-23T18:45:05.653790", "dir": "out", "raw": "[\r\n  null,\r\n  \"164\",\r\n  \"phoenix\",\r\n  \"heartbeat\",\r\n  {}\r\n]", "topic": "phoenix", "event": "heartbeat"}
+{"ts": "2026-06-23T18:45:05.726838", "dir": "in", "raw": "[null,\"164\",\"phoenix\",\"phx_reply\",{\"status\":\"ok\",\"response\":{}}]", "topic": "phoenix", "event": "phx_reply"}

@@ -1,0 +1,6 @@
+{
+ "npc": false,
+ "object": true,
+ "player": false,
+ "friendly": false
+}

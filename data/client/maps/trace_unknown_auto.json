@@ -1,0 +1,32 @@
+{
+ "type": "mnm-walk-trace/v2",
+ "zone_id": null,
+ "zone_name": null,
+ "plane": "xz",
+ "segment_count": 1,
+ "point_count": 1,
+ "segments": [
+  [
+   [
+    -111.601,
+    207.594,
+    134.73
+   ]
+  ]
+ ],
+ "rooms": [],
+ "points_xz": [
+  [
+   -111.601,
+   134.73
+  ]
+ ],
+ "points_xyz": [
+  [
+   -111.601,
+   207.594,
+   134.73
+  ]
+ ],
+ "tags": []
+}

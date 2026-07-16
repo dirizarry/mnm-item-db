@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Item Match Review · M&amp;M Item DB</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Market Item Match Review</h1>
+    <span class="tag">
+      resolve auction shorthand → canonical items ·
+      <a href="../index.html">← Item DB</a>
+    </span>
+  </div>
+  <p id="mr-api-status" class="mr-api-status mr-api-off">Checking match API…</p>
+</header>
+
+<main class="mr-main">
+  <p id="mr-empty" class="mr-empty hidden">
+    Nothing to review. Run
+    <code>python client_re/mine_market.py</code>
+    then refresh this page.
+  </p>
+
+  <div id="mr-root" class="mr-root hidden">
+    <aside class="mr-sidebar">
+      <div class="mr-filters">
+        <span id="mr-count" class="muted"></span>
+      </div>
+      <ul id="mr-list" class="mr-list"></ul>
+    </aside>
+
+    <section class="mr-detail" id="mr-detail">
+      <div class="mr-detail-head">
+        <div>
+          <h2 id="mr-phrase">—</h2>
+          <p id="mr-meta" class="muted"></p>
+        </div>
+      </div>
+
+      <p class="mr-hint muted">Pick the canonical item this phrase means, type one, or skip it.</p>
+      <div id="mr-suggestions" class="mr-suggestions"></div>
+
+      <div class="mr-manual">
+        <input type="text" id="mr-manual-input" list="mr-item-list" placeholder="Type a canonical item name…">
+        <button type="button" id="mr-manual-confirm" class="mr-btn primary">Confirm alias</button>
+        <button type="button" id="mr-skip" class="mr-btn mr-skip">Not an item / skip</button>
+      </div>
+
+      <div class="mr-examples">
+        <h3>Seen in</h3>
+        <ul id="mr-examples"></ul>
+      </div>
+      <div id="mr-log" class="mr-log hidden"></div>
+    </section>
+  </div>
+</main>
+
+<datalist id="mr-item-list"></datalist>
+<script src="review-data.js"></script>
+<script src="review.js"></script>
+</body>
+</html>

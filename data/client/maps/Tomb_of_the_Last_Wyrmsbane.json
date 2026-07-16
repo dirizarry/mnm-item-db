@@ -1,0 +1,423 @@
+{
+  "zone": "Tomb of the Last Wyrmsbane",
+  "point_count": 661,
+  "landmark_count": 41,
+  "bbox": {
+    "min_x": 0.0,
+    "min_z": -570.65,
+    "max_x": 898.378,
+    "max_z": 0.0
+  },
+  "landmarks": [
+    {
+      "name": "a skeletal warrior",
+      "label": "a skeletal warrior (x102)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 102,
+      "x": 817.69,
+      "z": -295.16,
+      "y": -7.95
+    },
+    {
+      "name": "a skeletal fighter",
+      "label": "a skeletal fighter (x60)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 60,
+      "x": 750.15,
+      "z": -285.58,
+      "y": 11.12
+    },
+    {
+      "name": "a risen zombie",
+      "label": "a risen zombie (x51)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 51,
+      "x": 784.38,
+      "z": -222.45,
+      "y": 2.29
+    },
+    {
+      "name": "a skeletal defender",
+      "label": "a skeletal defender (x43)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 43,
+      "x": 849.25,
+      "z": -253.98,
+      "y": -22.01
+    },
+    {
+      "name": "a skeletal cavalier",
+      "label": "a skeletal cavalier (x36)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 36,
+      "x": 837.27,
+      "z": -297.51,
+      "y": -17.04
+    },
+    {
+      "name": "a skeletal cleric",
+      "label": "a skeletal cleric (x30)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 30,
+      "x": 767.21,
+      "z": -268.04,
+      "y": 7.8
+    },
+    {
+      "name": "a skeletal monk",
+      "label": "a skeletal monk (x26)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 26,
+      "x": 868.03,
+      "z": -297.05,
+      "y": -22.05
+    },
+    {
+      "name": "a skeletal marksman",
+      "label": "a skeletal marksman (x25)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 25,
+      "x": 849.9,
+      "z": -318.83,
+      "y": -9.62
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x25)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 25,
+      "x": 765.93,
+      "z": -295.11,
+      "y": -13.36
+    },
+    {
+      "name": "a skeletal warrior",
+      "label": "a skeletal warrior (x18)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 18,
+      "x": 872.09,
+      "z": -318.35,
+      "y": -10.93
+    },
+    {
+      "name": "a skeletal knight",
+      "label": "a skeletal knight (x17)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 17,
+      "x": 849.51,
+      "z": -266.86,
+      "y": -20.96
+    },
+    {
+      "name": "a skeletal warrior",
+      "label": "a skeletal warrior (x16)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 16,
+      "x": 796.16,
+      "z": -348.07,
+      "y": -5.41
+    },
+    {
+      "name": "a Wyrmsbane crusader",
+      "label": "a Wyrmsbane crusader (x13)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 13,
+      "x": 844.34,
+      "z": -254.13,
+      "y": -24.67
+    },
+    {
+      "name": "a skeletal vicar",
+      "label": "a skeletal vicar (x13)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 13,
+      "x": 849.55,
+      "z": -298.45,
+      "y": -21.0
+    },
+    {
+      "name": "a skeletal defender",
+      "label": "a skeletal defender (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 849.38,
+      "z": -311.54,
+      "y": -21.0
+    },
+    {
+      "name": "a skeletal warrior",
+      "label": "a skeletal warrior (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 741.1,
+      "z": -274.71,
+      "y": -4.12
+    },
+    {
+      "name": "a skeletal vicar",
+      "label": "a skeletal vicar (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 839.26,
+      "z": -229.56,
+      "y": -23.0
+    },
+    {
+      "name": "a roving ghoul",
+      "label": "a roving ghoul (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 774.36,
+      "z": -232.96,
+      "y": 19.72
+    },
+    {
+      "name": "a skeletal deacon",
+      "label": "a skeletal deacon (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 800.0,
+      "z": -201.08,
+      "y": 9.1
+    },
+    {
+      "name": "a skeletal fighter",
+      "label": "a skeletal fighter (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 863.22,
+      "z": -324.08,
+      "y": -9.66
+    },
+    {
+      "name": "a skeletal monk",
+      "label": "a skeletal monk (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 801.43,
+      "z": -298.29,
+      "y": -22.97
+    },
+    {
+      "name": "a skeletal paladin",
+      "label": "a skeletal paladin (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 792.42,
+      "z": -277.48,
+      "y": -0.88
+    },
+    {
+      "name": "a skeletal priest",
+      "label": "a skeletal priest (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 785.55,
+      "z": -286.91,
+      "y": -13.1
+    },
+    {
+      "name": "a skeletal priest",
+      "label": "a skeletal priest (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 876.6,
+      "z": -295.84,
+      "y": -21.65
+    },
+    {
+      "name": "Cheval",
+      "label": "Cheval (x4)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 4,
+      "x": 856.33,
+      "z": -283.77,
+      "y": -21.21
+    },
+    {
+      "name": "Eret",
+      "label": "Eret (x4)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 4,
+      "x": 850.66,
+      "z": -291.26,
+      "y": -21.43
+    },
+    {
+      "name": "a skeletal archer",
+      "label": "a skeletal archer (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 816.97,
+      "z": -333.99,
+      "y": -11.88
+    },
+    {
+      "name": "a skeletal archer",
+      "label": "a skeletal archer (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 769.33,
+      "z": -337.11,
+      "y": -6.0
+    },
+    {
+      "name": "a skeletal champion",
+      "label": "a skeletal champion (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 844.48,
+      "z": -259.14,
+      "y": -22.0
+    },
+    {
+      "name": "a skeletal marksman",
+      "label": "a skeletal marksman (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 766.58,
+      "z": -285.95,
+      "y": 14.07
+    },
+    {
+      "name": "a skeletal priest",
+      "label": "a skeletal priest (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 802.91,
+      "z": -276.84,
+      "y": -6.0
+    },
+    {
+      "name": "a zombie laborer",
+      "label": "a zombie laborer (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 751.2,
+      "z": -246.56,
+      "y": 20.5
+    },
+    {
+      "name": "Campfire",
+      "label": "Campfire (x3)",
+      "etype": 6,
+      "etype_label": "object",
+      "count": 3,
+      "x": 846.2,
+      "z": -292.08,
+      "y": -17.56
+    },
+    {
+      "name": "Hagbard",
+      "label": "Hagbard (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 828.32,
+      "z": -281.98,
+      "y": -10.32
+    },
+    {
+      "name": "Locks",
+      "label": "Locks (x3)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 3,
+      "x": 851.58,
+      "z": -282.12,
+      "y": -21.37
+    },
+    {
+      "name": "Fatdownsouth's Corpse",
+      "label": "Fatdownsouth's Corpse (x2)",
+      "etype": 3,
+      "etype_label": "corpse",
+      "count": 2,
+      "x": 751.13,
+      "z": -285.94,
+      "y": 18.95
+    },
+    {
+      "name": "Lomion",
+      "label": "Lomion (x2)",
+      "etype": 0,
+      "etype_label": "player",
+      "count": 2,
+      "x": 816.03,
+      "z": -297.53,
+      "y": -21.07
+    },
+    {
+      "name": "Waergeist's Corpse",
+      "label": "Waergeist's Corpse (x2)",
+      "etype": 3,
+      "etype_label": "corpse",
+      "count": 2,
+      "x": 861.81,
+      "z": -318.96,
+      "y": -16.99
+    },
+    {
+      "name": "a skeletal cleric",
+      "label": "a skeletal cleric (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 761.65,
+      "z": -316.78,
+      "y": 14.0
+    },
+    {
+      "name": "a skeletal cleric",
+      "label": "a skeletal cleric (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 845.21,
+      "z": -320.39,
+      "y": -20.04
+    },
+    {
+      "name": "a skeletal fighter",
+      "label": "a skeletal fighter (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 785.36,
+      "z": -247.51,
+      "y": 0.5
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+Chat Message Memory Addresses
+======================================================================
+
+GameAssembly.dll Base: 0x00007FFD9DD10000
+GameAssembly.dll Size: 101,588,992 bytes
+
+======================================================================
+
+Message: K J K ! !# "# $!) !$*"##+/+$5*0)*6++6^05__RRKR LD LMJKRLNRST
+Channel: unknown
+Runtime Address: 0x2828d384b80
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x2828d1c0000
+In GameAssembly: NO
+
+Message: You have entered Night Harbor.
+Channel: system
+Runtime Address: 0x282a4a58782
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x282a4160000
+In GameAssembly: NO
+
+Message: You have entered
+Channel: system
+Runtime Address: 0x282a50ff394
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x282a4160000
+In GameAssembly: NO
+
+Message: You have entered Night Harbor.
+Channel: system
+Runtime Address: 0x282eb671af4
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x282eb1a0000
+In GameAssembly: NO
+
+Message: Panic says, "Hail, Karpal."
+Channel: say
+Runtime Address: 0x282f6f595c0
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x282f6551000
+In GameAssembly: NO
+
+Message: Stayhigh auctions, "WTB [Polished Iron Boots]"
+Channel: auction
+Runtime Address: 0x28356672c56
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28356540000
+In GameAssembly: NO
+
+Message: Perplexer says, "just need speed"
+Channel: say
+Runtime Address: 0x2835664c268
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28356540000
+In GameAssembly: NO
+
+Message: Bogusburrito says, "Can anyone summon me 20 wool banadages?"
+Channel: say
+Runtime Address: 0x283566c079c
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28356540000
+In GameAssembly: NO
+
+Message: Snuuz says, "ty"
+Channel: say
+Runtime Address: 0x28356723a20
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28356540000
+In GameAssembly: NO
+
+Message: Daru says out of character, "where is the guy that sells mag
+Channel: ooc
+Runtime Address: 0x28356697c76
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28356540000
+In GameAssembly: NO
+
+Message: Josiah says, "Hail, Fearow."
+Channel: say
+Runtime Address: 0x283573478c2
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x283570a4000
+In GameAssembly: NO
+
+Message: Golum auctions, "WTS [Bronze Plate Breastplate] 10 silver,
+Channel: auction
+Runtime Address: 0x283587022de
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x283586f7000
+In GameAssembly: NO
+
+Message: Golum auctions, "WTS [Bronze Plate Breastplate] 10 silver, [
+Channel: auction
+Runtime Address: 0x283587022f4
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x283586f7000
+In GameAssembly: NO
+
+Message: Josiah says, "Hail, Fearow."
+Channel: say
+Runtime Address: 0x283587d7430
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x2835874f000
+In GameAssembly: NO
+
+Message: Bogusburrito shouts, "can anyone summon 20x Wool Banadages o
+Channel: shout
+Runtime Address: 0x28358cf27be
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28358cd4000
+In GameAssembly: NO
+
+Message: Maluk says out of character, "yes and we're all being inject
+Channel: ooc
+Runtime Address: 0x28358f02bda
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28358efb000
+In GameAssembly: NO
+
+Message: Fruntog says, "Hail, Harrowed."
+Channel: say
+Runtime Address: 0x2835901be52
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x2835900a000
+In GameAssembly: NO
+
+Message: Entrari says out of character, "WTB Sandworn bandit's Bracer
+Channel: ooc
+Runtime Address: 0x283591f0072
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x283591df000
+In GameAssembly: NO
+
+Message: Entrari says, "Hail, Goofyhobo."
+Channel: say
+Runtime Address: 0x28382013162
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28381f90000
+In GameAssembly: NO
+
+Message: Perplexer says, "just need speed"
+Channel: say
+Runtime Address: 0x2838230c1f6
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28382209000
+In GameAssembly: NO
+
+Message: Diety says, "Someone please cure me of my slowness"
+Channel: say
+Runtime Address: 0x2838230cad0
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x28382209000
+In GameAssembly: NO
+
+Message: Golum auctions, "WTS [Obadiah's Marchers] 20 silver"
+Channel: auction
+Runtime Address: 0x283826e33e0
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x2838267e000
+In GameAssembly: NO
+
+Message: Panic says out of character, "what is [Phantom Residue] used
+Channel: ooc
+Runtime Address: 0x283827c6bfa
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x283827c2000
+In GameAssembly: NO
+
+Message: Maluk says out of character, "yes and we're all being inject
+Channel: ooc
+Runtime Address: 0x28382b6ff28
+Offset from GA base: NOT IN GAMEASSEMBLY
+Region Base: 0x283827c2000
+In GameAssembly: NO
+

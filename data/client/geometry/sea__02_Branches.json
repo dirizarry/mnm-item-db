@@ -1,0 +1,16 @@
+{
+  "zone": "sea__02_Branches",
+  "vertices": 25288,
+  "triangles": 26332,
+  "offmap_tris_dropped": 11288,
+  "bbox": {
+    "min_x": -5514.662847564738,
+    "max_x": 6287.685938465861,
+    "min_y": -7246.519932434063,
+    "max_y": 13241.00573399316,
+    "min_z": -5873.922232134571,
+    "max_z": 9558.572295825557
+  },
+  "mesh_file": "sea__02_Branches.mesh",
+  "provenance": "client scene bundle: TerrainCollider + MeshCollider, world-space"
+}

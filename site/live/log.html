@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Chat Log · M&amp;M</title>
+<style>
+:root {
+  --bg: #0a0a0f;
+  --bg-msg: #12121a;
+  --text: #e2e8f0;
+  --text-dim: #64748b;
+  --border: #1e293b;
+  --ooc: #14b8a6;
+  --auction: #f59e0b;
+  --combat: #ef4444;
+  --tell: #ec4899;
+  --shout: #f97316;
+  --say: #22c55e;
+  --guild: #a855f7;
+  --system: #3b82f6;
+  --group: #06b6d4;
+  --raid: #8b5cf6;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 14px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: var(--bg-msg);
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+header h1 {
+  font-size: 1rem;
+  font-weight: normal;
+  color: var(--text-dim);
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.controls input[type="checkbox"] {
+  accent-color: var(--ooc);
+}
+
+.controls select, .controls input[type="text"] {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.status {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.status.connected { color: var(--say); }
+.status.disconnected { color: var(--combat); }
+
+#log {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.msg {
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  margin-bottom: 2px;
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.msg:hover {
+  background: var(--bg-msg);
+}
+
+.msg.new {
+  background: rgba(20, 184, 166, 0.15);
+  animation: flash 0.3s ease-out;
+}
+
+@keyframes flash {
+  from { background: rgba(20, 184, 166, 0.4); }
+  to { background: rgba(20, 184, 166, 0.15); }
+}
+
+.msg-time {
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  flex-shrink: 0;
+  min-width: 55px;
+}
+
+.msg-channel {
+  font-size: 0.7rem;
+  padding: 1px 6px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
+  flex-shrink: 0;
+  min-width: 55px;
+  text-align: center;
+}
+
+.msg-channel.ooc { background: var(--ooc); color: #000; }
+.msg-channel.auction { background: var(--auction); color: #000; }
+.msg-channel.combat { background: var(--combat); color: #fff; }
+.msg-channel.tell { background: var(--tell); color: #fff; }
+.msg-channel.shout { background: var(--shout); color: #fff; }
+.msg-channel.say { background: var(--say); color: #000; }
+.msg-channel.guild { background: var(--guild); color: #fff; }
+.msg-channel.system { background: var(--system); color: #fff; }
+.msg-channel.group { background: var(--group); color: #000; }
+.msg-channel.raid { background: var(--raid); color: #fff; }
+
+.msg-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+/* Channel-specific text colors for better readability */
+.msg.ooc .msg-text { color: #5eead4; }
+.msg.auction .msg-text { color: #fcd34d; }
+.msg.combat .msg-text { color: #fca5a5; }
+.msg.tell .msg-text { color: #f9a8d4; }
+.msg.shout .msg-text { color: #fdba74; }
+.msg.say .msg-text { color: #86efac; }
+.msg.guild .msg-text { color: #c4b5fd; }
+.msg.system .msg-text { color: #93c5fd; }
+
+.empty {
+  color: var(--text-dim);
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Scrollbar */
+#log::-webkit-scrollbar {
+  width: 8px;
+}
+#log::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+#log::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Live Chat Log</h1>
+  <div class="controls">
+    <select id="channel-filter">
+      <option value="">All Channels</option>
+      <option value="ooc">OOC</option>
+      <option value="auction">Auction</option>
+      <option value="combat">Combat</option>
+      <option value="tell">Tell</option>
+      <option value="shout">Shout</option>
+      <option value="say">Say</option>
+      <option value="guild">Guild</option>
+      <option value="system">System</option>
+    </select>
+    <input type="text" id="filter-text" placeholder="Filter..." style="width:120px;">
+    <label><input type="checkbox" id="auto-scroll" checked> Auto-scroll</label>
+    <label><input type="checkbox" id="show-combat"> Combat</label>
+    <span id="status" class="status disconnected">Connecting...</span>
+  </div>
+</header>
+
+<div id="log">
+  <div class="empty">Waiting for messages...</div>
+</div>
+
+<script>
+(function() {
+  const log = document.getElementById('log');
+  const status = document.getElementById('status');
+  const channelFilter = document.getElementById('channel-filter');
+  const filterText = document.getElementById('filter-text');
+  const autoScroll = document.getElementById('auto-scroll');
+  const showCombat = document.getElementById('show-combat');
+
+  let messages = [];
+  let initialCount = 0;  // Messages loaded on page open (old, unknown time)
+  let sessionStart = Date.now();
+
+  function escapeHtml(str) {
+    if (!str) return '';
+    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  function formatTime(ts) {
+    if (!ts) return '';
+    try {
+      const d = new Date(ts);
+      return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    } catch { return ''; }
+  }
+
+  function shouldShow(msg) {
+    // Channel filter
+    const ch = channelFilter.value;
+    if (ch && msg.channel !== ch) return false;
+
+    // Hide combat unless checked
+    if (!showCombat.checked && msg.channel === 'combat') return false;
+
+    // Text filter
+    const txt = filterText.value.toLowerCase();
+    if (txt && !msg.text.toLowerCase().includes(txt)) return false;
+
+    return true;
+  }
+
+  function renderMessage(msg, isNew, showTime) {
+    const div = document.createElement('div');
+    div.className = `msg ${msg.channel}${isNew ? ' new' : ''}`;
+    const timeHtml = showTime ? `<span class="msg-time">${formatTime(msg.timestamp)}</span>` : '';
+    div.innerHTML = `
+      ${timeHtml}
+      <span class="msg-channel ${msg.channel}">${msg.channel}</span>
+      <span class="msg-text">${escapeHtml(msg.text)}</span>
+    `;
+    return div;
+  }
+
+  function formatTime(ts) {
+    if (!ts) return '';
+    try {
+      return new Date(ts).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit'});
+    } catch { return ''; }
+  }
+
+  function addMessage(msg) {
+    messages.push(msg);
+    if (messages.length > 1000) messages.shift();
+
+    if (shouldShow(msg)) {
+      // Remove empty placeholder
+      const empty = log.querySelector('.empty');
+      if (empty) empty.remove();
+
+      // Show time only for messages received after page load
+      const isLive = new Date(msg.timestamp).getTime() > sessionStart;
+      const el = renderMessage(msg, true, isLive);
+      log.appendChild(el);
+
+      // Flash new message
+      setTimeout(() => el.classList.remove('new'), 2000);
+
+      // Auto-scroll
+      if (autoScroll.checked) {
+        log.scrollTop = log.scrollHeight;
+      }
+    }
+  }
+
+  function rerender() {
+    log.innerHTML = '';
+    const visible = messages.filter(shouldShow);
+    if (visible.length === 0) {
+      log.innerHTML = '<div class="empty">No messages match filters</div>';
+    } else {
+      visible.forEach(msg => {
+        const isLive = new Date(msg.timestamp).getTime() > sessionStart;
+        log.appendChild(renderMessage(msg, false, isLive));
+      });
+      if (autoScroll.checked) {
+        log.scrollTop = log.scrollHeight;
+      }
+    }
+  }
+
+  // Poll for new messages
+  function poll() {
+    fetch('/api/messages')
+      .then(r => r.json())
+      .then(data => {
+        const newMsgs = data.messages || [];
+        if (newMsgs.length > messages.length) {
+          // Add only new messages
+          const added = newMsgs.slice(messages.length);
+          added.forEach(msg => addMessage(msg));
+          messages = newMsgs;
+        }
+        status.textContent = `Connected (${messages.length})`;
+        status.className = 'status connected';
+      })
+      .catch(() => {
+        status.textContent = 'Disconnected';
+        status.className = 'status disconnected';
+      });
+  }
+
+  // Initial load
+  fetch('/api/messages')
+    .then(r => r.json())
+    .then(data => {
+      messages = data.messages || [];
+      rerender();
+      status.textContent = `Connected (${messages.length})`;
+      status.className = 'status connected';
+      // Start polling every 2 seconds
+      setInterval(poll, 2000);
+    })
+    .catch(() => {
+      status.textContent = 'Disconnected';
+      status.className = 'status disconnected';
+      setInterval(poll, 3000);
+    });
+
+  // Filter handlers
+  channelFilter.addEventListener('change', rerender);
+  filterText.addEventListener('input', rerender);
+  showCombat.addEventListener('change', rerender);
+})();
+</script>
+</body>
+</html>

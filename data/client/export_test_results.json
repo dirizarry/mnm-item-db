@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-06-22T15:34:55.608735",
+  "tested": 14,
+  "total": 244,
+  "chat_functions_found": 0,
+  "all_results": [
+    {
+      "export": "AEdIMHnqEkj",
+      "address": "0x7ffda1fc0de0",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "AnUYfFVMRXy",
+      "address": "0x7ffda1fc10b0",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "AxoeqouXhSQ",
+      "address": "0x7ffda1fc1380",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BFVINCjNroq",
+      "address": "0x7ffda1fc1650",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BHGWtKA_KoW",
+      "address": "0x7ffda1fc1920",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BIsdtEnsCYd",
+      "address": "0x7ffda1fc1bf0",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BNSGxfJSVQn",
+      "address": "0x7ffda1fc2170",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BXCzMLkInjS",
+      "address": "0x7ffda1fc2450",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BotsBADwYAV",
+      "address": "0x7ffda1fc2720",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BwDXtoABDfE",
+      "address": "0x7ffda1fc29f0",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "BwYiTSuIEQs",
+      "address": "0x7ffda1fc2cb0",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "CWGFNWwywLv",
+      "address": "0x7ffda1fc2fa0",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "CWbBVhqGrNW",
+      "address": "0x7ffda1fc3270",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": null
+    },
+    {
+      "export": "CifDnoXDkiJ",
+      "address": "0x7ffda1fc3280",
+      "chat_found": false,
+      "messages": [],
+      "calls": 0,
+      "error": "script is destroyed"
+    }
+  ]
+}

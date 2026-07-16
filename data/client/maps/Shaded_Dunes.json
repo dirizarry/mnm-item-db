@@ -1,0 +1,1443 @@
+{
+  "zone": "Shaded Dunes",
+  "point_count": 851,
+  "landmark_count": 143,
+  "bbox": {
+    "min_x": -856.0,
+    "min_z": -551.141,
+    "max_x": 790.03,
+    "max_z": 1638.864
+  },
+  "landmarks": [
+    {
+      "name": "a crocodile hatchling",
+      "label": "a crocodile hatchling (x32)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 32,
+      "x": -50.68,
+      "z": -444.21,
+      "y": 1.14
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x12)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 12,
+      "x": 379.04,
+      "z": -308.47,
+      "y": 11.88
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 58.78,
+      "z": -266.62,
+      "y": 9.94
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x11)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 11,
+      "x": 354.51,
+      "z": -470.33,
+      "y": 15.14
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x10)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 10,
+      "x": 196.54,
+      "z": -126.55,
+      "y": 55.24
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x9)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 9,
+      "x": 126.62,
+      "z": -464.02,
+      "y": 6.08
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 384.42,
+      "z": -482.0,
+      "y": 15.15
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 279.6,
+      "z": -469.76,
+      "y": 13.68
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 184.38,
+      "z": -223.54,
+      "y": 57.23
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": -77.0,
+      "z": -128.45,
+      "y": 15.97
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 264.18,
+      "z": -474.75,
+      "y": 13.3
+    },
+    {
+      "name": "a young crocodile",
+      "label": "a young crocodile (x8)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 8,
+      "x": 78.45,
+      "z": -310.97,
+      "y": -8.78
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x7)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 7,
+      "x": 645.41,
+      "z": 1050.32,
+      "y": 57.59
+    },
+    {
+      "name": "a crocodile",
+      "label": "a crocodile (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -196.31,
+      "z": -42.05,
+      "y": -4.04
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 144.6,
+      "z": -456.24,
+      "y": 9.01
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": -45.98,
+      "z": 36.53,
+      "y": 17.51
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 341.72,
+      "z": -485.64,
+      "y": 14.79
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x7)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 7,
+      "x": 159.98,
+      "z": -475.6,
+      "y": 8.4
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x6)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 6,
+      "x": 643.21,
+      "z": 1195.87,
+      "y": 52.75
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 441.68,
+      "z": -259.84,
+      "y": 13.82
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 269.93,
+      "z": -483.91,
+      "y": 13.83
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 272.92,
+      "z": -302.62,
+      "y": 10.97
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 454.83,
+      "z": -347.03,
+      "y": 8.62
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 274.51,
+      "z": -79.04,
+      "y": 18.45
+    },
+    {
+      "name": "an ashira lookout",
+      "label": "an ashira lookout (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 647.08,
+      "z": -420.07,
+      "y": 17.1
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x6)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 6,
+      "x": 658.8,
+      "z": 1222.58,
+      "y": 55.01
+    },
+    {
+      "name": "a Pyrmos mercenary",
+      "label": "a Pyrmos mercenary (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 347.34,
+      "z": -252.98,
+      "y": 69.42
+    },
+    {
+      "name": "a dusty skeleton",
+      "label": "a dusty skeleton (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 258.87,
+      "z": -211.29,
+      "y": 55.58
+    },
+    {
+      "name": "a mendicant",
+      "label": "a mendicant (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 240.44,
+      "z": 818.79,
+      "y": 3.85
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 444.73,
+      "z": 17.48,
+      "y": 7.21
+    },
+    {
+      "name": "a skeleton",
+      "label": "a skeleton (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 343.04,
+      "z": 1401.04,
+      "y": 49.26
+    },
+    {
+      "name": "a snake",
+      "label": "a snake (x5)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 5,
+      "x": 455.34,
+      "z": -485.56,
+      "y": 14.24
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 639.22,
+      "z": 1365.92,
+      "y": 64.98
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x4)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 4,
+      "x": 63.48,
+      "z": -65.39,
+      "y": 3.99
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 195.71,
+      "z": -300.31,
+      "y": 55.53
+    },
+    {
+      "name": "a crocodile",
+      "label": "a crocodile (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -185.78,
+      "z": 95.95,
+      "y": -2.6
+    },
+    {
+      "name": "a crocodile",
+      "label": "a crocodile (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -193.02,
+      "z": 249.42,
+      "y": -1.75
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 234.59,
+      "z": -160.48,
+      "y": 16.66
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 240.05,
+      "z": 158.86,
+      "y": 18.68
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 246.62,
+      "z": 317.81,
+      "y": 23.59
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 106.36,
+      "z": 54.33,
+      "y": 21.73
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": -13.15,
+      "z": 364.42,
+      "y": 18.23
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 196.3,
+      "z": 9.23,
+      "y": 24.82
+    },
+    {
+      "name": "a skeleton",
+      "label": "a skeleton (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 191.62,
+      "z": 1318.21,
+      "y": 41.08
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 426.86,
+      "z": -317.51,
+      "y": 8.54
+    },
+    {
+      "name": "an ashira shaman",
+      "label": "an ashira shaman (x4)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 4,
+      "x": 71.64,
+      "z": -105.71,
+      "y": 9.0
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 92.74,
+      "z": -345.67,
+      "y": 1.43
+    },
+    {
+      "name": "a burned skeleton",
+      "label": "a burned skeleton (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -41.18,
+      "z": 189.84,
+      "y": 8.25
+    },
+    {
+      "name": "a crocodile companion",
+      "label": "a crocodile companion (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 161.0,
+      "z": -315.64,
+      "y": 7.93
+    },
+    {
+      "name": "a fisherman",
+      "label": "a fisherman (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -150.95,
+      "z": -426.06,
+      "y": -1.84
+    },
+    {
+      "name": "a large dunes bat",
+      "label": "a large dunes bat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 433.92,
+      "z": -333.41,
+      "y": 9.8
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 461.18,
+      "z": -484.24,
+      "y": 13.75
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 504.28,
+      "z": -413.32,
+      "y": 17.79
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 282.79,
+      "z": -441.82,
+      "y": 14.24
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 311.0,
+      "z": -163.04,
+      "y": 13.21
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 484.23,
+      "z": 103.16,
+      "y": 10.36
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 465.22,
+      "z": 233.16,
+      "y": 10.86
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 438.43,
+      "z": 417.65,
+      "y": 17.29
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -5.22,
+      "z": 179.73,
+      "y": 8.35
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -122.76,
+      "z": 223.49,
+      "y": 18.58
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": -13.56,
+      "z": -31.89,
+      "y": 12.86
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 78.02,
+      "z": -93.09,
+      "y": 8.66
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 147.4,
+      "z": 272.85,
+      "y": 24.38
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 56.3,
+      "z": 340.94,
+      "y": 17.0
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 191.09,
+      "z": 331.75,
+      "y": 11.87
+    },
+    {
+      "name": "a risen deacon",
+      "label": "a risen deacon (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 608.8,
+      "z": 63.89,
+      "y": 7.19
+    },
+    {
+      "name": "a risen guard",
+      "label": "a risen guard (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 614.62,
+      "z": 64.15,
+      "y": 7.41
+    },
+    {
+      "name": "a skeleton",
+      "label": "a skeleton (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 178.27,
+      "z": 1225.03,
+      "y": 40.04
+    },
+    {
+      "name": "a skeleton",
+      "label": "a skeleton (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 222.64,
+      "z": 1372.62,
+      "y": 64.7
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 380.3,
+      "z": -257.79,
+      "y": 11.37
+    },
+    {
+      "name": "a stumbling zombie",
+      "label": "a stumbling zombie (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 387.87,
+      "z": 1467.61,
+      "y": 51.18
+    },
+    {
+      "name": "an ashira shaman",
+      "label": "an ashira shaman (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 547.79,
+      "z": 1087.16,
+      "y": 44.99
+    },
+    {
+      "name": "an ashira shaman",
+      "label": "an ashira shaman (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 662.28,
+      "z": 1046.32,
+      "y": 60.01
+    },
+    {
+      "name": "an ashira spearfisher",
+      "label": "an ashira spearfisher (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 33.67,
+      "z": -79.49,
+      "y": 6.81
+    },
+    {
+      "name": "an ashira spearfisher",
+      "label": "an ashira spearfisher (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 109.51,
+      "z": -22.85,
+      "y": -0.45
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 671.7,
+      "z": -393.64,
+      "y": 15.02
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 547.35,
+      "z": 1067.59,
+      "y": 45.12
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 657.38,
+      "z": 1065.04,
+      "y": 60.07
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x3)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 3,
+      "x": 66.09,
+      "z": -104.8,
+      "y": 8.85
+    },
+    {
+      "name": "Ironroot",
+      "label": "Ironroot (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 500.27,
+      "z": 984.96,
+      "y": 73.09
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 653.85,
+      "z": 1367.14,
+      "y": 64.98
+    },
+    {
+      "name": "Rich Wood Pile",
+      "label": "Rich Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 298.78,
+      "z": -523.88,
+      "y": 14.46
+    },
+    {
+      "name": "Whispering Sage",
+      "label": "Whispering Sage (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 69.39,
+      "z": -362.58,
+      "y": 1.44
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 306.77,
+      "z": 979.63,
+      "y": 2.62
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 559.4,
+      "z": 1092.51,
+      "y": 42.8
+    },
+    {
+      "name": "Wood Pile",
+      "label": "Wood Pile (x2)",
+      "etype": 4,
+      "etype_label": "harvest",
+      "count": 2,
+      "x": 65.3,
+      "z": -333.82,
+      "y": -0.5
+    },
+    {
+      "name": "a bandit",
+      "label": "a bandit (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 2.85,
+      "z": -288.85,
+      "y": 14.63
+    },
+    {
+      "name": "a blister beetle",
+      "label": "a blister beetle (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 345.1,
+      "z": -128.88,
+      "y": 17.04
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 213.98,
+      "z": -143.7,
+      "y": 55.26
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 279.79,
+      "z": -223.71,
+      "y": 56.62
+    },
+    {
+      "name": "a bone carver",
+      "label": "a bone carver (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 204.59,
+      "z": -223.86,
+      "y": 57.52
+    },
+    {
+      "name": "a crocodile",
+      "label": "a crocodile (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -194.34,
+      "z": 398.16,
+      "y": 1.1
+    },
+    {
+      "name": "a cultist",
+      "label": "a cultist (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 585.1,
+      "z": -5.07,
+      "y": 7.94
+    },
+    {
+      "name": "a cultist",
+      "label": "a cultist (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 656.54,
+      "z": 128.59,
+      "y": 6.31
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 362.24,
+      "z": -409.84,
+      "y": 15.79
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 490.71,
+      "z": -456.47,
+      "y": 15.47
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 320.36,
+      "z": -256.88,
+      "y": 8.87
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 212.39,
+      "z": -465.35,
+      "y": 13.44
+    },
+    {
+      "name": "a desert bat",
+      "label": "a desert bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 427.41,
+      "z": -461.88,
+      "y": 15.0
+    },
+    {
+      "name": "a famished zombie",
+      "label": "a famished zombie (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -79.84,
+      "z": 132.21,
+      "y": 11.92
+    },
+    {
+      "name": "a famished zombie",
+      "label": "a famished zombie (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -5.18,
+      "z": 225.66,
+      "y": 8.53
+    },
+    {
+      "name": "a fire beetle",
+      "label": "a fire beetle (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 251.92,
+      "z": -413.46,
+      "y": 11.13
+    },
+    {
+      "name": "a giant dunes scarab",
+      "label": "a giant dunes scarab (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 85.65,
+      "z": -105.05,
+      "y": 11.36
+    },
+    {
+      "name": "a giant fire beetle",
+      "label": "a giant fire beetle (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 284.13,
+      "z": 15.22,
+      "y": 19.07
+    },
+    {
+      "name": "a giant fire beetle",
+      "label": "a giant fire beetle (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 667.64,
+      "z": 395.96,
+      "y": 8.5
+    },
+    {
+      "name": "a giant fire beetle",
+      "label": "a giant fire beetle (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 119.59,
+      "z": 309.68,
+      "y": 26.34
+    },
+    {
+      "name": "a giant spider",
+      "label": "a giant spider (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 268.73,
+      "z": 18.52,
+      "y": 16.77
+    },
+    {
+      "name": "a grave mummy",
+      "label": "a grave mummy (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 22.78,
+      "z": 248.61,
+      "y": 8.53
+    },
+    {
+      "name": "a large dunes bat",
+      "label": "a large dunes bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 426.26,
+      "z": -214.99,
+      "y": 14.37
+    },
+    {
+      "name": "a large dunes bat",
+      "label": "a large dunes bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 324.7,
+      "z": -348.05,
+      "y": 9.97
+    },
+    {
+      "name": "a large dunes bat",
+      "label": "a large dunes bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 348.26,
+      "z": -274.64,
+      "y": 12.72
+    },
+    {
+      "name": "a large dunes bat",
+      "label": "a large dunes bat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 371.29,
+      "z": -426.67,
+      "y": 16.85
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 405.38,
+      "z": -244.72,
+      "y": 14.6
+    },
+    {
+      "name": "a large rat",
+      "label": "a large rat (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 555.82,
+      "z": -103.26,
+      "y": 4.82
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 426.11,
+      "z": -441.58,
+      "y": 15.3
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 592.31,
+      "z": -434.06,
+      "y": 12.92
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 479.28,
+      "z": -295.21,
+      "y": 7.37
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 425.02,
+      "z": -234.9,
+      "y": 14.53
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 303.44,
+      "z": 26.86,
+      "y": 12.44
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 567.8,
+      "z": 379.61,
+      "y": 7.81
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 694.88,
+      "z": 396.27,
+      "y": 15.84
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 539.99,
+      "z": 549.17,
+      "y": 6.91
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 538.67,
+      "z": 630.2,
+      "y": 10.6
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 241.71,
+      "z": 230.74,
+      "y": 15.21
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": -111.27,
+      "z": 299.83,
+      "y": 21.16
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 105.57,
+      "z": 13.25,
+      "y": 7.64
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 183.77,
+      "z": 178.05,
+      "y": 20.81
+    },
+    {
+      "name": "a rattlesnake",
+      "label": "a rattlesnake (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 110.34,
+      "z": 390.53,
+      "y": 18.09
+    },
+    {
+      "name": "a risen deacon",
+      "label": "a risen deacon (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 695.69,
+      "z": 118.41,
+      "y": 5.06
+    },
+    {
+      "name": "a risen deacon",
+      "label": "a risen deacon (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 628.07,
+      "z": 153.55,
+      "y": 8.77
+    },
+    {
+      "name": "a risen officer",
+      "label": "a risen officer (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 640.73,
+      "z": 145.3,
+      "y": 8.68
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 321.65,
+      "z": -432.36,
+      "y": 16.24
+    },
+    {
+      "name": "a spiderling",
+      "label": "a spiderling (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 291.85,
+      "z": -371.16,
+      "y": 10.44
+    },
+    {
+      "name": "a stumbling zombie",
+      "label": "a stumbling zombie (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 257.54,
+      "z": 1297.36,
+      "y": 42.68
+    },
+    {
+      "name": "a stumbling zombie",
+      "label": "a stumbling zombie (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 392.14,
+      "z": 1579.97,
+      "y": 52.44
+    },
+    {
+      "name": "a stumbling zombie",
+      "label": "a stumbling zombie (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 135.09,
+      "z": 1323.64,
+      "y": 54.22
+    },
+    {
+      "name": "an ashira lookout",
+      "label": "an ashira lookout (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 659.73,
+      "z": -268.14,
+      "y": 12.41
+    },
+    {
+      "name": "an ashira raider",
+      "label": "an ashira raider (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 78.18,
+      "z": -91.11,
+      "y": 8.35
+    },
+    {
+      "name": "an ashira shaman",
+      "label": "an ashira shaman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 668.62,
+      "z": -391.8,
+      "y": 15.1
+    },
+    {
+      "name": "an ashira shaman",
+      "label": "an ashira shaman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 504.45,
+      "z": 960.71,
+      "y": 65.27
+    },
+    {
+      "name": "an ashira shaman",
+      "label": "an ashira shaman (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 650.96,
+      "z": 1226.92,
+      "y": 55.01
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 685.18,
+      "z": -276.11,
+      "y": 13.87
+    },
+    {
+      "name": "an ashira warrior",
+      "label": "an ashira warrior (x2)",
+      "etype": 1,
+      "etype_label": "npc",
+      "count": 2,
+      "x": 498.55,
+      "z": 956.5,
+      "y": 65.09
+    }
+  ]
+}
